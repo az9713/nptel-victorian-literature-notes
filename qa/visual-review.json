@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-30",
+  "method": "Assistant visual inspection of screenshots of the final packaged build",
+  "screenshots": [
+    "assets/preview.png (reader top, 1440 px, final build)",
+    "validation/screenshots/source-map-1440.png (final build)",
+    "validation/screenshots/source-map-390.png (final build)",
+    "qa/reader-top-1440.png, qa/reader-top-390.png, qa/module-10-390.png, qa/module-19-1440.png (earlier packaging build; the later changes were navigation links and link targets only)"
+  ],
+  "observations": [
+    "Dark background and readable contrast on both pages at 1440 and 390 px",
+    "Reader navigation shows Lecture and timestamp map, QA record, Editorial review and Source manifest; the collection back-link is gone",
+    "The source map header, ledger list and lecture table wrap inside the viewport",
+    "Header sentence on captions wraps inside the status box at both widths",
+    "No observed overlap or clipping in the viewed screens"
+  ],
+  "limits": [
+    "Seven screens viewed in all; the other screenshots of the final scripts/check_reader.py run were checked only by its DOM assertions, and tools/browser_check.py checked overflow on both pages",
+    "Not exhaustive visual review of every paragraph",
+    "No independent expert or comprehensive audiovisual review",
+    "Screenshots are working files and are not published in the repository"
+  ],
+  "supersedes": "The earlier record listed module 18-21 opening screens and reader-top-390.png from the pre-top-up build"
+}

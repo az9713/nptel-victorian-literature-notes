@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-30",
+  "scope": "Task-downloaded video/audio media within victorian_literature only",
+  "resolved_scope": "victorian_literature/ (this course folder; absolute local path removed for publication on 2026-11-30)",
+  "download_mode": "--skip-download",
+  "deleted_files": [],
+  "remaining_media_files": [],
+  "transcripts_preserved": true,
+  "primary_sources_and_needed_images_preserved": true,
+  "note": "No video or audio recording was downloaded; no media required deletion. No unrelated files were deleted.",
+  "checkpoint": "All 64 lectures authored and assistant self-reviewed; local study set complete",
+  "checked_lecture_caption_tracks": 64
+}

@@ -1,0 +1,192 @@
+[
+  {
+    "file": "01-historical-overview.md",
+    "lectures": [
+      1
+    ],
+    "self_reviewed": true
+  },
+  {
+    "file": "02-authority-and-empire.md",
+    "lectures": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "self_reviewed": true
+  },
+  {
+    "file": "03-jane-eyre-work-and-things.md",
+    "lectures": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "self_reviewed": true
+  },
+  {
+    "file": "04-poetry-time-and-friendship.md",
+    "lectures": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "self_reviewed": true
+  },
+  {
+    "file": "05-aestheticism-and-the-house-beautiful.md",
+    "lectures": [
+      15
+    ],
+    "self_reviewed": true
+  },
+  {
+    "file": "06-hard-times-and-the-measure-of-a-life.md",
+    "lectures": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "self_reviewed": true
+  },
+  {
+    "file": "07-education-empire-and-toru-dutts-sonnet.md",
+    "lectures": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "self_reviewed": true
+  },
+  {
+    "file": "08-seacole-and-the-authority-to-care.md",
+    "lectures": [
+      27,
+      28,
+      29,
+      30
+    ],
+    "self_reviewed": true
+  },
+  {
+    "file": "09-empire-infrastructure-and-access-to-care.md",
+    "lectures": [
+      31,
+      32
+    ],
+    "self_reviewed": true
+  },
+  {
+    "file": "10-aurora-leigh-and-the-making-of-a-poet.md",
+    "lectures": [
+      33,
+      34,
+      35,
+      36,
+      37
+    ],
+    "self_reviewed": true
+  },
+  {
+    "file": "11-goblin-market-and-the-forms-of-rescue.md",
+    "lectures": [
+      38,
+      39,
+      40,
+      41
+    ],
+    "self_reviewed": true
+  },
+  {
+    "file": "12-endings-degeneration-and-public-voices.md",
+    "lectures": [
+      42,
+      45
+    ],
+    "self_reviewed": true
+  },
+  {
+    "file": "13-hardy-work-chance-and-the-right-to-refuse.md",
+    "lectures": [
+      43,
+      44
+    ],
+    "self_reviewed": true
+  },
+  {
+    "file": "14-country-city-labor-and-ecological-scale.md",
+    "lectures": [
+      46,
+      47,
+      48
+    ],
+    "self_reviewed": true
+  },
+  {
+    "file": "15-jekyll-hyde-and-the-management-of-evidence.md",
+    "lectures": [
+      49,
+      50
+    ],
+    "self_reviewed": true
+  },
+  {
+    "file": "16-the-city-respectability-and-the-criminal-case.md",
+    "lectures": [
+      51,
+      52
+    ],
+    "self_reviewed": true
+  },
+  {
+    "file": "17-reading-through-the-senses-and-the-market.md",
+    "lectures": [
+      53,
+      54
+    ],
+    "self_reviewed": true
+  },
+  {
+    "file": "18-the-press-celebrity-and-the-conditions-of-writing.md",
+    "lectures": [
+      55
+    ],
+    "self_reviewed": true
+  },
+  {
+    "file": "19-dorian-gray-influence-conscience-and-evidence.md",
+    "lectures": [
+      56,
+      57,
+      58
+    ],
+    "self_reviewed": true
+  },
+  {
+    "file": "20-dracula-borders-secrets-and-the-archive-of-victory.md",
+    "lectures": [
+      59,
+      60,
+      61
+    ],
+    "self_reviewed": true
+  },
+  {
+    "file": "21-the-mill-on-the-floss-sympathy-extraction-and-futurity.md",
+    "lectures": [
+      62,
+      63,
+      64
+    ],
+    "self_reviewed": true
+  }
+]

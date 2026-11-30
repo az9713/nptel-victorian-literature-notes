@@ -1,0 +1,24 @@
+[
+  {
+    "width": 1440,
+    "pageWidth": 1440,
+    "duplicateIds": [],
+    "chapters": 21,
+    "headings": 201,
+    "background": "rgb(20, 22, 23)",
+    "mathErrors": 0,
+    "strayDollars": 0,
+    "missingAnchors": []
+  },
+  {
+    "width": 390,
+    "pageWidth": 390,
+    "duplicateIds": [],
+    "chapters": 21,
+    "headings": 201,
+    "background": "rgb(20, 22, 23)",
+    "mathErrors": 0,
+    "strayDollars": 0,
+    "missingAnchors": []
+  }
+]

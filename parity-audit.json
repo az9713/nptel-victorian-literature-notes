@@ -1,0 +1,276 @@
+[
+  {
+    "module": 1,
+    "lectures": [
+      1
+    ],
+    "words": 3941,
+    "major_sections": 10,
+    "timestamp_links": 7,
+    "external_links": 18,
+    "worked_exercises": 6
+  },
+  {
+    "module": 2,
+    "lectures": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "words": 3486,
+    "major_sections": 9,
+    "timestamp_links": 7,
+    "external_links": 17,
+    "worked_exercises": 6
+  },
+  {
+    "module": 3,
+    "lectures": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "words": 3807,
+    "major_sections": 9,
+    "timestamp_links": 6,
+    "external_links": 11,
+    "worked_exercises": 6
+  },
+  {
+    "module": 4,
+    "lectures": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "words": 3520,
+    "major_sections": 10,
+    "timestamp_links": 8,
+    "external_links": 12,
+    "worked_exercises": 6
+  },
+  {
+    "module": 5,
+    "lectures": [
+      15
+    ],
+    "words": 2759,
+    "major_sections": 8,
+    "timestamp_links": 6,
+    "external_links": 10,
+    "worked_exercises": 6
+  },
+  {
+    "module": 6,
+    "lectures": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "words": 4393,
+    "major_sections": 11,
+    "timestamp_links": 9,
+    "external_links": 23,
+    "worked_exercises": 6
+  },
+  {
+    "module": 7,
+    "lectures": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "words": 4709,
+    "major_sections": 10,
+    "timestamp_links": 5,
+    "external_links": 12,
+    "worked_exercises": 6
+  },
+  {
+    "module": 8,
+    "lectures": [
+      27,
+      28,
+      29,
+      30
+    ],
+    "words": 4295,
+    "major_sections": 11,
+    "timestamp_links": 5,
+    "external_links": 17,
+    "worked_exercises": 6
+  },
+  {
+    "module": 9,
+    "lectures": [
+      31,
+      32
+    ],
+    "words": 3697,
+    "major_sections": 10,
+    "timestamp_links": 5,
+    "external_links": 16,
+    "worked_exercises": 6
+  },
+  {
+    "module": 10,
+    "lectures": [
+      33,
+      34,
+      35,
+      36,
+      37
+    ],
+    "words": 4629,
+    "major_sections": 11,
+    "timestamp_links": 5,
+    "external_links": 22,
+    "worked_exercises": 6
+  },
+  {
+    "module": 11,
+    "lectures": [
+      38,
+      39,
+      40,
+      41
+    ],
+    "words": 3926,
+    "major_sections": 10,
+    "timestamp_links": 5,
+    "external_links": 12,
+    "worked_exercises": 6
+  },
+  {
+    "module": 12,
+    "lectures": [
+      42,
+      45
+    ],
+    "words": 2707,
+    "major_sections": 7,
+    "timestamp_links": 4,
+    "external_links": 11,
+    "worked_exercises": 6
+  },
+  {
+    "module": 13,
+    "lectures": [
+      43,
+      44
+    ],
+    "words": 3172,
+    "major_sections": 8,
+    "timestamp_links": 4,
+    "external_links": 7,
+    "worked_exercises": 6
+  },
+  {
+    "module": 14,
+    "lectures": [
+      46,
+      47,
+      48
+    ],
+    "words": 3282,
+    "major_sections": 9,
+    "timestamp_links": 3,
+    "external_links": 16,
+    "worked_exercises": 6
+  },
+  {
+    "module": 15,
+    "lectures": [
+      49,
+      50
+    ],
+    "words": 2694,
+    "major_sections": 9,
+    "timestamp_links": 4,
+    "external_links": 6,
+    "worked_exercises": 6
+  },
+  {
+    "module": 16,
+    "lectures": [
+      51,
+      52
+    ],
+    "words": 2933,
+    "major_sections": 8,
+    "timestamp_links": 4,
+    "external_links": 15,
+    "worked_exercises": 6
+  },
+  {
+    "module": 17,
+    "lectures": [
+      53,
+      54
+    ],
+    "words": 2974,
+    "major_sections": 9,
+    "timestamp_links": 4,
+    "external_links": 13,
+    "worked_exercises": 6
+  },
+  {
+    "module": 18,
+    "lectures": [
+      55
+    ],
+    "words": 2527,
+    "major_sections": 8,
+    "timestamp_links": 4,
+    "external_links": 10,
+    "worked_exercises": 6
+  },
+  {
+    "module": 19,
+    "lectures": [
+      56,
+      57,
+      58
+    ],
+    "words": 2836,
+    "major_sections": 10,
+    "timestamp_links": 4,
+    "external_links": 10,
+    "worked_exercises": 6
+  },
+  {
+    "module": 20,
+    "lectures": [
+      59,
+      60,
+      61
+    ],
+    "words": 3449,
+    "major_sections": 11,
+    "timestamp_links": 5,
+    "external_links": 12,
+    "worked_exercises": 6
+  },
+  {
+    "module": 21,
+    "lectures": [
+      62,
+      63,
+      64
+    ],
+    "words": 3980,
+    "major_sections": 13,
+    "timestamp_links": 4,
+    "external_links": 13,
+    "worked_exercises": 7
+  }
+]

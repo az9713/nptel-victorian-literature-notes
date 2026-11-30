@@ -1,0 +1,62 @@
+[
+  {
+    "check": "check_links.py",
+    "exit_code": 0,
+    "stdout": "[check_links] index.html: 111 internal link(s), 0 broken; 0 unlinked section ref(s)\n",
+    "stderr": ""
+  },
+  {
+    "check": "check_prose.py",
+    "exit_code": 0,
+    "stdout": "[check_prose] index.html: 1 advisory prose flag(s)\n  L1721: 'the/a <noun> of which' stiff relative \u2014 consider recasting\n        \u2026nuities are purchased at the cost of which irreparable losses. The \u2026\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n",
+    "stderr": ""
+  },
+  {
+    "check": "checktex.py",
+    "exit_code": 0,
+    "stdout": "[checktex] index.html: 0 math segment(s), 0 issue(s)\n",
+    "stderr": ""
+  },
+  {
+    "check": "check_code.py",
+    "exit_code": 0,
+    "stdout": "[check_code] index.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n",
+    "stderr": ""
+  },
+  {
+    "check": "check_svg.py",
+    "exit_code": 0,
+    "stdout": "[check_svg] index.html: 0 hard issue(s), 1 advisory\n  adv : large file: 580 KB\n",
+    "stderr": ""
+  },
+  {
+    "check": "check_links.py",
+    "exit_code": 0,
+    "stdout": "[check_links] source-map.html: 22 internal link(s), 0 broken; 42 unlinked section ref(s)\n  unlinked \u00a7 refs (run autolink_sections.py): ['\u00a7\u00a72.1\u20132.3', '\u00a72.4', '\u00a7\u00a72.5\u20132.6', '\u00a72.7', '\u00a7\u00a73.1\u20133.2, 3.5, 3.7', '\u00a73.3', '\u00a73.4', '\u00a73.5', '\u00a7\u00a73.6\u20133.7', '\u00a7\u00a74.1\u20134.4', '\u00a7\u00a74.1\u20134.5', '\u00a7\u00a74.6\u20134.7', '\u00a74.8', '\u00a7\u00a75.1\u20135.6', '\u00a7\u00a76.1\u20136.6', '\u00a7\u00a76.1\u20136.6', '\u00a76.7', '\u00a76.8', '\u00a7\u00a76.3\u20136.6', '\u00a76.8']\n",
+    "stderr": ""
+  },
+  {
+    "check": "check_prose.py",
+    "exit_code": 0,
+    "stdout": "[check_prose] source-map.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n",
+    "stderr": ""
+  },
+  {
+    "check": "checktex.py",
+    "exit_code": 0,
+    "stdout": "[checktex] source-map.html: 0 math segment(s), 0 issue(s)\n",
+    "stderr": ""
+  },
+  {
+    "check": "check_code.py",
+    "exit_code": 0,
+    "stdout": "[check_code] source-map.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n",
+    "stderr": ""
+  },
+  {
+    "check": "check_svg.py",
+    "exit_code": 0,
+    "stdout": "[check_svg] source-map.html: 0 hard issue(s), 0 advisory\n",
+    "stderr": ""
+  }
+]

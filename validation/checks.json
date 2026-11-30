@@ -1,0 +1,240 @@
+{
+  "status": "passed",
+  "failures": [],
+  "public_files": 63,
+  "check_inventory": "passed",
+  "check_inventory_mode": "private evidence present",
+  "lectures": 64,
+  "chapters": 21,
+  "exercises": 127,
+  "solutions": 127,
+  "rendered_words": 73716,
+  "major_sections": 201,
+  "review_files": 22,
+  "review_files_rebound_after_review": 20,
+  "reader_local_references": 236,
+  "github_blob_links": 18,
+  "markdown_local_links": 32,
+  "timestamp_links": 108,
+  "external_hosts": 76,
+  "personal_path_hits": 0,
+  "clean_rebuild_files": [
+    "index.html",
+    "source-map.html",
+    "status.json",
+    "parity-audit.json"
+  ],
+  "chapter_records": [
+    {
+      "path": "chapters/01-historical-overview.md",
+      "lectures": [
+        1
+      ],
+      "exercises": 6,
+      "solutions": 6
+    },
+    {
+      "path": "chapters/02-authority-and-empire.md",
+      "lectures": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "exercises": 6,
+      "solutions": 6
+    },
+    {
+      "path": "chapters/03-jane-eyre-work-and-things.md",
+      "lectures": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "exercises": 6,
+      "solutions": 6
+    },
+    {
+      "path": "chapters/04-poetry-time-and-friendship.md",
+      "lectures": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "exercises": 6,
+      "solutions": 6
+    },
+    {
+      "path": "chapters/05-aestheticism-and-the-house-beautiful.md",
+      "lectures": [
+        15
+      ],
+      "exercises": 6,
+      "solutions": 6
+    },
+    {
+      "path": "chapters/06-hard-times-and-the-measure-of-a-life.md",
+      "lectures": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "exercises": 6,
+      "solutions": 6
+    },
+    {
+      "path": "chapters/07-education-empire-and-toru-dutts-sonnet.md",
+      "lectures": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "exercises": 6,
+      "solutions": 6
+    },
+    {
+      "path": "chapters/08-seacole-and-the-authority-to-care.md",
+      "lectures": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "exercises": 6,
+      "solutions": 6
+    },
+    {
+      "path": "chapters/09-empire-infrastructure-and-access-to-care.md",
+      "lectures": [
+        31,
+        32
+      ],
+      "exercises": 6,
+      "solutions": 6
+    },
+    {
+      "path": "chapters/10-aurora-leigh-and-the-making-of-a-poet.md",
+      "lectures": [
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "exercises": 6,
+      "solutions": 6
+    },
+    {
+      "path": "chapters/11-goblin-market-and-the-forms-of-rescue.md",
+      "lectures": [
+        38,
+        39,
+        40,
+        41
+      ],
+      "exercises": 6,
+      "solutions": 6
+    },
+    {
+      "path": "chapters/12-endings-degeneration-and-public-voices.md",
+      "lectures": [
+        42,
+        45
+      ],
+      "exercises": 6,
+      "solutions": 6
+    },
+    {
+      "path": "chapters/13-hardy-work-chance-and-the-right-to-refuse.md",
+      "lectures": [
+        43,
+        44
+      ],
+      "exercises": 6,
+      "solutions": 6
+    },
+    {
+      "path": "chapters/14-country-city-labor-and-ecological-scale.md",
+      "lectures": [
+        46,
+        47,
+        48
+      ],
+      "exercises": 6,
+      "solutions": 6
+    },
+    {
+      "path": "chapters/15-jekyll-hyde-and-the-management-of-evidence.md",
+      "lectures": [
+        49,
+        50
+      ],
+      "exercises": 6,
+      "solutions": 6
+    },
+    {
+      "path": "chapters/16-the-city-respectability-and-the-criminal-case.md",
+      "lectures": [
+        51,
+        52
+      ],
+      "exercises": 6,
+      "solutions": 6
+    },
+    {
+      "path": "chapters/17-reading-through-the-senses-and-the-market.md",
+      "lectures": [
+        53,
+        54
+      ],
+      "exercises": 6,
+      "solutions": 6
+    },
+    {
+      "path": "chapters/18-the-press-celebrity-and-the-conditions-of-writing.md",
+      "lectures": [
+        55
+      ],
+      "exercises": 6,
+      "solutions": 6
+    },
+    {
+      "path": "chapters/19-dorian-gray-influence-conscience-and-evidence.md",
+      "lectures": [
+        56,
+        57,
+        58
+      ],
+      "exercises": 6,
+      "solutions": 6
+    },
+    {
+      "path": "chapters/20-dracula-borders-secrets-and-the-archive-of-victory.md",
+      "lectures": [
+        59,
+        60,
+        61
+      ],
+      "exercises": 6,
+      "solutions": 6
+    },
+    {
+      "path": "chapters/21-the-mill-on-the-floss-sympathy-extraction-and-futurity.md",
+      "lectures": [
+        62,
+        63,
+        64
+      ],
+      "exercises": 7,
+      "solutions": 7
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "scope": "Separate AI editorial pass; not human specialist certification.",
+  "date": "2026-11-30",
+  "reviewer": "separate AI editorial reviewer (not the course author)",
+  "report": "qa/review-editorial-2026-11-30.md",
+  "report_sha256": "337c43126dc382e617d7042d3b8755408d059f6f436702d8c6a4fddb8f2172c5",
+  "note": "index.html was built by scripts/build.py from these chapter files after all repairs. Post-review packaging changes on 2026-11-30 are recorded per file (reviewed_sha256 keeps the reviewed hash).",
+  "files": [
+    {
+      "path": "chapters/01-historical-overview.md",
+      "sha256": "b8500da4514fca9b97ef71488fff5b48f9d74ba4a1c33b9bf053ffd909073c57",
+      "reviewer": "separate AI editorial reviewer (not the course author)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "337c43126dc382e617d7042d3b8755408d059f6f436702d8c6a4fddb8f2172c5",
+      "reviewed_sha256": "53a5c4635fc22d33a00e14fa2308d4216667207fe0ba8bb2d70009edb20f9d15",
+      "post_review_change": "2026-11-30 publication packaging: line endings CRLF to LF. Only hrefs and link text changed; see QA.md"
+    },
+    {
+      "path": "chapters/02-authority-and-empire.md",
+      "sha256": "c5928a870016562e25c2210c20b300d7601be87abc828a35d3f1ba634858e834",
+      "reviewer": "separate AI editorial reviewer (not the course author)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "337c43126dc382e617d7042d3b8755408d059f6f436702d8c6a4fddb8f2172c5",
+      "reviewed_sha256": "104fcc3cf2fc1157697db4279cf72784c9c1e67df0b0ef3751f45d7786f5274a",
+      "post_review_change": "2026-11-30 publication packaging: links to third-party full-text copies on non-archive hosts replaced with Project Gutenberg, Internet Archive or Wikisource, or unlinked with the citation kept. Only hrefs and link text changed; see QA.md"
+    },
+    {
+      "path": "chapters/03-jane-eyre-work-and-things.md",
+      "sha256": "445e00c061bbbaba041dc5c402c0571d78521bc7a76fed02ee0a9bbb76bee894",
+      "reviewer": "separate AI editorial reviewer (not the course author)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "337c43126dc382e617d7042d3b8755408d059f6f436702d8c6a4fddb8f2172c5",
+      "reviewed_sha256": "933d51e199897a068d6e4a4437cbca3bd4eb0b5ba65eee117d88aa68c867f335",
+      "post_review_change": "2026-11-30 publication packaging: links to third-party full-text copies on non-archive hosts replaced with Project Gutenberg, Internet Archive or Wikisource, or unlinked with the citation kept. Only hrefs and link text changed; see QA.md"
+    },
+    {
+      "path": "chapters/04-poetry-time-and-friendship.md",
+      "sha256": "4e996c81200a7404dd59e4838748d301746ac902e873a5127b8a58bfc107bc88",
+      "reviewer": "separate AI editorial reviewer (not the course author)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "337c43126dc382e617d7042d3b8755408d059f6f436702d8c6a4fddb8f2172c5",
+      "reviewed_sha256": "22782b79f27bcb63a2177163c1840a37531edb61ddf2f0c6c488f5e6213a4305",
+      "post_review_change": "2026-11-30 publication packaging: line endings CRLF to LF. Only hrefs and link text changed; see QA.md"
+    },
+    {
+      "path": "chapters/05-aestheticism-and-the-house-beautiful.md",
+      "sha256": "a2960f40ca0c3af22ebbd1e41dfc1d7b3a4d680cc763fc5bf123ab37a942200a",
+      "reviewer": "separate AI editorial reviewer (not the course author)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "337c43126dc382e617d7042d3b8755408d059f6f436702d8c6a4fddb8f2172c5"
+    },
+    {
+      "path": "chapters/06-hard-times-and-the-measure-of-a-life.md",
+      "sha256": "ab9d4323faa044c5ffd1e1e36bde273be1a67f178aa81ebf181ac6f6d1babf57",
+      "reviewer": "separate AI editorial reviewer (not the course author)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "337c43126dc382e617d7042d3b8755408d059f6f436702d8c6a4fddb8f2172c5",
+      "reviewed_sha256": "ed71e0d5439697919f4794e7d113cfd141c9f1bc7e86260f122518d8af115a32",
+      "post_review_change": "2026-11-30 publication packaging: links to third-party full-text copies on non-archive hosts replaced with Project Gutenberg, Internet Archive or Wikisource, or unlinked with the citation kept. Only hrefs and link text changed; see QA.md"
+    },
+    {
+      "path": "chapters/07-education-empire-and-toru-dutts-sonnet.md",
+      "sha256": "1417ff311715e8082bf22f1b2feb17f7be0bb8a6f38225128880d8914719cbc6",
+      "reviewer": "separate AI editorial reviewer (not the course author)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "337c43126dc382e617d7042d3b8755408d059f6f436702d8c6a4fddb8f2172c5",
+      "reviewed_sha256": "cdb40138b9e2f13bd0370822241954cb6625f50fca52d477dcf4d99b7afd4f15",
+      "post_review_change": "2026-11-30 publication packaging: links to third-party full-text copies on non-archive hosts replaced with Project Gutenberg, Internet Archive or Wikisource, or unlinked with the citation kept; line endings CRLF to LF. Only hrefs and link text changed; see QA.md"
+    },
+    {
+      "path": "chapters/08-seacole-and-the-authority-to-care.md",
+      "sha256": "68ec81321b351d3757cf1566e6b085731f596cf5d7722173901077196c00f8c3",
+      "reviewer": "separate AI editorial reviewer (not the course author)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "337c43126dc382e617d7042d3b8755408d059f6f436702d8c6a4fddb8f2172c5",
+      "reviewed_sha256": "84676b76fb03fd5175a20eb6365bb838b7eb3b851ceeecf1b3e76c6dd336fe12",
+      "post_review_change": "2026-11-30 publication packaging: links to third-party full-text copies on non-archive hosts replaced with Project Gutenberg, Internet Archive or Wikisource, or unlinked with the citation kept. Only hrefs and link text changed; see QA.md"
+    },
+    {
+      "path": "chapters/09-empire-infrastructure-and-access-to-care.md",
+      "sha256": "8e76fd6529476941cc377749bea0697a8b4a2c646be23cebe932c71a1275a04e",
+      "reviewer": "separate AI editorial reviewer (not the course author)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "337c43126dc382e617d7042d3b8755408d059f6f436702d8c6a4fddb8f2172c5"
+    },
+    {
+      "path": "chapters/10-aurora-leigh-and-the-making-of-a-poet.md",
+      "sha256": "57ba62cefcbe167901624813ad29c646e7a31359a7fa183fdead3ce5802f840f",
+      "reviewer": "separate AI editorial reviewer (not the course author)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "337c43126dc382e617d7042d3b8755408d059f6f436702d8c6a4fddb8f2172c5",
+      "reviewed_sha256": "a1b2f2d9a457240be4638d785ba12ccb6f0bf9c84f3f6d263d2a5fd5b6a00c8d",
+      "post_review_change": "2026-11-30 publication packaging: links to private retained copies under ../sources/primary/ retargeted to their source URLs; links to third-party full-text copies on non-archive hosts replaced with Project Gutenberg, Internet Archive or Wikisource, or unlinked with the citation kept; line endings CRLF to LF. Only hrefs and link text changed; see QA.md"
+    },
+    {
+      "path": "chapters/11-goblin-market-and-the-forms-of-rescue.md",
+      "sha256": "9029a7b39a89cc302d7507416b9f60a822634de9c3c995e593bd45a53471221e",
+      "reviewer": "separate AI editorial reviewer (not the course author)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "337c43126dc382e617d7042d3b8755408d059f6f436702d8c6a4fddb8f2172c5",
+      "reviewed_sha256": "ad5304290fb9bc44dd97e85b283e54eb801201f452a40518d72e4ee7c2b98383",
+      "post_review_change": "2026-11-30 publication packaging: links to private retained copies under ../sources/primary/ retargeted to their source URLs; links to third-party full-text copies on non-archive hosts replaced with Project Gutenberg, Internet Archive or Wikisource, or unlinked with the citation kept. Only hrefs and link text changed; see QA.md"
+    },
+    {
+      "path": "chapters/12-endings-degeneration-and-public-voices.md",
+      "sha256": "82b3d5eeb147f3df40d9c90bd7fc53ae5cea320075afaede015353737013cf28",
+      "reviewer": "separate AI editorial reviewer (not the course author)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "337c43126dc382e617d7042d3b8755408d059f6f436702d8c6a4fddb8f2172c5",
+      "reviewed_sha256": "ac3e3fc719821a80aa307d8eabadaa03650af041d5f842ea48967838fa88d41c",
+      "post_review_change": "2026-11-30 publication packaging: links to private retained copies under ../sources/primary/ retargeted to their source URLs. Only hrefs and link text changed; see QA.md"
+    },
+    {
+      "path": "chapters/13-hardy-work-chance-and-the-right-to-refuse.md",
+      "sha256": "15c98b94e8bb322cd5e55e8bf5c0e49c95f0b8dd5324de12c23eb52603069c94",
+      "reviewer": "separate AI editorial reviewer (not the course author)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "337c43126dc382e617d7042d3b8755408d059f6f436702d8c6a4fddb8f2172c5",
+      "reviewed_sha256": "76900ff1e0c016b47e1adde7b8b921c5c7efd5be51558928e366bef79161d79d",
+      "post_review_change": "2026-11-30 publication packaging: links to private retained copies under ../sources/primary/ retargeted to their source URLs. Only hrefs and link text changed; see QA.md"
+    },
+    {
+      "path": "chapters/14-country-city-labor-and-ecological-scale.md",
+      "sha256": "93afe5c7da33eb53d2ba2b8980c1dda029790e66178a9353fd7a24580da6ba56",
+      "reviewer": "separate AI editorial reviewer (not the course author)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "337c43126dc382e617d7042d3b8755408d059f6f436702d8c6a4fddb8f2172c5",
+      "reviewed_sha256": "d0eca8430295ba07c110f57720b1c56b8a78070942ef8c93b687fcf21a973efc",
+      "post_review_change": "2026-11-30 publication packaging: links to private retained copies under ../sources/primary/ retargeted to their source URLs. Only hrefs and link text changed; see QA.md"
+    },
+    {
+      "path": "chapters/15-jekyll-hyde-and-the-management-of-evidence.md",
+      "sha256": "a832f759f6f412682fbc4d5fd3d365e162153231b9c01c8c3862da58c858b450",
+      "reviewer": "separate AI editorial reviewer (not the course author)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "337c43126dc382e617d7042d3b8755408d059f6f436702d8c6a4fddb8f2172c5",
+      "reviewed_sha256": "7c67c2d1a979eb11433c981ef1a0138e65e369d784f8c292605c93d57d7cdf79",
+      "post_review_change": "2026-11-30 publication packaging: links to private retained copies under ../sources/primary/ retargeted to their source URLs; line endings CRLF to LF. Only hrefs and link text changed; see QA.md"
+    },
+    {
+      "path": "chapters/16-the-city-respectability-and-the-criminal-case.md",
+      "sha256": "829c68804dfb7bcbc3dd7eb9ac0464f7bbafec0031f5f59918450a8d724b06b5",
+      "reviewer": "separate AI editorial reviewer (not the course author)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "337c43126dc382e617d7042d3b8755408d059f6f436702d8c6a4fddb8f2172c5",
+      "reviewed_sha256": "c0f788ff1cd96e11858f01e3d640f5c9b6f45777dac68315ee014652c07599b0",
+      "post_review_change": "2026-11-30 publication packaging: links to private retained copies under ../sources/primary/ retargeted to their source URLs; line endings CRLF to LF. Only hrefs and link text changed; see QA.md"
+    },
+    {
+      "path": "chapters/17-reading-through-the-senses-and-the-market.md",
+      "sha256": "42b0814c52d763115d42d7a12bfb19c96a7dd4943cb2384173e35a47cc16fd33",
+      "reviewer": "separate AI editorial reviewer (not the course author)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "337c43126dc382e617d7042d3b8755408d059f6f436702d8c6a4fddb8f2172c5",
+      "reviewed_sha256": "6b42fbcfe94e8b2d14d780d69c448a2e1bc40b776bd4171781e3d3c4de94455b",
+      "post_review_change": "2026-11-30 publication packaging: links to private retained copies under ../sources/primary/ retargeted to their source URLs; line endings CRLF to LF. Only hrefs and link text changed; see QA.md"
+    },
+    {
+      "path": "chapters/18-the-press-celebrity-and-the-conditions-of-writing.md",
+      "sha256": "f1879d357078bbc8bddd1dfd446f3d2943a5c3af9b9425e34b16b03c2470e0ab",
+      "reviewer": "separate AI editorial reviewer (not the course author)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "337c43126dc382e617d7042d3b8755408d059f6f436702d8c6a4fddb8f2172c5",
+      "reviewed_sha256": "fbb65a30783d8b67544ee5a98710e6b0f74eb747d6179bef26e7d02fac3f6c53",
+      "post_review_change": "2026-11-30 publication packaging: links to private retained copies under ../sources/primary/ retargeted to their source URLs; links to third-party full-text copies on non-archive hosts replaced with Project Gutenberg, Internet Archive or Wikisource, or unlinked with the citation kept; line endings CRLF to LF. Only hrefs and link text changed; see QA.md"
+    },
+    {
+      "path": "chapters/19-dorian-gray-influence-conscience-and-evidence.md",
+      "sha256": "94a2282cdce3ea542cac5647971775ceaf34a85b1fe4bb4d52389809401cf845",
+      "reviewer": "separate AI editorial reviewer (not the course author)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "337c43126dc382e617d7042d3b8755408d059f6f436702d8c6a4fddb8f2172c5",
+      "reviewed_sha256": "1d0e1cc4608020da5d37b6223fe387b50601363c460f130c65b3f1e60a7bce8f",
+      "post_review_change": "2026-11-30 publication packaging: links to private retained copies under ../sources/primary/ retargeted to their source URLs; links to third-party full-text copies on non-archive hosts replaced with Project Gutenberg, Internet Archive or Wikisource, or unlinked with the citation kept; line endings CRLF to LF. Only hrefs and link text changed; see QA.md"
+    },
+    {
+      "path": "chapters/20-dracula-borders-secrets-and-the-archive-of-victory.md",
+      "sha256": "707aac0368992181a9f7f6a5c14227fcda166fcd444e28c2c0acfdac74f9a621",
+      "reviewer": "separate AI editorial reviewer (not the course author)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "337c43126dc382e617d7042d3b8755408d059f6f436702d8c6a4fddb8f2172c5",
+      "reviewed_sha256": "19b8e7c7dd5029d43a730b75cbbdbe8f8f137ff29193edb7da6bb3e75c760333",
+      "post_review_change": "2026-11-30 publication packaging: links to private retained copies under ../sources/primary/ retargeted to their source URLs; line endings CRLF to LF. Only hrefs and link text changed; see QA.md"
+    },
+    {
+      "path": "chapters/21-the-mill-on-the-floss-sympathy-extraction-and-futurity.md",
+      "sha256": "72fb2ac14818b27036fbdb91b0e9e306a2615e0d1c6585a3e462995b23121c02",
+      "reviewer": "separate AI editorial reviewer (not the course author)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "337c43126dc382e617d7042d3b8755408d059f6f436702d8c6a4fddb8f2172c5",
+      "reviewed_sha256": "110d519d10b7c528860b659d6ca5e92ef07c03f7caa9af9d66f9a30c7877ad29",
+      "post_review_change": "2026-11-30 publication packaging: links to private retained copies under ../sources/primary/ retargeted to their source URLs; line endings CRLF to LF. Only hrefs and link text changed; see QA.md"
+    },
+    {
+      "path": "index.html",
+      "sha256": "c68c8cd27f51157964251937613e4dabf10b04b3dd3dd1a8a6c3a3d0ef8830e8",
+      "reviewer": "separate AI editorial reviewer (not the course author)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "337c43126dc382e617d7042d3b8755408d059f6f436702d8c6a4fddb8f2172c5",
+      "reviewed_sha256": "47d202666be3f6acae542074eff3cb67676fb0c5534a330c2d34870eecd19bb4",
+      "post_review_change": "2026-11-30 publication packaging: rebuilt by scripts/build.py after the chapter link changes; collection back-link removed; navigation now links source-map.html and the GitHub views of the QA, review and manifest records; ledger links point to source-map.html; header sentence on captions reworded; coverage <details> given id \"coverage\"; LF line endings. See QA.md"
+    }
+  ]
+}

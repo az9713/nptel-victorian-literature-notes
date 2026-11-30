@@ -1,0 +1,75 @@
+{
+  "status": "passed",
+  "context": "offline file reader",
+  "browser": "Playwright Chromium",
+  "page_viewport_checks": 4,
+  "failures": [],
+  "large_text_check": {
+    "index.html": {
+      "pageWidth": 390,
+      "overflowing": []
+    },
+    "source-map.html": {
+      "pageWidth": 390,
+      "overflowing": []
+    }
+  },
+  "pages": [
+    {
+      "pageWidth": 1440,
+      "viewport": 1440,
+      "duplicateIds": [],
+      "chapters": 21,
+      "headings": 201,
+      "background": "rgb(20, 22, 23)",
+      "strayDollars": 0,
+      "missingAnchors": [],
+      "overflowing": [],
+      "brokenImages": 0,
+      "page": "index.html",
+      "width": 1440
+    },
+    {
+      "pageWidth": 1440,
+      "viewport": 1440,
+      "duplicateIds": [],
+      "chapters": 11,
+      "headings": 40,
+      "background": "rgb(20, 22, 23)",
+      "strayDollars": 0,
+      "missingAnchors": [],
+      "overflowing": [],
+      "brokenImages": 0,
+      "page": "source-map.html",
+      "width": 1440
+    },
+    {
+      "pageWidth": 390,
+      "viewport": 390,
+      "duplicateIds": [],
+      "chapters": 21,
+      "headings": 201,
+      "background": "rgb(20, 22, 23)",
+      "strayDollars": 0,
+      "missingAnchors": [],
+      "overflowing": [],
+      "brokenImages": 0,
+      "page": "index.html",
+      "width": 390
+    },
+    {
+      "pageWidth": 390,
+      "viewport": 390,
+      "duplicateIds": [],
+      "chapters": 11,
+      "headings": 40,
+      "background": "rgb(20, 22, 23)",
+      "strayDollars": 0,
+      "missingAnchors": [],
+      "overflowing": [],
+      "brokenImages": 0,
+      "page": "source-map.html",
+      "width": 390
+    }
+  ]
+}

@@ -1,0 +1,996 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Victorian Literature — lecture and timestamp map</title><style>
+  :root{ --fg:#1a1a1a; --muted:#555; --accent:#7a1f1f; --rule:#ddd; --box:#f6f4ef; }
+  html{ -webkit-text-size-adjust:100%; }
+  body{ max-width: 50rem; margin: 2.5rem auto; padding: 0 1.25rem 6rem;
+        font: 16px/1.65 Georgia, 'Times New Roman', serif; color:var(--fg); counter-reset: fig; }
+  h1{ font-size: 1.9rem; line-height:1.2; margin:.2rem 0 .2rem; }
+  h2{ font-size:1.35rem; margin:2.4rem 0 .6rem; border-bottom:2px solid var(--accent); padding-bottom:.2rem; }
+  h3{ font-size:1.1rem; margin:1.6rem 0 .4rem; color:var(--accent); }
+  .sub{ color:var(--muted); font-style:italic; margin-top:0; }
+  code{ font-family: ui-monospace,'SFMono-Regular',Consolas,monospace; font-size:.92em; background:#f3f1ec; padding:.05rem .25rem; border-radius:3px; }
+  pre{ background:#f3f1ec; padding:.8rem 1rem; border-radius:5px; overflow:auto; font-size:.84rem; line-height:1.45; }
+  pre code{ background:none; padding:0; }
+  /* Scroll wide math inside the reading column. Inline formulas hide the scrollbar. */
+  mjx-container:not([display="true"]){
+    display:inline-block; max-width:100%; overflow-x:auto; overflow-y:hidden;
+    scrollbar-width:none; vertical-align:middle;
+  }
+  mjx-container:not([display="true"])::-webkit-scrollbar{ display:none; }
+  mjx-container[display="true"]{ max-width:100%; overflow-x:auto; overflow-y:hidden; }
+  /* Copy-to-clipboard button on code blocks (see #lab-code pattern + copyCode() script). */
+  .codewrap{ position:relative; }
+  .copybtn{ position:absolute; top:.5rem; right:.5rem; display:inline-flex; align-items:center; gap:.3rem;
+    font:600 .72rem/1 ui-monospace,Consolas,monospace; color:var(--muted);
+    background:#fff; border:1px solid var(--rule); border-radius:5px; padding:.32rem .5rem; cursor:pointer; }
+  .copybtn:hover{ color:var(--accent); border-color:var(--accent); }
+  .copybtn.copied{ color:#2a7d2a; border-color:#2a7d2a; }
+  .copybtn svg{ width:13px; height:13px; }
+  .thm,.def,.lem,.prop{ background:var(--box); border-left:4px solid var(--accent); padding:.6rem .9rem; margin:1rem 0; border-radius:0 4px 4px 0; }
+  .thm b,.def b,.lem b,.prop b{ color:var(--accent); }
+  .proof{ border-left:2px solid var(--rule); padding-left:.9rem; margin:.8rem 0 1.2rem; color:#222; }
+  .proof::before{ content:"Proof."; font-style:italic; font-weight:bold; margin-right:.4rem; }
+  .qed{ float:right; }
+  table{ border-collapse:collapse; width:100%; margin:1rem 0; font-size:.95rem; }
+  th,td{ border:1px solid var(--rule); padding:.45rem .6rem; text-align:left; vertical-align:top; }
+  th{ background:var(--box); }
+  figure{ margin:1.5rem 0; text-align:center; counter-increment: fig; }
+  figcaption{ color:var(--muted); font-size:.9rem; font-style:italic; margin-top:.4rem; }
+  /* Auto-number every figure "Fig. N." via a CSS counter — survives reordering, no manual renumbering. */
+  figcaption::before{ content:"Fig. " counter(fig) ". "; font-weight:bold; font-style:normal; color:var(--accent); }
+  .proof figure,.thm figure,.lem figure,.prop figure{ margin:.2rem auto .7rem; max-width:440px; background:#fff; border:1px solid var(--rule); border-radius:5px; padding:.4rem; }
+  .proof figcaption,.thm figcaption,.lem figcaption,.prop figcaption{ font-size:.8rem; line-height:1.4; }
+  .setupfig{ display:block; }
+  /* white halo behind every in-plot label so curves/reference lines under text stay legible */
+  .setupfig text{ paint-order:stroke; stroke:#fff; stroke-width:2.5px; stroke-linejoin:round; }
+  /* EXCEPT white/light labels on solid fills (bar values, glyphs on shapes): no halo, else the white stroke bloats them into blobs */
+  .setupfig text[fill="#fff"], .setupfig text[fill="#ffffff"], .setupfig text[fill="white"], .setupfig text.onfill{ stroke:none; }
+  /* SVG labels match MathJax typography: serif math font; tag labels class="v" (italic variable) / class="vb" (bold \mathbf vector) */
+  figure svg text{ font-family:"STIX Two Math",STIXGeneral,"Times New Roman",Georgia,serif; }
+  figure svg text.v{ font-style:italic; }
+  figure svg text.vb{ font-weight:bold; }
+  .secref{ color:var(--accent); text-decoration:none; border-bottom:1px dotted #b98; }
+  .secref:hover{ border-bottom:1px solid var(--accent); }
+  .toc{ background:var(--box); padding:.8rem 1.2rem; border-radius:6px; font-size:.95rem; }
+  .toc ul{ list-style:none; padding-left:.3rem; margin:.3rem 0; } .toc a{ color:var(--accent); text-decoration:none; }
+  .small{ font-size:.88rem; color:var(--muted); }
+  hr{ border:none; border-top:1px solid var(--rule); margin:2.5rem 0; }
+  .keyresult{ background:#fdf7e3; border:1px solid #e3d27a; padding:.5rem .9rem; border-radius:4px; }
+
+      :root{color-scheme:dark;--fg:#e6e0d7;--muted:#b5ada1;--accent:#dbb87b;
+        --rule:#4e4942;--box:#242321}body{background:#141617;max-width:62rem}
+      a{color:#9fd3e5}a:focus-visible,button:focus-visible{outline:3px solid #d6ad62}
+      .proof{color:var(--fg)}code,pre,.toc{background:#242321}
+      td,th{overflow-wrap:anywhere}.tablewrap{overflow-x:auto}
+      nav{padding:1rem 0}article{padding-top:1rem;border-top:1px solid var(--rule)}
+      .status{padding:1rem;background:#29241a;border-left:4px solid #d6ad62}
+      h2 a,h3 a{font-size:.85em}h1{margin-top:1.5rem}
+      @media(max-width:550px){body{padding:0 1rem 4rem;margin:1rem auto}
+        h1{font-size:1.65rem}table{font-size:.82rem}}
+    main{overflow-wrap:anywhere}</style></head><body><main><nav><a href="index.html">Read the notes</a> · <a href="https://github.com/az9713/nptel-victorian-literature-notes/blob/main/QA.md">QA record</a> · <a href="https://github.com/az9713/nptel-victorian-literature-notes/blob/main/qa/review-editorial-2026-11-30.md">Editorial review</a> · <a href="https://github.com/az9713/nptel-victorian-literature-notes/blob/main/source-manifest.json">Source manifest</a></nav><header><p>Independent study notes · IIT Roorkee / NPTEL</p><h1>Victorian Literature: lecture and timestamp map</h1><p class="status">Each lecture is assigned to one chapter. The ledgers below map caption spans, in seconds, to chapter sections and record caption defects, corrections and access limits. A caption location is not audiovisual confirmation. Captions and primary-text copies are not redistributed.</p></header><nav aria-label="Ledgers"><h2 id="ledgers">Source ledgers</h2><ul><li><a href="#map-lecture01-map">Lecture 1 source map</a></li><li><a href="#map-lectures02-10-map">Sequential caption map: Lectures 2–10</a></li><li><a href="#map-lectures11-15-map">Sequential caption map: Lectures 11–15</a></li><li><a href="#map-lectures16-21-map">Sequential caption map: Lectures 16–21</a></li><li><a href="#map-lectures22-26-map">Sequential caption map: Lectures 22–26</a></li><li><a href="#map-lectures27-32-map">Sequential caption map: Lectures 27–32</a></li><li><a href="#map-lectures33-37-map">Sequential caption map: Lectures 33–37</a></li><li><a href="#map-lectures38-41-map">Sequential caption map: Lectures 38–41</a></li><li><a href="#map-lectures42-48-map">Lectures 42–48: sequential coverage and verification ledger</a></li><li><a href="#map-lectures49-54-map">Lectures 49–54: sequential source and coverage ledger</a></li><li><a href="#map-lectures55-64-map">Lectures 55–64: sequential source and coverage ledger</a></li></ul></nav><h2 id="lectures">All 64 lectures</h2><div class="tablewrap"><table><thead><tr><th>Lecture</th><th>Recording</th><th>Chapter</th></tr></thead><tbody><tr><td>1</td><td><a href="https://www.youtube.com/watch?v=fXykz7a20n4">Lecture 01 - Introduction to Victorian Literature: A Historical Overview</a></td><td><a href="index.html#module-01">Chapter 1</a></td></tr><tr><td>2</td><td><a href="https://www.youtube.com/watch?v=oLzI8MZN3YU">Lecture 02 - Introduction to Victorian Literature: John Stuart Mill and Thomas Carlyle</a></td><td><a href="index.html#module-02">Chapter 2</a></td></tr><tr><td>3</td><td><a href="https://www.youtube.com/watch?v=M4GrMJUp9SY">Lecture 03 - Theoretical Approaches to Victorian Literature: Edward Said’s Orientalism</a></td><td><a href="index.html#module-02">Chapter 2</a></td></tr><tr><td>4</td><td><a href="https://www.youtube.com/watch?v=6_ddhT0g0VU">Lecture 04 - Edward Said’s Orientalism: Why Victorian Literature Matters Today</a></td><td><a href="index.html#module-02">Chapter 2</a></td></tr><tr><td>5</td><td><a href="https://www.youtube.com/watch?v=wRdjj4CLzG4">Lecture 05 - Understanding The History of Imperialism and Contrapuntal Reading</a></td><td><a href="index.html#module-02">Chapter 2</a></td></tr><tr><td>6</td><td><a href="https://www.youtube.com/watch?v=hUZoPTvWt8E">Lecture 06- Beginnings: Jane Eyre</a></td><td><a href="index.html#module-03">Chapter 3</a></td></tr><tr><td>7</td><td><a href="https://www.youtube.com/watch?v=gGGdGzyyRRk">Lecture 07- The Angel in the House</a></td><td><a href="index.html#module-03">Chapter 3</a></td></tr><tr><td>8</td><td><a href="https://www.youtube.com/watch?v=eB0pQnE4UAE">Lecture 08- Vocation, Gender, and Labor</a></td><td><a href="index.html#module-03">Chapter 3</a></td></tr><tr><td>9</td><td><a href="https://www.youtube.com/watch?v=0LWIyV8MDII">Lecture 09- Companionate Marriage</a></td><td><a href="index.html#module-03">Chapter 3</a></td></tr><tr><td>10</td><td><a href="https://www.youtube.com/watch?v=kVlg8UHuNIE">Lecture 10- Circulating Objects in the Victorian Novel</a></td><td><a href="index.html#module-03">Chapter 3</a></td></tr><tr><td>11</td><td><a href="https://www.youtube.com/watch?v=smshATuWAc0">Lecture 11- Beginning Victorian Poetry: In Memoriam (1850)</a></td><td><a href="index.html#module-04">Chapter 4</a></td></tr><tr><td>12</td><td><a href="https://www.youtube.com/watch?v=fJBvgUCXQRc">Lecture 12- The Victorian Epic</a></td><td><a href="index.html#module-04">Chapter 4</a></td></tr><tr><td>13</td><td><a href="https://www.youtube.com/watch?v=O1V4wvS9l6M">Lecture 13- Geology, Ruins, and Mourning</a></td><td><a href="index.html#module-04">Chapter 4</a></td></tr><tr><td>14</td><td><a href="https://www.youtube.com/watch?v=Mw298q1o7mU">Lecture 14- Between Men: On Victorian Friendship</a></td><td><a href="index.html#module-04">Chapter 4</a></td></tr><tr><td>15</td><td><a href="https://www.youtube.com/watch?v=MHDbFx4JGCk">Lecture 15- Form, Content, and the Victorian Aesthetic</a></td><td><a href="index.html#module-05">Chapter 5</a></td></tr><tr><td>16</td><td><a href="https://www.youtube.com/watch?v=o7UN-lX3aTU">Lecture 16- Victorian Industry: Hard Times</a></td><td><a href="index.html#module-06">Chapter 6</a></td></tr><tr><td>17</td><td><a href="https://www.youtube.com/watch?v=pkvhefTlZHc">Lecture 17- Hard Times: Background (Author and Context)</a></td><td><a href="index.html#module-06">Chapter 6</a></td></tr><tr><td>18</td><td><a href="https://www.youtube.com/watch?v=7xCvsWzU-6A">Lecture 18- The Dickensian Worldview</a></td><td><a href="index.html#module-06">Chapter 6</a></td></tr><tr><td>19</td><td><a href="https://www.youtube.com/watch?v=BmtgyRQCvAo">Lecture 19- Utilitarianism and its Discontents</a></td><td><a href="index.html#module-06">Chapter 6</a></td></tr><tr><td>20</td><td><a href="https://www.youtube.com/watch?v=kTab--cG_cE">Lecture 20- Class in Victorian England</a></td><td><a href="index.html#module-06">Chapter 6</a></td></tr><tr><td>21</td><td><a href="https://www.youtube.com/watch?v=QmJytNCG3Q0">Lecture 21- Labor, Gender, and Economy</a></td><td><a href="index.html#module-06">Chapter 6</a></td></tr><tr><td>22</td><td><a href="https://www.youtube.com/watch?v=jXJnZ9vYeEs">Lecture 22 - Contrapuntal Reading, Manifest Orientalism: The Case of Thomas Macaulay’s “Minutes”</a></td><td><a href="index.html#module-07">Chapter 7</a></td></tr><tr><td>23</td><td><a href="https://www.youtube.com/watch?v=5zdI_PGRf3s">Lecture 23 - Thomas Macaulay’s “Minutes”</a></td><td><a href="index.html#module-07">Chapter 7</a></td></tr><tr><td>24</td><td><a href="https://www.youtube.com/watch?v=me05oEWY_Zg">Lecture 24 - Implications of Macaulay’s Minutes: The Case of Toru Dutt</a></td><td><a href="index.html#module-07">Chapter 7</a></td></tr><tr><td>25</td><td><a href="https://www.youtube.com/watch?v=FetyzvEuHP0">Lecture 25 - “Baugmaree”: The Unique Subjectivity of Toru Dutt</a></td><td><a href="index.html#module-07">Chapter 7</a></td></tr><tr><td>26</td><td><a href="https://www.youtube.com/watch?v=5KtGWZfpmXQ">Lecture 26 - “Baugmaree”: The Canonization of Toru Dutt in Victorian Literature</a></td><td><a href="index.html#module-07">Chapter 7</a></td></tr><tr><td>27</td><td><a href="https://www.youtube.com/watch?v=e7ps-O3xdLs">Lecture 27- The Other Victorians: Wonderful Adventures of Mrs Seacole in Many Lands (1857)</a></td><td><a href="index.html#module-08">Chapter 8</a></td></tr><tr><td>28</td><td><a href="https://www.youtube.com/watch?v=POtO5sKpy9c">Lecture 28- Wonderful Adventures of Mrs Seacole in Many Lands: Background (Author and Context)</a></td><td><a href="index.html#module-08">Chapter 8</a></td></tr><tr><td>29</td><td><a href="https://www.youtube.com/watch?v=dMWU4atD5yA">Lecture 29- Race, Gender, and Victorian Identity</a></td><td><a href="index.html#module-08">Chapter 8</a></td></tr><tr><td>30</td><td><a href="https://www.youtube.com/watch?v=Nevnq0caX1U">Lecture 30- Nursing and Care in Victorian Wars</a></td><td><a href="index.html#module-08">Chapter 8</a></td></tr><tr><td>31</td><td><a href="https://www.youtube.com/watch?v=aKoyhbfJQBk">Lecture 31- Victorianism and its English Borders</a></td><td><a href="index.html#module-09">Chapter 9</a></td></tr><tr><td>32</td><td><a href="https://www.youtube.com/watch?v=ev-1MBg5WUo">Lecture 32- Infrastructures of Care in Victorian Time</a></td><td><a href="index.html#module-09">Chapter 9</a></td></tr><tr><td>33</td><td><a href="https://www.youtube.com/watch?v=j4sVz7b524E">Lecture 33 - Aurora Leigh: Cultural, Social, and Economic Background</a></td><td><a href="index.html#module-10">Chapter 10</a></td></tr><tr><td>34</td><td><a href="https://www.youtube.com/watch?v=Aie-KLnZITw">Lecture 34 - Aurora Leigh: Historical Context of Victorian England of the 1840s and the early 1850s</a></td><td><a href="index.html#module-10">Chapter 10</a></td></tr><tr><td>35</td><td><a href="https://www.youtube.com/watch?v=ovEityg4CvQ">Lecture 35 - Aurora Leigh: Author’s Immediate Contexts</a></td><td><a href="index.html#module-10">Chapter 10</a></td></tr><tr><td>36</td><td><a href="https://www.youtube.com/watch?v=gdQ_SDgqIvU">Lecture 36 - Aurora Leigh: Reading the Text</a></td><td><a href="index.html#module-10">Chapter 10</a></td></tr><tr><td>37</td><td><a href="https://www.youtube.com/watch?v=1g91YIt6T3c">Lecture 37 - Aurora Leigh: Education</a></td><td><a href="index.html#module-10">Chapter 10</a></td></tr><tr><td>38</td><td><a href="https://www.youtube.com/watch?v=mS5yutw-qO8">Lecture 38 - “Goblin Market”: Background (Author and Context)</a></td><td><a href="index.html#module-11">Chapter 11</a></td></tr><tr><td>39</td><td><a href="https://www.youtube.com/watch?v=KPubl6P5qe0">Lecture 39 - “Goblin Market”: Religion</a></td><td><a href="index.html#module-11">Chapter 11</a></td></tr><tr><td>40</td><td><a href="https://www.youtube.com/watch?v=wt-XnIcjiOI">Lecture 40 - “Goblin Market”:  Intertextual Connections</a></td><td><a href="index.html#module-11">Chapter 11</a></td></tr><tr><td>41</td><td><a href="https://www.youtube.com/watch?v=cbkYDuJPPAY">Lecture 41 - “Goblin Market”: Allegory</a></td><td><a href="index.html#module-11">Chapter 11</a></td></tr><tr><td>42</td><td><a href="https://www.youtube.com/watch?v=hrI2l7tYmzE">Lecture 42 - Major events in the 1890s</a></td><td><a href="index.html#module-12">Chapter 12</a></td></tr><tr><td>43</td><td><a href="https://www.youtube.com/watch?v=qkGY6Cpj9fI">Lecture 43- The Sense of an Ending: Far From the Madding Crowd</a></td><td><a href="index.html#module-13">Chapter 13</a></td></tr><tr><td>44</td><td><a href="https://www.youtube.com/watch?v=I7M7lyAXHbM">Lecture 44- Far From the Madding Crowd: Background (Author and Context)</a></td><td><a href="index.html#module-13">Chapter 13</a></td></tr><tr><td>45</td><td><a href="https://www.youtube.com/watch?v=l4cXWcQHyrY">Lecture 45- The Fin de Siecle</a></td><td><a href="index.html#module-12">Chapter 12</a></td></tr><tr><td>46</td><td><a href="https://www.youtube.com/watch?v=InDg-9j18QE">Lecture 46- The Country and The City</a></td><td><a href="index.html#module-14">Chapter 14</a></td></tr><tr><td>47</td><td><a href="https://www.youtube.com/watch?v=t7229ROss3I">Lecture 47- Labor and Land</a></td><td><a href="index.html#module-14">Chapter 14</a></td></tr><tr><td>48</td><td><a href="https://www.youtube.com/watch?v=aRDdFwNcKoA">Lecture 48- Nature and Industry</a></td><td><a href="index.html#module-14">Chapter 14</a></td></tr><tr><td>49</td><td><a href="https://www.youtube.com/watch?v=LDpbay_azaw">Lecture 49- Decadence: The Strange Case of Dr Jekyll and Mr Hyde (1886)</a></td><td><a href="index.html#module-15">Chapter 15</a></td></tr><tr><td>50</td><td><a href="https://www.youtube.com/watch?v=AdGivcQ_4Lk">Lecture 50- The Strange Case of Dr Jekyll and Mr Hyde: Background (Author and Context)</a></td><td><a href="index.html#module-15">Chapter 15</a></td></tr><tr><td>51</td><td><a href="https://www.youtube.com/watch?v=363YTyxCU9Q">Lecture 51- The Self and the City</a></td><td><a href="index.html#module-16">Chapter 16</a></td></tr><tr><td>52</td><td><a href="https://www.youtube.com/watch?v=z2CQC4M4nxQ">Lecture 52- Crime and the Urban</a></td><td><a href="index.html#module-16">Chapter 16</a></td></tr><tr><td>53</td><td><a href="https://www.youtube.com/watch?v=tofkUQiYVz0">Lecture 53- The Victorian Senses</a></td><td><a href="index.html#module-17">Chapter 17</a></td></tr><tr><td>54</td><td><a href="https://www.youtube.com/watch?v=l5aPI_nrRXg">Lecture 54- The Novel and Entertainment</a></td><td><a href="index.html#module-17">Chapter 17</a></td></tr><tr><td>55</td><td><a href="https://www.youtube.com/watch?v=B355o9QEqCY">Lecture 55 - Popular periodical press in the Victorian era</a></td><td><a href="index.html#module-18">Chapter 18</a></td></tr><tr><td>56</td><td><a href="https://www.youtube.com/watch?v=B4m63uuKrqw">Lecture 56 - The Picture of Dorian Gray: Background (Author and Context)</a></td><td><a href="index.html#module-19">Chapter 19</a></td></tr><tr><td>57</td><td><a href="https://www.youtube.com/watch?v=lComHXsEGU4">Lecture  57 - The Picture of Dorian Gray: “Yellow Book” and its implications</a></td><td><a href="index.html#module-19">Chapter 19</a></td></tr><tr><td>58</td><td><a href="https://www.youtube.com/watch?v=aNJE2nbwxTo">Lecture 58 - The Picture of Dorian Gray: Evolution of the Novel</a></td><td><a href="index.html#module-19">Chapter 19</a></td></tr><tr><td>59</td><td><a href="https://www.youtube.com/watch?v=jUsiaHetT2E">Lecture 59 - Dracula: Background (Author and Context)</a></td><td><a href="index.html#module-20">Chapter 20</a></td></tr><tr><td>60</td><td><a href="https://www.youtube.com/watch?v=WtDKP1nwpu8">Lecture 60 - Dracula: England and its European Others</a></td><td><a href="index.html#module-20">Chapter 20</a></td></tr><tr><td>61</td><td><a href="https://www.youtube.com/watch?v=fsQSYm1Cc7A">Lecture 61 - Dracula: The Anxiety of Reverse Colonization</a></td><td><a href="index.html#module-20">Chapter 20</a></td></tr><tr><td>62</td><td><a href="https://www.youtube.com/watch?v=yfw76JbE0GQ">Lecture 62 - The Mill on the Floss: Background (Author and Context)</a></td><td><a href="index.html#module-21">Chapter 21</a></td></tr><tr><td>63</td><td><a href="https://www.youtube.com/watch?v=_8C0lXu8wcQ">Lecture 63 - The Mill on the Floss: Religion, Science, and Extraction</a></td><td><a href="index.html#module-21">Chapter 21</a></td></tr><tr><td>64</td><td><a href="https://www.youtube.com/watch?v=xTDG6feGEFo">Lecture 64 - The Mill on the Floss: Nature, Extraction, and Economy</a></td><td><a href="index.html#module-21">Chapter 21</a></td></tr></tbody></table></div><article id="map-lecture01-map"><h1 id="lecture01-map-lecture-1-source-map">Lecture 1 source map</h1>
+<p>Video fXykz7a20n4, 1771 seconds. Preferred track: fXykz7a20n4.en-6UJrWS5jR_I.json3, uploader supplied; exact authorship unverified. Automatic en track also retained for comparison.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Caption span</th>
+<th>Main question</th>
+<th>Source material</th>
+<th>Teaching extension / correction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>25–95 s</td>
+<td>How is course organized?</td>
+<td>Historical then theoretical introduction</td>
+<td>Reader explicitly separates acquisition and authored notes</td>
+</tr>
+<tr>
+<td>95–256 s</td>
+<td>Why start in 1837?</td>
+<td>Reign dates and earlier writers</td>
+<td>Distinguish chronological convention and explanatory claim</td>
+</tr>
+<tr>
+<td>257–489 s</td>
+<td>Does 1824 mark a transition?</td>
+<td>Byron, Carlyle, overlapping Romantic lives</td>
+<td>Anthology running case; succession as rhetorical construction; omit unverified biographical anecdote</td>
+</tr>
+<tr>
+<td>490–688 s</td>
+<td>What role does review culture play?</td>
+<td>Westminster, Whig and Tory journals</td>
+<td>Correct Exclusion Crisis to 1679–81; radical position is not neutrality</td>
+</tr>
+<tr>
+<td>689–795 s</td>
+<td>How does utility reorganize culture?</td>
+<td>Byron / Bentham contrast</td>
+<td>Distinguish efficiency from ethical utility; primary Bentham text</td>
+</tr>
+<tr>
+<td>796–1091 s</td>
+<td>What does crisis testimony establish?</td>
+<td>Greville, Dyott, Oliphant, Bulwer</td>
+<td>Perspective versus representative evidence; 1830s imaginative production counterexample</td>
+</tr>
+<tr>
+<td>1092–1367 s</td>
+<td>What changed in 1832?</td>
+<td>Redistribution, franchise, revolution interpretation</td>
+<td>Original statute; exclusion and counterfactual limits; do not rely on unverified totals</td>
+</tr>
+<tr>
+<td>1368–1584 s</td>
+<td>How does government investigate society?</td>
+<td>Inspection, Poor Law, statistics</td>
+<td>Enforcement mechanism; responsibility predates 1830s</td>
+</tr>
+<tr>
+<td>1585–1740 s</td>
+<td>How does print infrastructure change form?</td>
+<td>Paper, press, journals, sages</td>
+<td>Correct compressed steam/rotary chronology; separate enabling condition from sufficient explanation</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="lecture01-map-caption-and-source-cautions">Caption and source cautions</h2>
+<ul>
+<li>Uploader track omits Carlyle's quoted command at 296 seconds; verified in Sartor Resartus Book II, chapter IX.</li>
+<li>Automatic track reads later electorate as 83,000; uploader reads 813,000. Neither track independently verifies historical geography/estimation. Notes avoid these totals as fact.</li>
+<li>Recording says Carlyle born less than a month after Keats. Not used as fact; the useful intellectual point concerns overlapping cohorts.</li>
+<li>Names in auto track contain substantial errors. Uploader track is better but still imperfect.</li>
+<li>This mapping reflects sequential caption reading, not a claim of full audiovisual inspection.</li>
+</ul><p><a href="https://github.com/az9713/nptel-victorian-literature-notes/blob/main/sources/lecture01-map.md">Markdown source</a> · <a href="#ledgers">Ledger index</a></p></article><article id="map-lectures02-10-map"><h1 id="lectures02-10-map-sequential-caption-map-lectures-210">Sequential caption map: Lectures 2–10</h1>
+<p>All timestamps are seconds from normalized uploader-supplied tracks in source-manifest.json. Entries follow caption order. Spans include the next transition; closing music/thanks is not substantive coverage. These maps support coverage, not a claim of full audiovisual inspection. A discrepancy belongs to the retrieved caption unless verified against the recording.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Lecture</th>
+<th>Source spans and substantive transitions</th>
+<th>Notes destination</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>26–258 Mill/Carlyle and spirit-of-age essays; 258–530 diagnosis, medical metaphors, self-consciousness; 530–690 incomplete transition and ethical value; 690–935 social positions and literary livelihood; 935–1252 clothes, satire, fictional professor/editor and genre; 1252–1389 conversion and work; 1389–1635 Mill's crisis, feeling, women's rights; 1635–1725 agreement and later divergence</td>
+<td>Module 2 §§2.1–2.3</td>
+</tr>
+<tr>
+<td>3</td>
+<td>26–339 inheritance/loss and Desai; 339–584 legacies of modernity and domination; 584–750 Said's life/books and range; 750–953 discourse/knowledge and the constructed Orient; 953–1218 geographical generalization and stereotype/binary; 1218–1396 manifest/latent and fiction</td>
+<td>Module 2 §2.4</td>
+</tr>
+<tr>
+<td>4</td>
+<td>26–193 institutional/discursive interconnection; 193–304 productive power and pleasure; 304–441 Indiana Jones and then-current news examples; 441–580 postcolonial and neocolonial persistence; 580–766 Culture and Imperialism, act of reading; 766–859 scale-of-empire claims; 859–966 Dombey example; 966–1082 Said and Gikandi; 1082–1259 Rhodes/commemoration and humanism; 1259–1520 English education/Macaulay preview</td>
+<td>Module 2 §§2.5–2.6; Macaulay developed in later dedicated module</td>
+</tr>
+<tr>
+<td>5</td>
+<td>26–204 inheritance/extraction problem; 204–458 accountability and blame; 458–625 literary power/Felski and worldliness; 625–745 act of reading not automatic verdict; 745–1056 musical counterpoint, imperialism, resistance; 1056–1393 Mansfield Park/Antigua/household plot; 1393–1447 Australia/Great Expectations and India/Vanity Fair; 1447–1588 metropolitan and other histories, speech and silence</td>
+<td>Module 2 §2.7 and exercises</td>
+</tr>
+<tr>
+<td>6</td>
+<td>26–379 overview of Victorian historical/literary features; 379–627 women's authorship, pseudonyms, governess; 627–809 Jane/Brontë/context; 809–931 family and marriage; 931–1028 religious models; 1028–1129 class; 1129–1241 gender and mobility; 1241–1312 beauty/character; 1312–1416 Gothic/Rochester; 1416–1554 five settings and retrospective formation; 1554–1864 biography/authorship/reception; 1864–1998 imperial references; 1998–2112 morality and institutional questions</td>
+<td>Module 3 §§3.1–3.2, 3.5, 3.7</td>
+</tr>
+<tr>
+<td>7</td>
+<td>25–149 female labels/Patmore; 149–405 religious binary/respectability; 405–633 poem, pleasure, asymmetry; 633–706 Ruskin and feminist critique; 706–858 Woolf and writer's internal censorship; 858–1056 home, manners, public/private; 1056–1374 later critical afterlives including Rich/Gilbert/Gubar; 1374–1512 Jane and marriage order; 1512–1763 purity, angel/demon, monstrosity and Auerbach; 1763–1868 persistence and conclusion</td>
+<td>Module 3 §3.3</td>
+</tr>
+<tr>
+<td>8</td>
+<td>26–248 ideals and sexual assumptions; 248–438 occupational census limitations and historians; 438–630 education/professional exclusion; 630–852 marital and workplace subordination; 852–1050 teaching and unequal pay/curriculum; 1050–1282 factory/home/service/child labor; 1282–1402 unions/equal pay; 1402–1630 authorship/pseudonyms, nursing/retail/clerks/publishing; 1630–1723 Dorothea; 1723–1775 Jo March; 1775–1921 literary subversion and conclusions</td>
+<td>Module 3 §3.4</td>
+</tr>
+<tr>
+<td>9</td>
+<td>26–166 companionate ideal and later terminology; 166–324 meeting/advertising; 324–487 courtship, engagement, tokens, letters; 487–746 emotional satisfaction and later Lindsey/film example; 746–843 unmarried property and marriage; 843–1076 letters, conduct, ideals/constraints; 1076–1245 familiar/cousin unions, Roger/Agnes; 1245–1405 illness/disability, familiarity, property; 1405–1632 Jane/Rochester/St John and vocation/care; 1632–1729 disability, Mill and Norton; 1729–1757 open research questions</td>
+<td>Module 3 §3.5, exercise 4</td>
+</tr>
+<tr>
+<td>10</td>
+<td>26–260 objects/exhibition/consumption; 260–455 debris and ordinary artifacts; 455–604 material turn/thing theory; 604–796 subject/object, Armstrong/Jane; 796–947 Fanny, Turkish Bath, captivity and pregnancy/trauma; 947–1058 albums, relics, books, handiwork; 1058–1149 novelty test; 1149–1391 hair, lover's eyes, miniatures/scale/fantasy; 1391–1648 residues, contingency, hoards; 1648–1776 exchange value/money/archive; 1776–1983 valentines/post/desks/object lesson/book materiality; 1983–2078 three critical approaches/commodity; 2078–2179 property/wills/Dodsons; 2179–2263 object/thing and bazaars; 2263–2419 shelves/collecting/aquarium/busts/taste</td>
+<td>Module 3 §§3.6–3.7</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="lectures02-10-map-verification-and-correction-ledger">Verification and correction ledger</h2>
+<ul>
+<li>Mill Autobiography: first edition 1873; 1874 is a later edition. Chapter V gives Wordsworth and other influences important roles. Do not infer a medical cause of crisis from intellectual brilliance.</li>
+<li>Mill's Company employment and Carlyle's freelance work describe distinct material positions; neither proves absence of work/dependency. Do not inherit caption claim that earliest universities were German.</li>
+<li>Desai's novel and Booker award: 2006, verified with Booker institutional record.</li>
+<li>Orientalism: attributed critical framework, not empirical proof that all knowledge is false. Histories of slavery/racism/inequality predate Victorian period; their persistence must not be declared ended.</li>
+<li>Dombey: primary context supports narrative irony; not automatically Dickens's straightforward endorsement.</li>
+<li>Mansfield Park: difficulties in Antigua do not explicitly specify a rebellion. Do not turn reconstruction into narrated event.</li>
+<li>Jane Eyre: initial acceptance precedes bigamy revelation; class alone does not explain flight. Creole is not proof of specific ancestry. Fictional representation is not clinical diagnosis. Brontë death's medical cause omitted as unnecessary/unverified.</li>
+<li>Schooling: 1870 provision versus 1880 compulsory attendance, verified Parliament chronology.</li>
+<li>Property: married and unmarried positions differ; common-law coverture includes important equitable qualifications. Original 1882 statute used for consequential claims.</li>
+<li>Companionate marriage: later reformers and film are labeled later, not Victorian evidence. Disability does not establish desexualization or equality; novel's ending resists that categorical claim.</li>
+<li>Thing theory: Brown article 2001, book 2003. Modern critics' wording is paraphrased rather than reproduced extensively.</li>
+</ul><p><a href="https://github.com/az9713/nptel-victorian-literature-notes/blob/main/sources/lectures02-10-map.md">Markdown source</a> · <a href="#ledgers">Ledger index</a></p></article><article id="map-lectures11-15-map"><h1 id="lectures11-15-map-sequential-caption-map-lectures-1115">Sequential caption map: Lectures 11–15</h1>
+<p>Timestamps in seconds from source-manifest's preferred English caption tracks. Major spans follow sequential reading. An oral claim and its caption representation are distinguished: no defect is attributed to a lecturer without audiovisual confirmation.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Lecture</th>
+<th>Source span and substantive transition</th>
+<th>Destination</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>11</td>
+<td>26–170 Victorian poetry overview and range; 170–380 Romantic inheritances, Tennyson/Browning and Armstrong; 380–498 Mariana, scenery and subjectivity; 498–642 dramatic monologue and imaginary speakers; 642–798 long-form experiments (Ring and Book, Princess, Memoriam, Maud, Idylls); 798–980 subjective/objective perception, Carlyle and Arnold; 980–1114 doubt, geology/evolution, Hallam; 1114–1313 faith/knowledge, sequence, religious argument; 1313–1530 later memoirs/science, Lyell, teleological future; 1530–1663 ship/bird and insufficiency of words; 1663–1855 communion/XCV; 1855–1928 XCVI, honest doubt and qualified resolution</td>
+<td>Module 4 §§4.1–4.4 and 4.5</td>
+</tr>
+<tr>
+<td>12</td>
+<td>26–218 epic ambition and classical models; 218–396 Homer reception, forms, national/political/religious claims; 396–577 critical debate and tradition; 577–725 Victorian changes and distinct voices; 725–986 Tennyson's range, Mariana/Charge/Idylls; 986–1096 Barrett Browning, woman poet/slavery/children; 1096–1355 Hopkins, inscape, sprung rhythm, Pied Beauty/Windhover; 1355–1555 Arnold and plurality; 1555–1688 Virgil reception and Ode; 1688–1954 return to In Memoriam themes; 1954–2084 Mill/soliloquy, monologue, visual/musical media</td>
+<td>Module 4 §§4.1–4.5</td>
+</tr>
+<tr>
+<td>13</td>
+<td>26–196 geology/archaeology, institutions and imagination; 196–294 Time Machine and entropy; 294–494 progress/insecurity and modern environmental extension; 494–695 mortality/mourning questions; 695–879 Albert/Wellington funerals and trade; 879–1091 undertakers, prices, display and Veblen; 1091–1223 drapers/stock/GeorgeIV/Victoria and economic disruption; 1223–1524 melancholy, conscience, Arnold/Goethe/Wordsworth/Schiller; 1524–1726 morbidity as theme/form/critical accusation; 1726–1891 death-culture categories, good death and pressure on mourners</td>
+<td>Module 4 §§4.6–4.7</td>
+</tr>
+<tr>
+<td>14</td>
+<td>26–118 heroic friendship, David/Jonathan and Achilles/Patroclus; 118–243 networks and women's friendships/Marcus; 243–469 social masculinity, institutions, schools/clubs; 469–653 homosociality, desire, anachronism and Oulton; 653–781 Armadale, Bourrier, disability/normative masculinity; 781–978 sexual identities, legal risk, urban subcultures, Foucault; 978–1156 class/self-command/nation; 1156–1336 games, muscular Christianity, empire/Kipling/later analogies; 1336–1508 flight from domesticity, gender performance and conclusion</td>
+<td>Module 4 §4.8; contemporary causal health claims deliberately not adopted</td>
+</tr>
+<tr>
+<td>15</td>
+<td>26–179 aesthetics/Aestheticism, chronology and fin de siècle; 179–343 artists/designers and satire/teapot; 343–471 Rossetti/BurneJones/Whistler and musical titles; 471–543 Ruskin trial and Whistler's later polemic; 543–632 influences and sensory association; 632–794 decorative arts, Red House/Morris and House Beautiful; 794–894 markets/Wilde/Japanese design; 894–1010 Cameron/photographic interpretation; 1010–1131 Doulton sanitary/decorative production; 1131–1248 Greek reception, beauty/science; 1248–1321 dandy/artificiality/urbanity; 1321–1448 later Bell/Eagleton theories; 1448–1579 beauty/ideology, Wilde1895 and continuing influence</td>
+<td>Module 5 §§5.1–5.6</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="lectures11-15-map-consequential-qualifications">Consequential qualifications</h2>
+<ul>
+<li>In Memoriam (1850) precedes Origin of Species (1859). Earlier geology/natural history and later recollections are distinguished. No direct response to unpublished Darwin book is asserted.</li>
+<li>Section numbering depends on edition. The linked 1850 text is an early edition; common later numerals such as XCV/XCVI require matching actual words. No unverified total section count is used as a foundational claim.</li>
+<li>Formal stanza reading is interpretive, not scientific proof about grief. Lyric speaker and historical author are not simply identified.</li>
+<li>Geology, archaeology, entropy, evolution, teleology and atheism are distinct concepts. Social/narrative entropy is an analogy requiring explanation.</li>
+<li>Anthropocene: formal-epoch proposal rejected in 2024; official ICS statement used, broader environmental concept distinguished.</li>
+<li>Mortality/life-expectancy figures in caption lack sufficiently specific denominator/attribution for reuse. They are omitted as numerical facts, not silently corrected.</li>
+<li>Friendship is neither automatically sexual nor automatically nonsexual. Historical classifications and criminalization matter. No current suicide-rate causal claim is inherited from the lecture.</li>
+<li>Ruskin/Whistler: nominal farthing damages do not prove a court's adoption of a theory of art. Contemporary correspondence used for legal-outcome qualification.</li>
+<li>Bell1914/Eagleton are later theories, not all Victorian artists' expressed commitments. Aesthetic autonomy does not mean historical independence or absence of meaning.</li>
+</ul><p><a href="https://github.com/az9713/nptel-victorian-literature-notes/blob/main/sources/lectures11-15-map.md">Markdown source</a> · <a href="#ledgers">Ledger index</a></p></article><article id="map-lectures16-21-map"><h1 id="lectures16-21-map-sequential-caption-map-lectures-1621">Sequential caption map: Lectures 16–21</h1>
+<p>All six preferred uploader-supplied English tracks were read sequentially. Times are seconds from the normalized caption files, not audiovisual verification. The intervals identify substantive transitions, including contextual examples; repeated introductions, thanks, and enumerative repetition are grouped. Module 6 is the destination. Captions do not establish the truth of a historical or philosophical claim, nor whether a defect originates in transcription or speech.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Lecture / recording</th>
+<th>Sequential source spans and major topics</th>
+<th>Notes destination</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>16 / o7UN-lX3aTU</td>
+<td>26–190 introduction, machinery/textiles/coal/migration and Coketown; 190–371 Dickens childhood, factory regulation, Engels; 371–627 utility, education, marriage/divorce and contemporary satirical reception; 627–883 class satire, machinery/hunger, Bounderby/Stephen, unions/Tolpuddle/Chartism; 883–1139 serial publication, Preston, Stephen and condition-of-England writing; 1139–1384 false self-made history, Stephen and pollution; 1384–1664 Gradgrind, Bounderby and the full human person; 1664–1866 Sissy/class, Slackbridge/organization, education; 1866–2023 condition-of-England novel comparisons, subtitle and satire's purpose</td>
+<td>§§6.1–6.6; political context and legal qualifications beside claims</td>
+</tr>
+<tr>
+<td>17 / pkvhefTlZHc</td>
+<td>26–170 childhood labor/debt prison; 170–337 schooling, reporting, vulnerable children, early publications; 337–493 marriage/Ternan, divorce and reception including Orwell; 493–723 essays/journalism, Household Words, industrial city and Carlyle; 723–1025 school, Gradgrind children/Sissy, robbery, Harthouse/Louisa, escape, Sparsit/Pegler and outcomes; 1025–1289 pollution/monotony, Stone Lodge, countryside and abandoned pits; 1289–1545 natural/mechanical time, clock, Stephen/Bounderby and Hands; 1545–1683 crammed knowledge, social valuation, Childers/time/money; 1683–1854 self-made fraud and conclusion</td>
+<td>§§6.1–6.6; plot organized around evidence, education, heart, reciprocity, and constraints rather than a separate synopsis</td>
+</tr>
+<tr>
+<td>18 / 7xCvsWzU-6A</td>
+<td>26–215 industrialism and Dickens career; 215–385 Oliver Twist/Poor Law, visual perspective, Barnaby Rudge/Varden, Nell/city; 385–568 decentered viewer, blindness trope and hearing, Babbage/Jordan; 568–734 materialism/modern well-being, eudaimonia and three economic novels; 734–945 Micawber, Jaffe and modern comparisons; 945–1297 Dombey/Edith, status and Florence; 1297–1469 ending and Little Dorrit; 1469–1709 Veneerings/Our Mutual Friend, human bonds and practical Christianity</td>
+<td>§6.7 and institutional context in §6.8; primary Hard Times remains recurring case, other novels function as explicitly differentiated comparative examples</td>
+</tr>
+<tr>
+<td>19 / BmtgyRQCvAo</td>
+<td>26–203 moral/political problems, Bentham, utility/cost/asceticism/community; 203–386 aggregation, intensity/duration/certainty/remoteness, fecundity/purity/extent; 386–645 moral doctrine, Poor Law 1834, Dickens/Oliver/Merdle/Havisham/Scrooge; 645–892 Hard Times, letter/context, three narrative strands, teaching/M'Choakumchild; 892–1084 Sissy's wealth/starvation answers, Bitzer and Bounderby; 1084–1326 home education, Sissy's influence, laws/muddle/capitalism/mammon; 1326–1548 comic form, pollution/repetition and alternative ethics; 1548–1618 industrial reform/conclusion</td>
+<td>§§6.3–6.6, with primary Bentham/Mill distinctions and Book III chVIII counterreading</td>
+</tr>
+<tr>
+<td>20 / kTab--cG_cE</td>
+<td>25–264 definitions/upper-middle-working categories and income/education; 264–557 professions/middle class and working people; 557–697 underclass/prostitution/CD Acts/children; 697–828 illegitimacy/Poor Law/baby farming; 828–1022 separate spheres, domestic burden, criminalization/police/transportation; 1022–1241 voting/parliament and clothing/status; 1241–1375 work/industrialization/factory management; 1375–1578 Comte/positivism and Smith; 1578–1671 self-reliance/class conclusion</td>
+<td>§6.8, with class decomposed into several variables and legal/voting chronology corrected</td>
+</tr>
+<tr>
+<td>21 / QmJytNCG3Q0</td>
+<td>26–131 separate spheres/family wage; 131–317 diversity and microhistory; 317–530 Lancashire census/employment/pay comparisons; 530–780 recording/underrecording/gender bias/literacy; 780–972 social change/New Woman/ideology; 972–1151 long-run welfare/demography; 1151–1279 resources/Malthus, Irish famine and fertility; 1279–1444 motherhood/family restriction; 1444–1651 poverty debate, transport/trade/machinery and proletariat; 1651–1728 Toynbee, reform, conclusion</td>
+<td>§6.9; quantitative claims without defined studies/denominators are discussed methodologically rather than recycled as established figures</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="lectures16-21-map-consequential-correction-and-qualification-ledger">Consequential correction and qualification ledger</h2>
+<ul>
+<li>Industrialization predates Victoria's accession. Caption chronology suggesting an initial continental process later reaching England is not inherited. Engels's book appeared in German in 1845, distinct from observation dates.</li>
+<li>Utility is not egoism. Bentham's temporal remoteness, fecundity, purity and extent were checked against chapter IV; Mill's consideration of others and kinds of pleasure prevents treating every selfish Dickens character as a definitive philosophical utilitarian.</li>
+<li>M'Choakumchild is the teacher, not the school's name. Sissy's circus connections are not evidence that she keeps working there to pay school fees. No such invented plot is used.</li>
+<li>The horse and wealth/starvation scenes and Book III chapterVIII were checked in the novel. Bitzer's anatomical heart does not answer an ethical appeal, but Tom's actual guilt and Stephen's wrongful suspicion remain relevant. Compassion does not erase the counterclaim of accountability.</li>
+<li>Stephen's death follows a fall into an abandoned shaft and rescue; lack of money alone is not an adequate causal summary. Caption inconsistencies about Sissy/Louisa on a countryside walk are not resolved by blaming the lecturer. The notes avoid relying on that misidentification.</li>
+<li>Trade unions existed. Tolpuddle prosecution used unlawful-oaths law. Dickens's Slackbridge is a political representation, not an empirical census of unions.</li>
+<li>Modern well-being research named in L18 is treated as a conceptual comparison; no unverified psychological experiment, universal outcome, or clinical claim is adopted. Blindness-as-insight is identified as a trope, not a property of blind people.</li>
+<li>“Working class” does not mean exclusively unskilled. Wealth, occupation, title, education and rights are distinct. The1867/1884 reforms did not create universal suffrage; some qualified working men voted before 1884.</li>
+<li>Poor Law 1834 is not an instantaneous blanket prohibition of all outdoor relief. CD legislation was a coercive regulatory scheme in designated contexts, not simply the legalization of prostitution. The primary statutes are linked.</li>
+<li>Comte's positivism is not ordinary optimism; Smith is not reduced to a universal no-government rule. Smith's BookV educational discussion is a counterexample to that caricature.</li>
+<li>Census underrecording is occupation-, locality-, date- and procedure-dependent. A successful Lancashire case does not prove complete recording of all women's work, and an identified bias does not alone measure missing work.</li>
+<li>Aggregate wage gaps do not by themselves measure unequal pay for identical tasks. Caption percentages without full study/denominator are not reproduced as established numerical findings.</li>
+<li>Malthus's conditional unchecked-growth claim is distinguished from a prediction that checks never occur. Irish Great Famine is 1845–1852 in the National Archives of Ireland guide, not 1901.</li>
+<li>No claim that industrialization benefited everyone follows from a later mean income. Distribution, timing, exposure, welfare definition and counterfactual remain explicit.</li>
+</ul>
+<h2 id="lectures16-21-map-primary-checking">Primary checking</h2>
+<p>Standard Ebooks full <em>Hard Times</em> was retrieved and selected scenes inspected: Book I chaptersII/IX and Book III chapterVIII especially. Bentham chapter IV and Mill chapter II, Engels publication record/text, Smith BookV, Poor Law 1834, CD Act 1866, Parliament's reform chronology, Tolpuddle museum and Irish National Archives were checked for consequential qualifications. Authored notes link the exact supporting resources beside the claims. No full audiovisual inspection or independent specialist review is claimed.</p><p><a href="https://github.com/az9713/nptel-victorian-literature-notes/blob/main/sources/lectures16-21-map.md">Markdown source</a> · <a href="#ledgers">Ledger index</a></p></article><article id="map-lectures22-26-map"><h1 id="lectures22-26-map-sequential-caption-map-lectures-2226">Sequential caption map: Lectures 22–26</h1>
+<p>Preferred English uploader tracks were read in sequence. Times below are caption seconds. Module7 follows the same substantive progression while consolidating repetition and turning examples into a sustained interpretive argument. A caption defect is not attributed to a lecturer without audiovisual evidence.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Lecture / recording</th>
+<th>Sequential source spans and major topics</th>
+<th>Destination</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>22 / jXJnZ9vYeEs</td>
+<td>26–101 introduction/contrapuntal reading/Mansfield recap; 101–270 Jane Eyre, Jamaica/India, Bertha and Spivak; 270–470 marriage/wealth/fire and plot claims; 470–827 Jane's voice, St John/India, critical imperial reading; 827–1061 Said, racial claims of Carlyle/Ruskin/Macaulay and cultural/military authority; 1061–1218 imperial expansion/Minute/funding; 1218–1453 English/Arabic/Sanskrit, historical Orientalists, WilliamJones/Kalidasa; 1453–1628 useful expenditure, vernaculars, admitted lack of language knowledge and library shelf comparison; 1628–1772 claimed assent of opponents, hierarchy, transition to Dutt</td>
+<td>§§1–3; racial claims treated as historical positions, not narrator-endorsed facts; chronology chart not recast as independent verified dataset</td>
+</tr>
+<tr>
+<td>23 / 5zdI_PGRf3s</td>
+<td>26–183 problem/fund/usefulness; 183–432 author/audience/power, intermediary governance, languages and claimed evidence; 432–637 library ranking, English/Arabic/Sanskrit, genres/sciences; 637–857 existing political power, projected commerce/global English; 857–1100 benevolence frame, science/religion, decontextualized myth comparisons; 1100–1321 limited means, cultural intermediary class, identity formula; 1321–1532 delegated vernacular education/future cultural change; 1532–1677 Viswanathan and effects beyond program/Dutt</td>
+<td>§§2–4, with intention/mechanism/outcome/source-type distinctions</td>
+</tr>
+<tr>
+<td>24 / me05oEWY_Zg</td>
+<td>26–231 predictions and Dutt as test, 1856–77; 231–375 Bengali/international formation, Serampore/print/reform, family books/translation; 375–573 education/print context; 573–735 Gosse/1882 memoir, his religious background comparison, 1876 Examiner orange pamphlet; 735–961 material foreignness, siblings/education, Europe 1869, France/Cambridge, return 1873; 961–1156 frail-body narrative, Sheaf/French translations, praise and uneven prosody; 1156–1377 French reception, Bader translation proposal, policy limits and French romance; 1377–1593 Gosse's racial authenticity/whiteness claim and recognition; 1593–1678 cost of recognition/conclusion</td>
+<td>§§4–5; precise primary memoir checking, no diagnosis from rhetoric or inherited racial genealogy</td>
+</tr>
+<tr>
+<td>25 / FetyzvEuHP0</td>
+<td>26–285 policy vs individual subjectivity; 285–497 Baugmaree, Gosse's recommended native legends, Prehlad/Savitri/JogadhyaUma and European competition; 497–707 native-informant role, ancient/modernIndia hierarchy and alternative genealogy; 707–1048 sonnet, octave/sestet, Petrarch/Milton/Barrett and variations; 1048–1245 Shakespearean structure, volta and McKay America; 1245–1484 garden poem, end words/rhyme, trumpet and turn; 1484–1646 Victorian recognition/national purity, Dutt's form/conclusion</td>
+<td>§§5–7; all named formal examples receive a specific function, no complete poems reproduced in authored notes</td>
+</tr>
+<tr>
+<td>26 / 5KtGWZfpmXQ</td>
+<td>26–359 canon/recognition, Macaulay and unintended Dutt; 359–621 forms and hybrid Baugmaree; 621–863 rereading/trumpet/turn/space; 863–1147 English intertexts, 1874 letter to Mary Martin, Browning Home-Thoughts and gaudy flower; 1147–1391 Wordsworth poetics, gaudy/allusion and Dutt's reading; 1391–1648 letter, hybridity/nationality, returnCalcutta and gendered mobility; 1648–1808 ScornNotTheSonnet, attribution/rhyme/trumpet/Milton genealogy; 1808–1911 cosmopolitan literary history/conclusion</td>
+<td>§§6–8; intertextual evidence separated from intent and formal similarities checked against primary line endings</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="lectures22-26-map-consequential-correction-and-qualification-ledger">Consequential correction and qualification ledger</h2>
+<ul>
+<li><em>Jane Eyre</em> Chapter27 was checked. Rochester's first marriage has a financial context, but Thornfield is not an inheritance through Bertha. Jane is away at the time of the final fire. “Creole” alone does not establish Black ancestry. Rochester's self-exculpatory account is not impartial clinical or marital evidence.</li>
+<li>St John's anticipated Indian mission is distinguished from repeated previous Indian trips. No unsupported explicit anti-sati campaign is attributed to the novel. Spivak's critical argument is a later interpretation of imperial subject formation, not a license to alter plot events.</li>
+<li>Minute dated2 February 1835, Council of India context, not a Westminster parliamentary speech. Educational-fund legal context is distinguished from a modern currency-conversion anecdote. Historical Orientalists and Said's critical use of Orientalism are not equated without explanation.</li>
+<li>Macaulay's statements of opponents' agreement and cultural inferiority remain claims to analyze, not verified consensual judgments. Practical utility resulting from political power does not establish intrinsic literary superiority.</li>
+<li>Proposed intermediaries are culturally educated subjects, not a biologically mixed-race group. Policy intention, institutional implementation, individual appropriation and long-run effects are separate evidence classes. Dutt is not a representative statistical policy outcome.</li>
+<li>Toru Dutt 1856–77; <em>Ancient Ballads and Legends of Hindustan</em> first edition 1882. Gosse's memoir is checked through a scan-linked primary transcription; the Gutenberg accessible index can show an 1885 edition, so first-edition dating also uses the Library of Congress record.</li>
+<li>Gosse's recollection of 1876 discovery is his retrospective account. His generosity and his constraints coexist. The memoir's racial Arya/Dasyu/skin-color history is not accepted as established science or population history.</li>
+<li>No medical cause is inferred from Gosse's frail-body/productivity rhetoric. Bader correspondence documents a proposed translation; it does not establish publication of a completed translation. Gosse's denominational background is not needed for the literary argument and no caption-derived Anglican classification is inherited.</li>
+<li>Dutt's multilingual/family/travel formation is not explained entirely by a single educational Minute. Her Christian background and Sanskrit/legendary interests coexist; Gosse's “pure Hindu” classification is the critic's language, not a complete identity description.</li>
+<li>Italian/Petrarchan labels overlap. Volta is rhetorical, not an automatic line-number event. Barrett's Sonnet43 sestet is CDCDCD, not three consecutive couplets. McKay's <em>America</em> is 1921, a later comparison.</li>
+<li>Dutt's Baugmaree is ABBAABBA CDCDEE. Line8 is a sensory climax; line 9's “But” is stronger evidence for the major syntactic/formal turn. “Ranges” modifies bamboo, not proven hills beyond the garden. Trumpet is a simile/sensory comparison, not a report of actual trumpet playing.</li>
+<li>Browning's <em>Home-Thoughts, from Abroad</em> has 20 lines in the checked PoetryFoundation text; it is not a sonnet. Dutt's documented reading and shared landscape concerns support comparison without proving a specific formal borrowing. Later editions may print lines differently, but that does not make this poem a14-line sonnet.</li>
+<li><em>ScornNotTheSonnet</em> is Wordsworth's, not Shakespeare's. Its actual pattern is ABBAACCA DEDEFF, not identical to Dutt'sABBAABBA CDCDEE. Its Milton/trumpet passage concerns the sonnet tradition; an interpretation connecting epic angels is not an explicit identification in the poem.</li>
+<li>Shared words or images can motivate an intertextual reading without proving intended allusion. European intertexts must not displace close reading of Dutt's own achievement. Gendered restrictions on mobility are contextual possibilities, not a reason to declare every garden image a literal prison.</li>
+</ul>
+<h2 id="lectures22-26-map-primary-checking-and-retained-material">Primary checking and retained material</h2>
+<ul>
+<li>Macaulay Minute PDF/transcription, full Jane Eyre HTML, Wordsworth/Browning primary poem pages, Dutt garden poem at University of Toronto RPO, and a Connecticut College scan of Gosse/Dutt selections retained in sources/primary where direct retrieval succeeded. fetch-log.json records successful and unsuccessful fetches; failed HTML bodies are not retained as primary text.</li>
+<li>Gosse's full introductory memoir read through the Wikisource primary transcription with scan links; direct local request returned403 and is not treated as a successful archival acquisition. The source is linked in the notes. A local PDF scan containing the memoir supplies an additional retained reference, not a claim of OCR validation.</li>
+<li>Source-dependent line-count/rhyme/plot/fund claims are checked against the primary works. No full audiobook/video review or independent expert review is claimed. Literary interpretations and worked exercises are original teaching constructions.</li>
+</ul><p><a href="https://github.com/az9713/nptel-victorian-literature-notes/blob/main/sources/lectures22-26-map.md">Markdown source</a> · <a href="#ledgers">Ledger index</a></p></article><article id="map-lectures27-32-map"><h1 id="lectures27-32-map-sequential-caption-map-lectures-2732">Sequential caption map: Lectures 27–32</h1>
+<p>All six preferred English tracks were read sequentially. Times are seconds in normalized caption files. Module 8 covers 27–30; Module 9 covers 31–32. The maps preserve major transitions while the notes consolidate repeated biography and turn examples into coherent arguments. Neither a caption nor an uploader-supplied track proves a claim true or a transcription human-authored. No defect below is attributed to the lecturer without audiovisual confirmation.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Lecture / recording</th>
+<th>Sequential source spans and major topics</th>
+<th>Destination</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>27 / e7ps-O3xdLs</td>
+<td>26–187 memoir, free-born Creole, maternal medical lineage, Crimean service;187–280 reputation/revival/canon and identity;280–402 travel, gaze, adventure quest;402–540 bereavement/fire, Panama, hotels, cholera and post-mortem;540–719 military connections, refusal, independent venture, food/drugs;719–858 Russell/testimonial/reception and war narrative;858–1123 autobiography and colonial subjecthood, color, London street harassment, insider/outsider;1123–1263 lazy-Creole stereotype, imperial cost, portraits/medals;1263–1389 dress, priority claims and later public controversy;1389–1564 memory, matrilineal skill, Smith/Watson and Griffiths frameworks, mimicry;1564–1805 work/adventure, maternal allegiance, Nightingale and Scutari, commerce/care;1805–1941 curriculum, bankruptcy, inexact historian, support and retrospective identity;1941–2003 imperial language, recognition and subversion</td>
+<td>Module 8 §§8.1–8.6,8.9 and exercises; medical efficacy and superlatives explicitly separated from narrated claims</td>
+</tr>
+<tr>
+<td>28 / POtO5sKpy9c</td>
+<td>26–210 biography/free status/mother/doll, travel and knowledge;210–289 marriage, fire, bereavement, cholera;289–428 Panama treatments/illness, Jamaica/yellow fever, Up-ParkCamp and attachment;428–625 war causes/dates/allies/technologies and Nightingale mission;625–800 conditions, mortality, official rejection and color-prejudice questions;800–955 nursing class/race, independent funding/Day/hotel, maternity and frontline;955–1135 stock/peace/bankruptcy, Russell, testimonial and fundraising;1135–1339 disappointed returning soldier, affect and imperial belonging;1339–1517 later life/Jamaican commemoration/grave revival;1517–1666 republication,2004poll,2016statue,2020hospital and comparative legacy;1666–1924 exclusion, racialized bodies, political affect and retrospective role-model conclusion</td>
+<td>Module 8 §§8.1–8.5,8.8–8.9; questionable quantities, motives, birthplace/anniversary contradictions not adopted</td>
+</tr>
+<tr>
+<td>29 / dMWU4atD5yA</td>
+<td>26–129 hierarchy/gender/class/separate spheres;129–269 imperial masculinity, Haggard, taxonomy/body;269–401 race/religion/science/phrenology/civilization and sati;401–558 Edwardes/Japanese brothels and competing gender judgments;558–770 Shohat/Nussbaum, Freudian/DeMause/Gay/Said explanations and critique;770–913 administration/indirect-rule examples, Baartman and causal primacy of gender;913–1005 novel/marriage/odd women/desire and occupational visibility;1005–1153 whiteness, embodied race and Anglo-Saxon/Celtic origin stories, synchronic/diachronic;1153–1280 Fagin/antisemitism, mutable representations, Said and scientific/polemical genres;1280–1415 Macaulay/Burke/Carlyle, national borders and Freedman's Otherness framework;1415–1613 Jewish representations across genres, Arnold's Hebraism, Anglo-Jewish authors/assimilation/resistance;1613–1841 Macaulay's Jewish-rights/Indian-education comparisons, religion, gender, Englishness and imperial identity</td>
+<td>Module 8 §§8.6–8.7; critique of deterministic race/gender hierarchy and teleological antisemitism; distinctions among representation, law and lived identities</td>
+</tr>
+<tr>
+<td>30 / Nevnq0caX1U</td>
+<td>26–136 nursing records, monthly nurses/midwives/sick nurses;136–284 York/Bennett/Tebutt/Widmer, charity and hospital/dispensary;284–411 Martineau FemaleIndustry, employment and Gamp;411–595 religious sisterhoods, class, unpaid respectability, Crimean recruitment and Nightingale's image;595–856 school1860, rotation/training, old/new nurse contrast, associations and NursingRecord;856–983 writers/nurses, epidemic diseases, Rush/Finlay, ventilation;983–1170 USmigration/class/slavery/care, competing schools/AMA and women;1170–1371 biological objections/truewomanhood, Blackwell and education;1371–1565 war recruitment/motives/records/Dix and professional obstacles;1565–1782 literary portraits/Frankenstein, Nightingale 1850s/Notes on Nursing/environment/religious training;1782–1968 supplies/drains/commission, mortality, statistics, lamp/memory and later commemoration</td>
+<td>Module 8 §8.8; Module 9 §§9.5–9.8 extend institutions and environmental care; weak numerical and sweeping licensing claims not repeated as verified findings</td>
+</tr>
+<tr>
+<td>31 / aKoyhbfJQBk</td>
+<td>26–197 empire/industry, bureaucracy/factory inspectors, municipal/state infrastructure and civic identity;197–387 class/poverty, realism, monarchy/Parliament/parties;387–579 imperial vs international, Seeley/Mill/Froude indifference trope and narrow political canon;579–750 PaxBritannica/industry/class claims;750–951 formal/informal empire, private interests, instability, intervention and contingent policymaking;951–1083 AmericanVictorianism/culture definition;1083–1249 Australia/NZ/Waitangi/China/Afghanistan/Ireland/Crimea/India/VC chronology;1249–1390 education/monarchy/Suez/USCivilWar/Canada/royal naming and public return;1390–1557 parties/Fabians/reform/abolition/transportation/ceremonial monarchy/Livingstone;1557–1771 BoerWars/India/imperial title/Bonetta/patronage/tours;1771–1951 population/welfare/political ideologies/women's education and conclusion</td>
+<td>Module 9 §§9.1–9.4; timelines are distinguished by event type and consequential dates corrected</td>
+</tr>
+<tr>
+<td>32 / ev-1MBg5WUo</td>
+<td>26–208 period/literature/industry/urbanism recap;208–342 railway access,2017fatberg,Bazalgette,private speculation,Doré;342–539 affordances,pandemic,word-history/1889railway,French/British organization;539–746 infrastructural turn,Rich/Rizzuto/Zieger,Aslami/Watson,Larkin and categorical boundaries;746–901 Wordsworth/motion,technology/pollution/Chadwick;901–1073 medical occupations/class/credentials and Middlemarch critique;1073–1223 Wrench/Fred,Lydgate education,reform/hospital/Bulstrode;1223–1439 hospital dangers,voluntary/specialist/cottage/workhouse admission and finance;1439–1595 LunacyCommission,Lister,1858Act,Pasteur/hygiene;1595–1803 TB/narrative illness,Casaubon,prognosis,sex/mortality and authorial statistics claim;1803–2002 Catholic/Anglican communities,vows,authority,women-managed institutions and recognition</td>
+<td>Module 9 §§9.5–9.8 and worked exercises; primary novel read at consequential passages; no current infrastructure/clinical audit implied</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="lectures27-32-map-consequential-corrections-and-evidentiary-limits">Consequential corrections and evidentiary limits</h2>
+<ul>
+<li>Creole is not a fixed race or legal status. Mixed ancestry did not itself make a child legally free. The memoir's Scottish and Jamaican identifications coexist; “she presents herself as white” and “she repudiates all Jamaican roots” overstate the checked opening.</li>
+<li>Somerset 1772 concerned forced removal from England, not a general emancipation statute. It cannot supply one endpoint of a simple interval between abolition in England and the colonies. Seacole is a British subject in the imperial setting; present-day citizenship terminology should not be projected backward unchanged.</li>
+<li>Seacole's medical claims are narrator-attributed. Calomel/mustard recovery stories do not establish causal efficacy or a modern protocol. Her post-mortem demonstrates a narrated inquiry and ethical tensions, not discovery of cholera's pathogen. “Herbal” versus “bleed-and-purge” is not an adequate binary for her actual mixed practice.</li>
+<li>Recruitment: message says full complement; exclusion even if vacancy is Seacole's interpretation of a face, not a quoted official admission of racist intent. Her question about prejudice remains important evidence. The later Scutari visit includes a request for lodging, an offer to nurse overnight, and eventual accommodation; it is not the same scene as London refusals.</li>
+<li>Scutari and the Crimean front were different locations/functions. Comparative courage, equal fame and priority claims need specified evidence/metric. No claim that Seacole was the only woman there is inherited. The primary “first woman” passage recounts a bet/aim to enter from English lines, not an independently established universal first.</li>
+<li>Russell's preface is paratext/testimony, not clinical evidence. “Edited by W.J.S.” is visible in the original title material; mediation does not prove invention. The memoir's inexact-history statement is Chapter XV; disappointed-soldier fellow-feeling passage is Chapter XIX, checked by text rather than assumed location.</li>
+<li>Bankruptcy can coexist with generosity and failed commercial expectations; it does not prove pure altruism beyond doubt. Selling meals does not prove selfishness. Portrait decorations do not independently establish a particular award or its legal status.</li>
+<li>L28's contradictory Kingston/small-town birthplace assertions are not both true: the memoir identifies Kingston. Exact death tolls, equal-fame claims, crowd totals, medal-law dates and polemical motives are not repeated without adequate independent evidence. The posthumous-honors, curriculum and monument material is discussed as a changing memory process rather than a timeless present fact.</li>
+<li>Race/gender/class are interacting categories, not a universal causal ranking. Pseudoscientific racial hierarchies are analyzed as historical ideology. Statistics/anatomy are not themselves necessarily racist, and psychological metaphors do not by themselves establish the causes of expansion.</li>
+<li>Bentinck's1829 regulation had a specific jurisdiction/context; the notes do not call it an instant uniform transformation of all India. Twentieth-century indirect-rule illustrations are not silently dated Victorian. Arnold's Hebraism is a conceptual construction, not a demographic finding about Jews. Fagin-to-Nazism requires historical mediation rather than assumed inevitability.</li>
+<li>Macaulay: the checked parliamentary speech is 17 April 1833; the earlier EdinburghReview essay is January 1831. Neither should be combined into one speech exactly four years before the 1835 Minute. Legal toleration and cultural superiority can coexist without being identical concepts.</li>
+<li>Nursing was not one of the only kinds of women's paid work. York/Christopher Widmer context is colonial Canada, not English York; original advertisements have not been independently reconstructed. Literary Gamp/Frankenstein portraits are not a census. Unpaid respectability, salaried work, skill and professional training must be separated.</li>
+<li>L30's numerical nurse categories do not transparently reconcile; exact proportions and large CivilWar nursing totals are not adopted. AMA1847 was an association, not by itself a national licensing statute. Formal rights after emancipation did not guarantee practical healthcare access.</li>
+<li>Finlay1881 hypothesis and Reed commission circa1900 experiments are distinct. Do not present a single late-century discovery of mosquito/virus/treatment. Nightingale's own text denies that every woman already knows good nursing and recognizes architectural/administrative barriers.</li>
+<li>England/Britain/UK/empire are not interchangeable. The constitution is uncodified, not literally unwritten. Factory inspection/local administration are distinct powers. Neither no-colonial-war PaxBritannica nor three-quarters-of-world-under-Victoria is inherited. Expansion was heterogeneous rather than a single coherent plan.</li>
+<li>South Australia 1836 and Victoria 1851 are colony dates; Waitangi 1840 has divergent texts and contested understandings of sovereignty. New Zealand 1841 separate-colony status is not synonymous with later self-government. Suez shares purchased 1875, not 1861. Crimea's peace is 1856; Britain entered 1854. Second Boer War ended 1902, after Victoria's death. Ceremonial titles, purchases and annexations are different events.</li>
+<li>Current accessibility of London's Underground is not audited. Fatberg 2017 and pandemic references are dated examples. Word history is not the origin of every underlying material system. French/British state/private railway dichotomy is not accepted as universal.</li>
+<li>Chadwick's average-age-at-death tables are not automatically modern life expectancy. The1858Act did not replace a complete absence of regulation: GMC records 19 prior bodies. Medical occupations/qualifications and hospital admissions varied; no all-hospitals/all-patients rule is inferred.</li>
+<li>Middlemarch published1871–72 looks back around1829–32. Its narrator's and characters' knowledge differ. Fred's typhoid and Casaubon's diagnosis/prognostic uncertainty are checked; an explicit opium-and-alcohol prescription was not established. Male fictional patients are not a mortality sample. Eliot could have access to published statistics unavailable to characters decades earlier.</li>
+<li>Religious communities offer opportunities and constraints; ecclesiastical permission and women's operational authority are different. Large unverified congregation counts are not needed to make organizational labor visible.</li>
+</ul>
+<h2 id="lectures27-32-map-primary-checks-and-research-trail">Primary checks and research trail</h2>
+<p>Successful full HTML retrievals of Seacole and Middlemarch are retained in sources/primary/, with extracted text and SHA-256 records. Selected Seacole passages checked: opening/maternal learning, Panama treatment/post-mortem, London refusal, Scutari meeting, first-entry bet, historian-of-Spring-Hill and returning soldier. Selected Middlemarch passages checked: Chapter XV education/credentials/1829, XXVI Fred, XLII Casaubon.</p>
+<p>Nightingale's primary text was read in a reproduction identifying Gutenberg 12439. Its wrapper labels 1860 but embedded title page says 1898; the retained file is not asserted a facsimile of the first edition. Core environmental/competence statements were checked directly. Attempts, failures and retained hashes are recorded separately, so a503body or404page is not mistaken for a successful primary acquisition.</p>
+<p>Institutional/primary checks linked in notes include Somerset case, Macaulay speech, Suez contract, Australian constitutional chronology, Waitangi texts/Tribunal, RoyalCollection photographic record, GMC institutional history, LondonMuseum's Doré record, WHO cholera and CDC historical yellow-fever account. Modern critical frameworks named in the lectures are explained through original teaching constructions; the notes do not claim a full independent reading of every cited scholar's book or article.</p><p><a href="https://github.com/az9713/nptel-victorian-literature-notes/blob/main/sources/lectures27-32-map.md">Markdown source</a> · <a href="#ledgers">Ledger index</a></p></article><article id="map-lectures33-37-map"><h1 id="lectures33-37-map-sequential-caption-map-lectures-3337">Sequential caption map: Lectures 33–37</h1>
+<p>All five preferred English caption tracks were read sequentially. Times below are seconds from normalized tracks. Module 10 follows the progression from historical conditions and literary models to close reading of Book I. Consequential dates, words and interpretations were checked against primary/institutional evidence. A caption defect is not attributed to the lecturer without audiovisual confirmation.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Lecture / recording</th>
+<th>Sequential source spans and major topics</th>
+<th>Destination</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>33 / j4sVz7b524E</td>
+<td>26–107 introduction, Bildungsroman/Künstlerroman, verse epic and contextual period;107–202 working-class movement and Exhibition;202–435 Dover Beach,1848–49 conflicts and1854war;435–551 Hungry Forties and condition-of-England novels:Sybil,Yeast,AltonLocke,MaryBarton;551–681 Cry of the Human,gold/exchange/commodification;681–960 Engels/Mayhew,occupational/living conditions and different polemical approaches;960–1117 lack of regime revolution,1851Exhibition,G. M. Young's conservative account;1117–1242 historic English way/constitutional reform and Bentham;1242–1381 Lovett/Place/LWMA/Charter/petitions;1381–1573 six demands,practical representation,meetings and cultural effects</td>
+<td>§§10.1–10.3,10.4; political movement not equated with simple revolutionary success/failure</td>
+</tr>
+<tr>
+<td>34 / Aie-KLnZITw</td>
+<td>26–209 prosperity/reform hypotheses and1832context;209–374 PoorLaw,tariffs,factories,town improvements,public health,CornLaws;374–615 Cry of the Human,bread/imports/landowners,Anti-Corn Law League;615–804 coalition/repeal,Chartism/economy/production/trade;804–994 Exhibition,Times' quasi-religious language,commemoration/Mayhew;994–1147 Crystal Palace,classification,Chase/Levenson consensus and imperial expansion;1147–1281 economic aggregates/infrastructure/colonial dates and mobility fiction;1281–1418 David Copperfield/earnestness and reward;1418–1608 Arnold/Clough,doubt/geology/Darwin and artistic response</td>
+<td>§§10.2–10.4; numerical series not accepted without attribution; causal/date distinctions beside claims</td>
+</tr>
+<tr>
+<td>35 / ovEityg4CvQ</td>
+<td>26–202 recap,Copperfield/Arnold contrast;202–367 knowledge/doubt,Carlyle,form/content and perceived poetic gap;367–512 realistic/mythic settings,Tennyson/Robert Browning,nine-book choice;512–694 letter on inwardness,illness/books/social access;694–794 femininity/inwardness and representative poet;794–954 literary models,Prelude1850,grandmothers;954–1154 parallels:orphanhood,development,vocation,social reform/France and poetry;1154–1365 gender,solitude,feeling and human relations;1365–1499 Austen and Staël/Corinne model choices</td>
+<td>§10.4 and genre definitions in10.1; lack of usable models distinguished from historical absence of women writers</td>
+</tr>
+<tr>
+<td>36 / gdQ_SDgqIvU</td>
+<td>26–219 context/form/reading method;219–354 opening books,self,use and purpose;354–493 public career,women/novel/public sphere and personal reader;493–659 better-self/portrait/intimacy/later loss;659–884 friend's continuity,possible future selves and future-proofing;884–1075 coast/inland,memory and age;1075–1188 mother/father/hand and feeling;1188–1310 Iwrite,Florentine mother/death/motherwant,gendered care;1310–1385 writing authority and parental distinctions;1385–1559 feminist fit/consensus claim,sage/Carlyle/Ruskin/Arnold/Mill and comprehensive perspective</td>
+<td>§§10.5–10.6; adult narrator/remembered child/author kept distinct; interpretive extensions identified</td>
+</tr>
+<tr>
+<td>37 / 1g91YIt6T3c</td>
+<td>26–148 recap,education,parents/aunt/domestic setting;148–315 maternal love,God's licence and Christian sanction;315–410 father/Florence/procession/cymbal/Eucharist;410–623 English law/parish/tax/DaVinci and Catholic ritual;623–821 face/music/love and spiritual analogy;821–968 good/bad books,proof/doubt,pure reason/inference,sight;968–1144 turbulent reading,limits/providence/faith;1144–1253 self-interruption,poets/virtuousliars;1253–1385 essential/temporaltruths and religious artistic authority;1385–1546 carpetwork/thunder/value/common good;1546–1745 sage'sheight,labor hierarchy,George Eliot/maleauthority,religion/socialism</td>
+<td>§§10.6–10.9; close readings anchored to retained primary PDF pages 2, 4, 22, 24</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="lectures33-37-map-consequential-correction-and-qualification-ledger">Consequential correction and qualification ledger</h2>
+<ul>
+<li>Correct title Aurora Leigh. First publication1856, not 1854. Retained full primary PDF reproduces an 1864 edition with later reprint metadata; it is not asserted the first edition. Dedication dated 17 October 1856. Blankverse/ninebooks describes formal structure, not an uninterrupted autobiographical voice of EBB.</li>
+<li>Dover Beach first published 1867; probable early 1850s composition is separate. Its armies are not proven literal eyewitness references to a specified battle. A letter or early poem cannot react to Origin 1859 or Descent 1871. Lyell/natural history/theology/politics require their own chronology. Common descent is not a simplistic ladder from inferior amphibians.</li>
+<li>Revolutions across 1848 Europe did not all begin in autumn or produce one outcome. Britain had no analogous regime-changing revolution, but Newport 1839 and state repression contradict an entirely peaceful national story. Wales/England/Britain distinctions matter.</li>
+<li>Chartist petitions1839/1842/1848 and six demands checked against Parliament/NationalArchives. Decline after 1848 is not zero activity or no historical effect. Petitions and the Charter are related but not identical objects. Bentham is one influence, not a single cause of all representative institutions; divine-right monarchy was not simply intact until 1832.</li>
+<li>Poverty does not logically mean nothing to lose in revolt. Failed uprisings can impose additional losses. Engels's observations are polemical and selective; Mayhew's numerical/catalog method is not an absence of framing. Manchester is not placed in northeast England; neighborhood and river evidence are distinguished from regional classification.</li>
+<li>Cry of the Human manuscript is documented in 1839 correspondence; first print November 1842, reprint 1844. Cannot directly respond to Australia's 1851 rush. Primary stanza verifies gold/exchange/corn-ships images; tariff reading remains interpretation, not a statistical proof of all prices or poverty.</li>
+<li>Corn means grain broadly. Anti-Corn Law League and Chartism have distinct coalitions/aims. 1846repeal is not proof that every scarcity was removed in 1848; implementation and economic circumstances varied.1844 factory legislation and1847 Ten Hours Act distinguished; not generic 1848Factory Act.</li>
+<li>Great Exhibition opened 1 May 1851,glass/iron rather than simple steel/glass. Exhibition is not merely a direct sale. Its performance of national/imperial consensus is interpretive, not proof every group benefited or agreed. Aggregate income/trade percentages omitted without fully defined series. Canada 1839 and New Zealand 1854 are not accepted as simple self-government dates; prior Module 9 supplies institutional distinctions.</li>
+<li>No hard division makes every 1840s plot end in misery and every 1850s plot reward effort. David's earnestness is a narrated claim, not a universal empirical theorem or necessarily Dickens's unqualified voice. G. M. Young's later retrospective interpretation is distinguished from contemporary evidence.</li>
+<li>Inwardness letter to Robert Browning checked: 20 March 1845. Illness/social seclusion/reading are authorial self-representation, not an automatic gender/medical causal law.</li>
+<li>Grandmothers statement checked in letter to Chorley 7 January 1845: context includes selective standards for poet/versifier, earlier ballads and learned women. It is not proof that no women wrote, nor that no usable predecessor could exist. Staël's 1807 novel is Corinne,ou l'Italie,not Gordon. Austen's being less useful for a project is not proof of artistic triviality.</li>
+<li>Prelude published 1850. Gender/solitude/relationships contrast is a reading of emphases, not a universal gender rule or complete Wordsworth summary. No automatic successful-market-career parallel is inferred from the two works.</li>
+<li>Opening portrait's final function concerns the friend's own past/present. Better-self analogy allows future alienation but does not literally assert Aurora must abandon poetry or that its prestige must collapse. Narrating self,narrated self,and author are distinct.</li>
+<li>Nursery mother's command and playful eyes diverge; not simply keeping a baby asleep. Father's slow/heavy hand need not signify indifference. Mother dies when Aurora is four (“When scarcely I was four years old”); rhetoric of life-giving does not establish death in childbirth or a medical cause.</li>
+<li>God's licence-to-be-missed invokes religious authority for maternal significance; not necessarily a declaration God caused a death. Gendered-care passage allows competing feminist readings. No single scholarly consensus is established that the poem's perspective is wholly male or nonfeminist.</li>
+<li>Primary says cymbal, not symbol; silentclangour is a cross-sensory paradox. Eucharistic analogy does not mean literal institutional equivalence with falling in love. Father’sEnglishquestion need not map to an identified1830s parliamentary event.</li>
+<li>Reading passage says made Atheist by suggestion,not a theist. It concerns effects not guaranteed by intentions. World-of-books/world relation does not establish all books false. I thought so can mark retrospective distance; intuitive spiritual sight is not scientific proof or a generalized rejection of evidence.</li>
+<li>Poetic carpet-dusting metaphor includes pyramids,railroads,ruling,reaping and dining; it is not exclusively an account of actual carpet cleaners. Its hierarchy invites a worker's counterreading. The passage alone does not prove a complete socialist program or contempt for every worker.</li>
+<li>Jane Eyre 1847 precedes Aurora Leigh 1856; a comparison with Brontë is not silently treated as later publication. Sagelikeauthority and female situated experience are not mutually exclusive by definition.</li>
+</ul>
+<h2 id="lectures33-37-map-primary-checking-and-archive">Primary checking and archive</h2>
+<p>Full primary Aurora Leigh retained as sources/primary/aurora-leigh.pdf with extracted text; Saylor reproduction identifies 1864 London edition and 1979 reprint. Book I opening/parents/education/poetic-truth passages inspected directly. Exact PDF pages 2, 4, 22, 24 linked in authored notes. Successful/failed requests and hashes are distinct; Standard Ebooks 404 and Gutenberg 503 bodies are not retained as literary works.</p>
+<p>Primary correspondence: full Browning correspondence volume retained through Classic-Literature reproduction; March 20 letter inspected with its heading. Kenyon's letter collection retained from BookRags' primary-text reproduction; Chorley January 7 heading and grandmothers context inspected. Modern wrapper text is not confused with the historical work.</p>
+<p>Additional primary/institutional checks: Brownings Correspondence manuscript/publication record, Cry of the Human scan-linked stanza,1844 statute,1853 Hansard,Parliament/National Archives Chartism/Corn Laws,V&amp;A collection history,Toronto RPO Arnold bibliography,and Soane Staël edition. No complete independent reading of every critic cited orally, full AV review, or independent specialist review is claimed.</p><p><a href="https://github.com/az9713/nptel-victorian-literature-notes/blob/main/sources/lectures33-37-map.md">Markdown source</a> · <a href="#ledgers">Ledger index</a></p></article><article id="map-lectures38-41-map"><h1 id="lectures38-41-map-sequential-caption-map-lectures-3841">Sequential caption map: Lectures 38–41</h1>
+<p>All four preferred English tracks were read sequentially. The L41 output interval around904–1095seconds was explicitly re-read after tool truncation. Module11 preserves the major thematic and textual progression, grouping repeated religious context. Times are caption seconds; defects are not attributed to the lecturer without audiovisual verification.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Lecture / recording</th>
+<th>Sequential source spans and major topics</th>
+<th>Destination</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>38 / mS5yutw-qO8</td>
+<td>25–95 introduction,Rossetti/Eliot and religious context;95–242 SingSong1872 wind lyric,visible/invisible,observation/perception/reverence;242–467 scientific observation,spirit/devotion and possible meanings;467–593 allegorical closure vs storytelling/natural delight;593–741 biography/talent/religious frames;741–847 early notebooks,maternal note,1847privateprint/family;847–1037 Oxford/Tractarian leaders/ritual/Tracts/Newman1845;1037–1266 BroadChurch,science/faith,Lyell/Darwin/universityscience;1266–1562 Clough NewSinai and EasterDayNaples,doubt/resurrection/poetic thought</td>
+<td>§§11.1–11.2; an unseen cause is not automatic theological proof, chronology and movement identities qualified</td>
+</tr>
+<tr>
+<td>39 / KPubl6P5qe0</td>
+<td>26–170 Clough and resurrection premise;170–438 Tennyson InMemoriam,altarstairs/strata,certain/tempered faith,ending;438–611 OxfordMovement/poets/Yonge/ScenesAndCharacters/SweetDeath;611–830 mortality/devotion/intellectual belief vs doubt;830–934 domestic saints/Ellis/JaneEyre and women's opportunities;934–1174 Webster/suffrage refusal,subordination/Christ/endurance/Lizzie;1174–1296 romance/marriage/domesticlabor,costs/rewards and women'squestion;1296–1447 GoblinMarket1862,DanteGabriel/PRB/illustrations/advice/editing;1447–1596 Humphries,religious concerns and secular/devotional division;1596–1736 Jhansi/Skene/news/correction/note;1736–1893 India/famine/1880letter,religious justice/race/gender;1893–1943 Bunyan/Revelation preview</td>
+<td>§§11.2–11.4; specific editorial/influence assertions require evidence; inaccessible1880letter content not presented as independently verified</td>
+</tr>
+<tr>
+<td>40 / wt-XnIcjiOI</td>
+<td>26–142 eating/illness and Genesis-style reading;142–310 Bunyan Matthew/Christiana/Skill,medicine/repentance;310–519 Gaius apples,material vs moral status,implicit intertexts;519–628 Eucharist/LastSupper/nourishment;628–709 Revelation18/luxury/trade;709–823 opening market catalog,sound/variety;823–960 Laura/provenance/warning/workingtitle and looking;960–1195 Lizzie sensory withdrawal,Laura desire and sisterhood interruption;1195–1328 sexual-allegorical suggestion and alternatives;1328–1443 coin/hair/fruit/body transaction;1443–1653 home,Jeanie warning/intimacy/sharedbed;1653–1893 chores/dividedattention,waterjourney and unequal hearing</td>
+<td>§§11.4–11.6; same material in harm/healing is recurring interpretive problem</td>
+</tr>
+<tr>
+<td>41 / cbkYDuJPPAY</td>
+<td>26–214 hearingloss/desire/stone/tree/domesticwithdrawal;214–491 fantasy/faith/sexualreading and household disruption;491–624 Lizzie/care/risk/resolution;624–904 Jeanie/bride/for,three grammatical/allegorical readings;904–1066 fruit/sexnotidentical,Christian/queer/criticalreadings;1066–1290 rescue/listenlook/goblinwelcomeandbodilyapproach;1290–1469 penny/goods/carrying/companion-demand/refusal;1469–1678 violentassault/similes/virgintown/endurance;1678–1769 closedmouth/juice/returnedcoin/home;1769–1974 Communionlanguage/myjuices/mybruises/LizzieChristlike/samefruitcontext;1974–2015 women'slabor/domesticity/sisterhood conclusion</td>
+<td>§§11.6–11.8 and exercises; primary ending adds actual vigil and later storytelling, not only isolated rescue image</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="lectures38-41-map-consequential-qualifications-and-corrections">Consequential qualifications and corrections</h2>
+<ul>
+<li>Rossetti1830–94,first major collection1862,private1847printing distinguished. Talent and family support are contexts, not proof every childhood poem had identical merit or that religion is the only cause of reputation.</li>
+<li>Wind lyric: effects/invisible cause allow a devotional interpretation without proving a divine cause or excluding other readings. No complete short lyric reproduced in notes. Science is not restricted to uninterpreted facts, and a fantastic narrative is not a demonstration that scientific methods are useless.</li>
+<li>Oxford/Tractarian are overlapping labels. JohnKeble,JohnHenryNewman,RichardHurrellFroude,Pusey; notJohnFroude.1833sermon and church–state controversies matter, not solely Darwin. Newman was not cardinal at movement's start. EnglishReformation16thcentury,not17th. Lyell Principles appeared1830–33; deep time/evolution/transmutation distinct. Special exams do not mark the first existence of all science at Oxford/Cambridge.</li>
+<li>L39's stopped-heart premise is not accepted: cardiac arrest and irreversible death are different. No clinical advice is inferred from Clough's resurrection question. InMemoriam831lyrics is not inherited; no section count is needed here. Geological reading is a reading of the metaphor, not its only possible origin. Final faith is distinguished from a proof that doubt was merely foolish.</li>
+<li>CharlotteMaryYonge,notYoung. SweetDeath manuscript-era date and publication distinct: Bell's bibliography records TheGermMarch1850asEllenAlleyn,reprint1862. A devotional preference for eternal life is not a clinical/ethical recommendation to hasten death.</li>
+<li>Bell reproduces two Rossetti/Webster suffrage-letter extracts. They include biblical sexual difference and objections, but also conditional support for femaleMPs,marriedwomen's interests,maternalpower,and a military-sacrifice argument. Do not flatten them into one uncomplicated claim that passive submission already gives all necessary power. Full letters are not claimed inspected.</li>
+<li>Religious formation can sustain inequality and critique injustice. Early secular/later devotional classification is a reading to test, not proof early poems have no religious energy or every later passage only one meaning. Specific DanteGabriel edits/influence require manuscript/edition evidence; family advice alone does not establish distortion or a lack of Christina's practical judgment.</li>
+<li>Jhansi officer is Skene. Primary poem was read in retained collection. News chronology in later scholarship differs from caption July31; exact Times-date priority is not asserted without inspecting the newspaper. Later note reports retention despite contradicted facts; no direct newspaper-image inspection is claimed. Report,poem,correction and truth of deaths are distinct evidence classes.</li>
+<li>UVA critical-edition TOC confirms Letter854toAmeliaBarnardHeimann29July1880, but full text requires login. Bell scan and1908FamilyLetters selection do not contain the cited IndianCrown wording. Lecture's quoted letter/famine figure are therefore not presented as independently verified exact text or casualty causation. This is a bounded research limitation, not evidence the letter is false.</li>
+<li>Genesis does not name the fruit an apple; equation of originalsin with all sexuality is interpretation, not a literal plot summary. Revelation CHAPTER18,not simply verse18, supplies merchant/luxury/cargo/fruit-loss relations; primaryKJV chapter read.</li>
+<li>Bunyan's PartII primary checked: Matthew's initial purge is insufficient; effective pills involve ex carne et sanguine Christi and tears of repentance. Gaius distinguishes forbidden from permitted apples. This is theological fiction, not a medical recipe. Eucharist extends beyond RomanCatholicism; Catholic real-presence teaching is not merely symbolism, and Anglican/Christian interpretations vary.</li>
+<li>ComeBUY,not comeBY in the market cry. First next morning both sisters do chores; Laura is inwardly distracted, later ceases work. Fantasy hearing rules are not real-world clinical findings. Kernel fails to grow; withdrawal/addiction is an analytical analogy, not a diagnosis.</li>
+<li>Jeanie is a warning figure inside GoblinMarket. Similarity to DGRJenny does not establish same character or proven influence; manuscript access/publication chronology would need checking. Bride/for grammar permits several readings without inventing a certain sexual history.</li>
+<li>Lizzie deliberately listens/looks for rescue, complicating a mechanical looking-is-always-sin rule. Her penny is offered for transferable goods; goblins insist on a feast/company and return coin after resistance. Fruit-can't-be-carried is their claim, tested by her body carrying juice.</li>
+<li>Assault is actual narrated force; sexual-violence and siege imagery are interpretive registers of it, not grounds to deny harm. Lizzie's resistance has agency and planning,not mere inertness. Christlike endurance does not automatically imply endorsement of every social restriction.</li>
+<li>Sexual/economic/Christian/queer/sisterly readings interact. Source41 expressly permits queer and critical readings; sexuality is not simply irrelevant. Later wives-and-children coda is retained when evaluating both normative and transformative effects.</li>
+<li>Primary poem's full final movement was read: bitter reception/crisis,LifeOutOfDeath,nightvigil/pulse/breath/water/cooling,nextmorningrecovery,then later storytelling. The poem is not reduced to a one-line magical cure. Nursing labor remains visible alongside typological meaning.</li>
+</ul>
+<h2 id="lectures38-41-map-primary-archive-and-exact-locations">Primary archive and exact locations</h2>
+<p>Full GoblinMarket primary read in retained collection text from AdaGravesTrove, independently checked with TorontoRPO's numbered1890readingtext and1862publication record. Lines293ff domesticworkwithdrawal;388silverpenny;466ff reunion;524LifeOutOfDeath;525ffvigil;latercoda through ending. Retained UPenn13pagePDF is image-only; its extracted12newlinecharacters are NOT valid poem text. Do not claim OCR accuracy from that extraction.</p>
+<p>Full Bunyan StandardEbooks HTML/TXT retained; Matthew/Skill and Gaius/apple passages directly read. Bell biography PDF/OCR retained with suffrage extracts and early-publication bibliography inspected.1908RossettiFamilyLettersOCR retained after legitimate archive metadata retrieval; specific quoted1880letter not found there. UVA TOC accessed, fullletter access gated. Failed retrievals are logged distinctly from successful primary acquisitions.</p>
+<p>Primary KJV Revelation18 read through chapter,excluding later commentary as scriptural evidence. OxfordMovement context checked with KebleCollege and R.W.Church's participant-era account. No full independent reading of every critic cited in lectures, complete AV inspection or independent specialist review is claimed.</p><p><a href="https://github.com/az9713/nptel-victorian-literature-notes/blob/main/sources/lectures38-41-map.md">Markdown source</a> · <a href="#ledgers">Ledger index</a></p></article><article id="map-lectures42-48-map"><h1 id="lectures42-48-map-lectures-4248-sequential-coverage-and-verification-ledger">Lectures 42–48: sequential coverage and verification ledger</h1>
+<p>Preferred uploader-supplied English caption segments were read in full and in recording order. L43 was read in two bounded windows; no text was accepted from the earlier failed output. L42–48 normalized segment JSONs and raw tracks remain unchanged. Caption location is not audiovisual confirmation; apparent defects are not attributed to the lecturer without listening evidence.</p>
+<h2 id="lectures42-48-map-recording-order-and-thematic-route">Recording order and thematic route</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Lecture</th>
+<th>Recording</th>
+<th>Authored destination</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>42</td>
+<td><a href="https://www.youtube.com/watch?v=hrI2l7tYmzE">Major events in the 1890s</a></td>
+<td>Chapter 12, first nonconsecutive source span</td>
+</tr>
+<tr>
+<td>43</td>
+<td><a href="https://www.youtube.com/watch?v=qkGY6Cpj9fI">The Sense of an Ending: Far From the Madding Crowd</a></td>
+<td>Chapter 13</td>
+</tr>
+<tr>
+<td>44</td>
+<td><a href="https://www.youtube.com/watch?v=I7M7lyAXHbM">Far From the Madding Crowd: Background</a></td>
+<td>Chapter 13</td>
+</tr>
+<tr>
+<td>45</td>
+<td><a href="https://www.youtube.com/watch?v=l4cXWcQHyrY">The Fin de Siecle</a></td>
+<td>Chapter 12, second nonconsecutive source span</td>
+</tr>
+<tr>
+<td>46</td>
+<td><a href="https://www.youtube.com/watch?v=InDg-9j18QE">The Country and The City</a></td>
+<td>Chapter 14</td>
+</tr>
+<tr>
+<td>47</td>
+<td><a href="https://www.youtube.com/watch?v=t7229ROss3I">Labor and Land</a></td>
+<td>Chapter 14</td>
+</tr>
+<tr>
+<td>48</td>
+<td><a href="https://www.youtube.com/watch?v=aRDdFwNcKoA">Nature and Industry</a></td>
+<td>Chapter 14</td>
+</tr>
+</tbody>
+</table></div>
+<p>The ledger preserves the original sequence42,43,44,45,46,47,48 even though Chapter12 connects two separated lectures thematically. Adjacent chapters supply the interleaved route. Detailed records below use seconds, verified against actual caption starts and ends; endpoint coverage is not proof of internally complete or correct captions.</p>
+<h2 id="lectures42-48-map-l42-hri2l7tymze">L42 — hrI2l7tYmzE</h2>
+<p>-26–193:1890s and transition; literary authority, empire, profession, press, women; later case texts. Chapter12.1. Jekyll1886 is an antecedent, not1890s publication.
+-193–544:Austin1897Jubilee ode, composer anecdote, Howells/office critique, Tennyson, Kipling, vacancy and Morris anecdote. Chapter12.2. University of Victoria archive verifies Austin1896appointment; Yale manuscript inventory verifies1897ode. No unsupported exact composer identity or formal Morris offer adopted. No universal Tennyson-never-mocked assertion.
+-544–884:1897DiamondJubilee, parable/myth, Frazer, Lang, Yeats, Morris, Jefferies, Wilde, Stevenson, Stoker, Wells, Doyle, Kipling/Conrad; Tucker autumnal metaphor and excluded voices. Chapters12.1–3/5 retain the analytical range rather than call every work a collected parable. Kim1901 is a boundary example, not1890s publication. No exact world-population share or largest-ever empire claim used.
+-884–1114:Recessional; Punch's Alfred contrast; deaths of major authors1880–94; poem/office/cultural change distinctions. Chapter12.2–3. Full thirty-line primary poem read, original close reading; no inference that warning is automatically anti-imperial or all literature lost authority.
+-1114–1336:newspaper growth, taxes/materials/technology, Symons and Arnold criticisms; Chapter12.4. Unsourced31/150 counts excluded.1855stamp reform distinguished from1861paper duty; actual1855statute/1861Hansard checked. Caption “Symmons/Simmons” normalized to Arthur Symons in notes only where needed.
+-1336–1492:new readers/voters and elitism; Stead/PallMallGazette and DailyMail. Chapter12.4. Expanding franchise not equivalent to republicanism; different papers not conflated; current-popularity language not inherited as a2026inventory.</p>
+<h2 id="lectures42-48-map-l43-qkgy6cpj9fi">L43 — qkGY6Cpj9fI</h2>
+<p>-26–175:Victorian change,1874fourthpublished novel, womanfarmer, Gray title, classification. Chapter13.1–2. Do not date industrialization's birth to1874.
+-175–381:pastoral departure; contemporary and later reception; GeorgeEliot attribution, James's sheep/dogs objection, Harvey/Tomalin; Wessex1895preface. Chapter13.1–2. Modern criticism paraphrased, no long quotation; novel supplies primary test. Wessex regional, notonecounty; preface expresslymodern.
+-383–613:Bathsheba and three suitors, flock, valentine, Troy/Fanny/marriage, coffin, apparentdrowning/return/shooting, Oakending. Chapter13.3–8. Crucialprimary correction: ChapterIVproposal BEFORE ChapterVflockdisaster; BathshebasaysOakbetteroff. ChapterLVconfinementduringmonarch'spleasure, notfixedmodernlifeterm. Ending'scompanionshipanalysisoccursChapterLVIbeforeweddingLVII.
+-614–855:pastoral/antipastoral, contingency, biblical names, Darwin/Comte, adaptation. Chapter13.2–3/8. Resemblance not influence proof; moraldesert distinct fromselection; naming-allusion not exhaustivecode.
+-855–993:lovingkindness/evolutionarymeliorism, classharmony, fate/happyending. Chapter13.6–8 counters universalconsensususingwages/workhouse/death; improvement bounded.
+-993–1193:repeatedplotoutline, hat/proposal, sheep/fire, Fannyletter/churchconfusion/valentine. Chapter13.3–5/7. Robin notRobbins; primarychronology checked. A wrongchurchdoesnotforceTroy'srefusaltotryagain.
+-1195–1455:ballad/psychology, edition/restoration, Cornhill/editor, Wessex/epic/allusion/irony, CainyBall. Chapter13.1–2/6. No specificrestoredpassageassertedwithoutcollation; textversion disclosed.
+-1456–1624:naturalconflict, flock/fire/clover, graveflowers/storm, Troyrevel/harvest. Chapter13.3/6–7; cloverprimarydistensionnotgenericpoison; actualfatalinterventionerrorretained; nohusbandry/safetyinstructions.
+-1624–1784:Oakloyalty, sheepaslivelihood/vulnerablecreatures, partywomenlikenedflock. Chapter13.3–4/6; metaphor/animalsdistinguished, lovecreatesnoentitlement.
+-1784–1919:valentine/pride/responsibility, ruralchange/chance/morality. Chapter13.4–5/8. Causalcontributionnotsoleculpabilityformurder.
+-1920–1990:unequalromance, adaptations/play/opera/1967film, popularityandclose. Chapter13.2/8 preservesform/receptionfocus; no independentfilmviewingclaim.</p>
+<h2 id="lectures42-48-map-l44-i7m7lyaxhbm">L44 — I7M7lyAXHbM</h2>
+<p>-26–168:Hardybirth/family/apprenticeship/novels/poetry/death. Chapter13.1. DorsetarchiveandAbbeyverifybirth1840anddeathMaxGate11Jan1928aged87, notbirthcottageaged88. Poetrynotminorfailedappendix. Five-novelcanonidentifiedasteachingselection.
+-170–374:Cornhill1874success, plot, Wessex, mixedforms/happyending, architecturaltransition. Chapter13.1–2/8.
+-374–665:unpublishedPoorManAndLady, DesperateRemedies, EmmaGifford, Tinsley,serialization, Stepheninvitation, writing/publication/marriage. Chapter13.1 retainsprofessionalization/editorialcontextwithoutassertingeveryspecificpaymentorprivateletterverified.
+-665–837:religiouspropriety/Judecontroversy, poetry/Dynasts, scientificreading/faith, ruralcalm/modernity. Chapter13.1–2/8; careerturnnotoneprovensinglecause; Wessexmodernprefacecountersuntouchedworld.
+-837–1110:Graytitleirony, crossreferences/chronologydispute/ChannelFiring, absentcurrentevents. Chapter13.1–2. No conjecturalbirthyearsorprecisestorydateadopted; absenceisnotproof.
+-1110–1326:Bathshebaauthority/market/chorus, genderednarratorjudgments, pride/valentine/focalization. Chapter13.4–6. Narratorstereotypesarenotendorsedtruths; refusalnotmoralfault.
+-1327–1535:perspectives, epicallusions/CainyBall, rusticchorus/irony. Chapter13.1/6.
+-1536–1738:classeconomic/educationalresources, Oakdescent, Troyglamor/mobility, FannyvsBathsheba. Chapter13.3/7. Classdifferencecontributestovulnerabilitywithoutoneexclusivecauseofdeath.
+-1738–1885:critiqueofmobility/classessentialism andclose. Chapter13.7/8 treatsasargumentrequiringpatternofnarrationandopportunity, notprivateminddiagnosis.</p>
+<h2 id="lectures42-48-map-l45-l4cxwcqhyry">L45 — l4cXWcQHyrY</h2>
+<p>-26–160:Frenchterm,1888play/Batchich/Gogo/Mercadet, date/labelfamily. Chapter12.1; no claim that an etymologicalfirstoccurrencewasindependentlylocated.
+-161–386:date/mood/program; Frenchconnections/Beardsley/YellowBook; aestheticism/naturalism/NewWoman; criticalreassessment. Chapter12.1/5. Distinctmovementsandhistoricalscholarshipnotoneconsensus.
+-387–554:up-to-datevsworn-out, periodextensions,progress/science/expositions/colonialpavilions. Chapter12.1/5; biologicalevolutionnotnecessarymoralprogress; noEuropeuniversalfoodsecurityclaim.
+-555–876:critics/hypocrisy, anarchistviolence, Paris/Vienna/Germany, Klimt/Jarry/ToulouseLautrec/Satie, ArtNouveau/Guimard/Jugendstil, patronage. Chapter12.5 preservescomparativeexamples; noallstates/allartistsgeneralization; Guimard1890s-to1900boundarymadevisible.
+-876–1194:sexology/degeneration, cities/neurasthenia/hysteria, massculture, women/sexuality/antisemitism/Lueger/Dreyfus/Stoecker. Chapter12.5. Historicalpathologization/racismclearlydistinguishedfromacceptedmedical/moraldescriptions. Notallmenonepsychology; nohistoricalinfectionclaimtreatedasclinicaladvice.
+-1194–1275:avantguerre/belleepoque/retrospectiveperiodization. Chapter12.6. No universalpeacestability; colonialwarsnoterased.
+-1276–1591:apocalypse/religiouscomparison; medievaldates, twentiethcenturymessianism, Russianpessimism/Solovyev, German/Frenchinfluences, Marxist/moralist/psychologistframes. Chapter12.6 boundscomparison. BroadallChristianity/preFallasexuality/wholeJudaismassertionsnotadopted; specificmodernsectleadernameanddatesnotassertedwithoutowningsource. Minorcatalogretainedhereaslectureprovenance, notverifiedhistory.
+-1591–1822:Gothic,Olalla/Jekyll, degeneration/control/empire, Dracula/foreignthreat,Dorian/Frenchbook,ChekhovBlackMonk,YellowWallpaper. Chapter12.6/Exercises5. Racialhierarchyisattributedfearnottruth; “reversecolonization”definedascriticalpattern; fullcaseanalysesdeferredtoactualcoursechapters.
+-1822–2219:concernsanddebates,Temple1974/Jackson/datechoices,ELT/LedgerMcCracken/Cambridge/2014collection,moodvsprogram/milieu,Williamsinterregnum,NewWoman/Uranianism/socialism/feminism/anarchism/sexology/cosmopolitanism. Chapter12.1/5–7. No directmoderncriticalquotationsexceedbriefphrases; GeorgeEgertonspelling(“Edgerton”caption)notadopted. Datechoicespresentedascriticaldecisions.</p>
+<h2 id="lectures42-48-map-l46-indg-9j18qe">L46 — InDg-9j18QE</h2>
+<p>-26–339:UKgeography/historyunion/devolution/islands/seas. Chapter14.1. ModernterritorydistinguishedfromVictorianUKincludingIreland; primary/institutionalParliamentunion/Treatychronologiesverify1707/1801/1922vs1949republic. NoAethelstanfoundingmodernUKclaim.
+-340–624:Williamsborderexperience/critique,Crabbe,Villagepain,escalator,Puttenham/classicalpastoral,Hesiod/Theocritus/Virgil,selectiveappropriation. Chapter14.2–3. LecturemediatedWilliamsaccountdisclosed; fullbooknotindependentlyread. Folgercatalog1973, Society's1979authorfilmlegitimateroutebutnotclaimedwatched.
+-624–900:binaryrepresentations,capitalism/imperialinterconnection,agrariancapitalism/preindustrialcontinuity,material/representationallevels. Chapter14.2/4; nooneEuropewidefeudalabolitiondateoruniversalindustrialstrengtheningagricultureassertion.
+-900–1102:structuresoffeeling,asymmetry,complementarity,coreperiphery/GemeinschaftGesellschaft. Chapter14.2/4; latertermnotattributedasWilliams'sown; comparisonnotsynonym.
+-1103–1328:gentrification/barnconversions,food/consumption,firstsecondnature/Lefebvre/ecocriticism,researchreception/gender. Chapter14.3–4. Foodconsumptionnotbyitselfexploitationproof; specificcurrentresearchcitationfrequencyclaimsnotadoptedwithoutbibliometrics.
+-1328–1649:culturalmaterialism,structureoffeeling,affect/generation/habitus/perception/ideology,planetaryurbanization/edgeland/postsuburbia. Chapter14.2/4; termsdefinedanddistinguishedratherthanglossedallidentical.</p>
+<h2 id="lectures42-48-map-l47-t7229ross3i">L47 — t7229ROss3I</h2>
+<p>-26–152:classcontrast/workinfiction/DJTaylorWorkerBees. Chapter14.5. No nonexistentmiddleclassclaim. EarlierHardTimes/JaneEyre/Hardychapterscounteruniversalnovelistsignoredwork; criticismisattributedpositionnotfact.
+-153–301:migration/housing/hours/childmortality/disease. Chapter14.5–6. No unsourced80%geographicdenominator, universal15hourday,halfchildrenunder5,31kcholerasumadopted. Conditionsvariedacrossdatesoccupationsregions. Poorhealthrealdoesnotvalidateinventedprecisenumber.
+-302–448:prostitution,parliamentaryreform,childwork/mines/sweeps/streettrades. Chapter14.5; agency/constraintdistinguished, allwomen-nooptionsnotfact. FactoryActscopeparticular, notinstantallchildlaborend.
+-449–670:Neff/Johnson/John,women'sjobs/pay/division/home,philanthropicreligiousinstitutions/hospitals. Chapter14.5. Moderncriticalquotesparaphrased; no60–80%withoutsector/date; skillvaluationnotbiologicalinferiority.
+-671–747:classseparation/paternalism/acceptance/staticorder. Chapter14.5; actualChartistprimarydocumentsdirectcounterevidencetoabsoluteignorance/resignation.
+-748–867:architecture,periodnotstyle,terraces/materials/rail/slate/glass. Chapter14.6; British/Americanlabelsnotonecanonicaltaxonomy;1930sglasscaptionnotadopted.
+-868–1228:franchise/classes/education/property/professions,CornLaws,migration/poverty. Chapter14.5–6; noeverymanvoteby1901, noallupperclassneverwork/allmiddlewealthy/unskilledneverjobs. CornLaws1815/1846alreadycheckedinModule10; politicalawarenessclaimcountered.
+-1228–1379:1800rural/localtime/Watt/steam/plow/railmania. Chapter14.6. Newcomen1712andWatt1769verifiedmuseum/engineering; nodisembodiednaturalindependence; no20xploworuniformrailspeedassertion.
+-1379–1531:workhouse/mail/telegraph/speed/Smithdivisionlabor/time/workleisure/sportsmusichall. Chapter14.5–6; noallworkhouseages12hours/universaltelegraphuse; laterentertainmentcoursechaptersfollow. Regularwagesnotsecureincomeproof.</p>
+<h2 id="lectures42-48-map-l48-arddfwnckoa">L48 — aRDdFwNcKoA</h2>
+<p>-26–252:Victorianindustrialchange/empire/prosperity/education. Chapter14.5–6. Nouniversalpeace/positiveeffect, noexactclassshareorchildattendancewithoutseries.1870provision/1880compulsion/1891feesEnglandWalesseparatedusingParliament;Scotlandseparate1872.
+-253–440:Darwinrelations/Spencer/Lamarck/Haeckel/Margulis. Chapter14.7 usesactual1859OriginIIIp62,73–75(primaryretained/selectedread)forstruggleasdependence/catmousebeecloverexample,distinguishesobservation/inference. Adaptationnotmoralprogress; noSpencerdirectEarthsystemancestryproof.
+-441–618:literaryecology/Tennyson/modernscholars/strategicpresentism. Chapter14.7–8. SourceidentifiedasWendyParkins/PeterAdkins2018intro, retainedKentPDF, metadataandselectedsectionschecked. Notesuseindependentteachingcasesratherthanreproducingcriticalsurvey.
+-618–910:Lyell/Marsh/humangeomorphology,Anthropocene/scales/CrutzenWattdate. Chapter14.8. Marsh1864catalogchecked; wholeprimarybookNOTaccessed(503Gutenberg,noerrorbodyretained). SpecificLyellmentalchangetimingnotassertedasverified. Formalstatusdated30Nov2026:owningICS/SQSrecordsMarch2024rejectionapproval, distinctfrominformalconcept. Noofficial1784boundary.
+-911–1066:transport/coalfactories/agriculturalintensification/animals/BritainFranceCO2. Chapter14.6–8. No unsupported4xCO2comparison; locationdependencechangednotabolished.
+-1067–1231:MortonVictoriancontinuity/undifferentiatedwe/HarawayCapitalocene/empireextractionrisk. Chapter14.8 introducescriticalquestionnotformalepoch; unequalagents/burdenstraced.
+-1232–1405:Turner/DickensDoyle/Jefferies/Morris/Carpenter/queerecology/Orlando1928Victorianweather. Chapter14.8 preservesexamplesasdistinctaestheticexperimentsnotallscientificpredictions; no longcopyrightedOrlandoquotation.
+-1405–1579:ArnoldDoverBeach/TennysonTithonus/Clark/Morton/ontologicalmeaning. Chapter14.8; InMemoriam/DoverBeachcrossreferencesearlierchapters; figurativetidefaithnotphysicalclimatemodel; moderntheoristargumentsnotuniversallyendorsed.
+-1579–1784:CreganReid/WilliamDodd/laborbody/FeuersteinReturnNativeanimalperspective/ecologyfinitude. Chapter14.5/8; explicitlyresearchquestionsnotclaimedfullarticlesread; noepochorhumanaccess-toanimalmindcertainty.</p>
+<h2 id="lectures42-48-map-retained-primary-scholarly-checks-and-limits">Retained primary / scholarly checks and limits</h2>
+<p>-Hardy full reading HTML from StandardEbooks200, selectedPreface/IV/V/X/XIII/XXI/XXXVI–XXXVIII/XL/XLIII/LV/LVI/LVII inspected. Exactwords/plotcorrectionsabove. This isnotfullnovellineeditingoreditioncollation. Selectedtextwindowswerebounded; incompleteoutputwasnotcalledfullreading.
+-KiplingRecessional fullprimary30linesread,RPO1940readingeditionwith1897publicationrecord,200retained.
+-DarwinOrigin1859F373primaryfullHTML200retained; selectedChapterIIIp62/73–75read. Historicalscientificclaimsnotautomaticallytoday'sconsensus.
+-ParkinsAdkins2018IntroductionPDF200fromKent, retainedwithhash/text. BirkbeckHTMLaccessdenied; noattemptbypass. Moderncriticismbrieflyquoted/paraphrasedwithattribution; module'sHardy/Darwinapplicationsoriginalteachingconstruction.
+-MarshGutenberg37957HTML503notretained; LOC1864catalogchecked. NoassertionfullMarshread.
+-Williamsfullbooknotaccessed; lectureaccountclearlylabeled. Authorfilmrecord/catalogareprimary/institutionalroutesbutnofilmviewingorfullbookreviewclaim.
+-Officialcurrentstatusowningsource:https://quaternary.stratigraphy.org/working-groups/anthropocene . Checked30November2026. The2024proposalrejectiondoesnotdenyhumanEarthsystemimpact.
+-Rawlecturecaptionsandmetadataarethecoverageauthority; normalized/sourcehashmanifestpreserved. No video/audio downloaded, nonependingdeletion. Self-reviewonly;nofullaudiovisualorindependentreviewclaimed.</p><p><a href="https://github.com/az9713/nptel-victorian-literature-notes/blob/main/sources/lectures42-48-map.md">Markdown source</a> · <a href="#ledgers">Ledger index</a></p></article><article id="map-lectures49-54-map"><h1 id="lectures49-54-map-lectures-4954-sequential-source-and-coverage-ledger">Lectures 49–54: sequential source and coverage ledger</h1>
+<p>All six preferred caption tracks were read in full, sequentially. Raw metadata/tracks and normalized segments remain archived. Spans below are seconds from the actual segments. These records do not imply full audiovisual review or independent expert review. Apparent caption defects are not assigned to the lecturer without listening evidence.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Order</th>
+<th>Recording</th>
+<th>Chapter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>49</td>
+<td><a href="https://www.youtube.com/watch?v=LDpbay_azaw">Decadence: Jekyll and Hyde</a></td>
+<td>15</td>
+</tr>
+<tr>
+<td>50</td>
+<td><a href="https://www.youtube.com/watch?v=AdGivcQ_4Lk">Stevenson and context</a></td>
+<td>15</td>
+</tr>
+<tr>
+<td>51</td>
+<td><a href="https://www.youtube.com/watch?v=363YTyxCU9Q">The Self and the City</a></td>
+<td>16</td>
+</tr>
+<tr>
+<td>52</td>
+<td><a href="https://www.youtube.com/watch?v=z2CQC4M4nxQ">Crime and Urbanity</a></td>
+<td>16</td>
+</tr>
+<tr>
+<td>53</td>
+<td><a href="https://www.youtube.com/watch?v=tofkUQiYVz0">Victorian Senses</a></td>
+<td>17</td>
+</tr>
+<tr>
+<td>54</td>
+<td><a href="https://www.youtube.com/watch?v=l5aPI_nrRXg">Entertainment and Recreation</a></td>
+<td>17</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="lectures49-54-map-l49-ldpbay_azaw">L49 — LDpbay_azaw</h2>
+<p>-26–183: decadence, decline vocabulary, Gautier/Baudelaire, nineteenth-century appropriation; Chapter15.1. A critical accusation is not proof of objectively declining quality. No independently established first-use claim.
+-183–382: sensation, symbolism/impressionism, artifice, ennui, Verlaine/Mallarmé/Huysmans, Yellow Book/Wilde/Symons/Dowson, expanded gendered/global canon; Chapter15.1. Not all movements one uniform rejection of nature; present scholarly popularity not quantitatively audited.
+-382–476:1886 publication, investigation, ten chapter titles, multiple accounts; Chapter15.2. PRIMARY correction: opening third-person narration often focalized through Utterson, not his first-person narration. Delayed documents organize information.
+-476–604: Scottish author, family/law, illness, travel/Samoa, other works, composition dream; Chapter15.1. Drug-composition rumors and exact respiratory diagnosis not adopted as verified fact. Broad professional/geographical context retained; precise sales not required by argument.
+-604–812: dualism, Jekyll/Hyde, pleasures/evil, divided self; Chapter15.4–5. Full primary final statement read: Jekyll remains composite, Hyde alleged pure evil, two not final universal limit (multifarious future hypothesis). Not two equipotent purified persons. No diagnosis of dissociative identity.
+-812–1027: involuntary change, relapse, Carew murder, Lanyon, declining supply/impurity, size/youth, ending; Chapter15.4–8. Primary specifies unknown impurity as Jekyll's inference; final statement precedes last death and does not establish a purely altruistic suicide by a good self. Age/size theory is explicitly conjectural in primary.
+-1027–1148: public/private city and entrances, philosophical dualism/Plato/Descartes; Chapter15.3–4. Moral opposition distinct from substance dualism; Descartes seventeenth century, not unqualified Renaissance invention of measurable physics. No whole-Christianity monism claim.
+-1149–1335: Freud drives/id/ego/superego mapping; Chapter15.7. LOC primary manuscript exhibit verifies1923structural terms, later than1886novella; retrospective lens, not influence or psychiatric diagnosis. No blanket current biological death-drive claim.
+-1336–1414: troglodyte/evolution/regression, popular shocker/adaptation; Chapter15.1/5/7. Racialized hierarchy framed historically, not present evolutionary truth; everyone-capable-of-murder assertion not treated as empirically demonstrated.
+-1415–1597: Enfield assault, Utterson dreams/nightmare city, fog/Carew/Poole/calamity; Chapter15.2–3/5. Child survives. Interpretive atmosphere not substitute for causal evidence. Carew assault is witnessed by maid; focalizers and witnesses matter.
+-1598–1778: case-like documentation/propriety, science and guilt; Chapter15.2/4/6. Documentary form not scientific proof. Jekyll's confession is interested testimony.
+-1779–1892: draught/alcohol/drugs, speculative composition drugs, Showalter queer interpretation, angel quote; Chapter15.7–8. Drug rumors not facts; analogy not diagnosis; queer interpretation not equation of homosexuality and violence. PRIMARY angel phrase counterfactual, not actual self-description as angel.
+-1893–1941: reception and closing recap; Chapter15.1/8. Generic timeless-importance statements replaced by specific problems and exercises.</p>
+<h2 id="lectures49-54-map-l50-adgivcq_4lk">L50 — AdGivcQ_4Lk</h2>
+<p>-26–295: novella/reception, biography/illness/craft/Covenanters/literary networks/Fanny/travel/adventure/publication; Chapter15.1–2. No tuberculosis certainty or unverified exact sales claim.1870s–Pacific context distinct from one English norm.
+-295–427: Poe/Tennyson/inaction, Baudelaire/dandy/translation, Mallarmé/symbolism, affirmative decadence; Chapter15.1. Genealogy is comparative, not sole global origin; languor not no political content everywhere. No quotation of entire modern critical survey.
+-427–557: civilized/savage, empire/desire, split personality, dream/draft stories; Chapter15.4–7. Social hierarchy not endorsed; not a clinical case report. Composition claims distinguished from primary story evidence.
+-558–813: late-century change, alleged perfect London, class/gender/religion/moral anxiety, Houghton/Mahawatte/newman; Chapter15.1/5/7 and Chapter16.1. Not every privileged person or professional threatened in same way; universal peace/perfection treated as stereotype, not fact.
+-814–967: present-day local Gothic, imperialism/literature/emigration, masculine anxiety/Soho; Chapter15.3/5/7. Direct Jekyll plot differs from general emigration argument, which is not shoehorned into nonexistent emigration episode.
+-967–1159: professional witnesses, Davidson/class and inheritance, male reproduction/utopia/desire; Chapter15.2–4/7. Hyde's planning/property ties undermine simple lower-class intruder model. Male creation/utopia is interpretive hypothesis, not explicit experiment goal established by text.
+-1159–1320: codes/Utterson narrator claim/public-private/self-deception/devolution; Chapter15.2/4/7. Narrator correction; social codes influence not sole sufficient cause of violence. Victorian self not proven biologically degenerative.
+-1321–1524: Utterson tolerance, respectability/blackmail, moral insanity; Chapter15.3/7 and Chapter16.1/7. Historical category not universal judicial immunity; no blanket reentry-without-question fact.
+-1524–1755: adjacent Soho/fashionable city, house/lab, repression, dependence and suicide; Chapter15.3–8. Spaces connected, private desire not automatically violence; final future uncertainty retained.
+-1756–1835: late reception/versatile Pacific writer/Green/translation rankings; Chapter15.1. No current IndexTranslationum ranking adopted without dated database query; recognition not simple objective equality league table.</p>
+<h2 id="lectures49-54-map-l51-363ytyxcu9q">L51 — 363YTyxCU9Q</h2>
+<p>-26–197: class categories, professions/city growth/workers/underclass/women; Chapter16.1–2. Skilled workers included, middle class heterogeneous; not all workers homeless/uneducated/intoxicant users. No fixed income/population chart without date/denominator.
+-198–239: Contagious Diseases Acts and1885Act; Chapter16.2. Actual1860sseries coercive examination in specified districts, suspension1883/repeal1886, distinct1885age13to16andmalegrossindecency. Statutes/Parliament checked.
+-240–410: population/childwork/illegitimacy/bastardy/baby farming; Chapter16.2. Birth outside legally recognized marriage, not abandonment definition; statute unnamed in source not assigned invented date; no universal fosterage chronology/safe village claim. No unsourced uniform12–18hours.
+-410–585: Dickens/Hardy/Eliot social criticism/biography; Chapter16.2, Chapter17.7, earlier text chapters. Hardy not first realism/complexemotion, earlier novelists not universally complacent; MillFloss not literal common-law-marriage memoir. No claim Dickens lived every institution he portrayed or alone caused reform.
+-586–810: Wilde expectations/Altick/Petrie/women's innocence and marriage; Chapter16.1/3. Critic's description of ideology not asserted biological inferiority/universal lived condition. Allwomen-onlymarriage/nojobs rejected.
+-810–1021: Ranum/Tosh/Gillespie/male provision/recognition, Cecily/Gwendolen/Ernest/earnestness/Houghton; Chapter16.1/3. Primary Earnest selectedActsI–III inspected; nameErnest vs adjectiveearnest distinguished, women active makers of expectations, final joke not simple moral endorsement.
+-1021–1243: Victoria/family/separate spheres/coverture/property/socialvisits/service/childcare; Chapter16.1–2.1870/1882property changes and settlements, no unaltered allpropertyallperiod claim. Ideology distinct from employment evidence.
+-1244–1401: gender/class/working cultures/income bands/power; Chapter16.1. No exact uncited classshares; workingculture not mere imitation.
+-1401–1546: church diversity/state/religion/constitution/CommonsLords/parties; Chapter16.1–2. Constitution uncodified, includes written statutes; not only late atheists; Irish disestablishment chronology not collapsed into whole-reign uniform statechurch. Structural overview not assertion everyMP identical wealth or that monarchy became wholly powerless.
+-1546–1705: normative moralman, Sweet/reappraisal/bourgeoisindividualism/Marx/imperialtensions; Chapter16.1/2/7. Normativevoice separated from description; no universal disappearance of liberty/individualism by1900.</p>
+<h2 id="lectures49-54-map-l52-z2cqc4m4nxq">L52 — z2CQC4M4nxQ</h2>
+<p>-25–168: interdisciplinary crime history/policing1829/1842/1856/poverty/punishment/publicexecution; Chapter16.4–5/7. Geography EnglandWales not single nationwideUKdate; poor relief existed though inadequate;1868publicexecutionnotdeathpenalty.
+-169–341: respectablecriminal/class/gender/executionbroadsides/trials/Newgate/pennydreadful/sensation/detective; Chapter16.4–5. No millionscirculationassertionwithoutrecords, representationnotautomaticimitation.
+-342–529: WestEastEnd/poverty/women/DickensMayhew/Oliver; Chapter16.1/5. Spatialbinaryqualified, allwomenvictimsofidenticalpathnotfact; “pickapocketortwo” latermusicalnotDickensprimaryquotation. Dickensworkhouse/prisonfirsthandclaimnotadopted.
+-530–669: Whitechapel1888/victims/jurisdictions/crimestats/domesticviolence/garrotting; Chapter16.4. Victims named, no solvedcase/totalcertainty; jurisdictionoverlapdoesnotprovecauseofnoncapture;10%/75%withoutseriesnotadopted.
+-670–823: hanging/transportation/police/prisons/reform/pressStead; Chapter16.4–5/7. Notonlymurdercapitalatallmidcentury; publicexecutionsceased1868, transportationlastarrivals1868WesternAustralia,1857sentencechange. Institutionalprisonreformnotautomaticallyhumane.
+-824–1044: female-poisonerstereotype,Edmunds1872, femalegallery,Gibbons1857/Colbert1854counterexamples; Chapter16.6. Casecatalogue preserved assourceexamples, exactproceedingsnotallchecked; no spectatorlearnedrecipesproof. No harmfulmethodteaching.
+-1045–1160: Fenning1815/motive/character/conviction/Marshall; Chapter16.6. PRE-VICTORIANcase. Guiltnotassertedasfact. OldBailey403; Wellcomelegitimatealternative retained. ActualPDFis1829?counterargumentpamphlet,21pages;imageonlyexceptcatalog. TitlePDF8andlettersPDF15visuallyread, nofulltrialreview.
+-1161–1287: BetsyMcMullen1856/judge/ArsenicAct1851/Englishman1850letter; Chapter16.6/source examples. Specificprimarytrial/newspaperletter not independently accessed; no precisequotesorpoisonprocurementfactsinnotes. Captionbittertasteexplanationnotadopted.
+-1288–1562: passiveviolence/gender/Bartlett/MaybrickCleveland/malecrime/KnelmanWiener/empiredomesticangel/sympathyagency; Chapter16.4–6. Poisoningharmnotnonviolentjustbecauseconcealed; stereotypesnotfacts; notproofallpublicagreed. OriginalFenningletterreadingsshowresistancewithoutprovinginnocence.
+-1563–1718: financialfraud/exception/criminalclasses/Chadwick/Mayhew/psychiatryheredity; Chapter16.1/4–5/7. No unsourced fraudulent-companypercentage; historicalclassmedicalizationnotaccepteddiagnosis.
+-1719–1823: BloodyCode/transportation/silenceisolation/chaplainmedicalauthority/reform; Chapter16.7. Not claim by1837onlymurdertreasonuniformly; actualtransportationendpointqualified. Changeinjustifyingtheorynotautomaticprogress.</p>
+<p>The poisoning section follows material identifiable in the modern MHR essay linked in Chapter16. Attribution explicit; no long quoted passage or recipes reproduced. A bounded primary pamphlet case supplies the chapter's own worked argument rather than retelling every unverified allegation.</p>
+<h2 id="lectures49-54-map-l53-tofkuqiyvz0">L53 — tofkUQiYVz0</h2>
+<p>-26–193: sensation/perception/Ruskin/fleshlyschool/BuchananDGR/CohenHardy/Hopkins; Chapter17.1–2. Not universalbodymentalcleft; Jamesprimaryopeningdirectcounterpoint; bodilymeaningcanbevaluedordistrusted.
+-194–430: urban sensorium/StallybrassWhite/visibility/touchcontamination/ArataNordauSimmel/overload/Carlyle/BurneJones; Chapter17.5. Simmel1903laterframe; overloadnotgeneralmedicalcausalproof. RoyalOakowninghouseconservationaccountverifiesattic; noallartistsunitednoiseclaim.
+-431–622: Coombs/Reid/readingeyemovement/Helmholtztones/James; Chapter17.1–2. James1890primaryChapterXVIIretainedandopeningread:bothsensation/perceptionobjectiveandnerveinvolved,analyticdistinctionnotliteraltemporaldualism. NoReidwholesystemclaimbasedoncapsummary; learnedperceptionnotproofnothingreal.
+-622–759: Dames/CoombsRomola/Grote/descriptiveacquaintance/Hardyblindnessassociation; Chapter17.2/7. Modernframeworknotallnovelists'consciousprogram; actualselectedPipprimaryusedasindependentworkedcase.
+-760–907: Craryvision1820s–30s/photography/Armstrong/Fraser; Chapter17.5. Criticalthesesratherthanoneprovenallhistorybreak; photographydoesnotabolishothersenses.
+-908–1099: Tilley/materialculture/phenomenology/MerleauPonty/Cohen/culturalphenomenology; Chapter17.4. LaterauthorsnotVictoriancontemporaries; methodhistoricallysituated, noaccessobjectwithoutmediationclaim.
+-1100–1251: Berenson1896/tactilevalues/Candlin/physicalmentalboundaries; Chapter17.4. ActualGardnermuseum1896copyverified. FullBerensonretrievalTLS/Gutenberg503failed,noerrortextbookretained; lecture-mediatedinterpretationexplicit.
+-1251–1392: CohenWoodlanders/humanarboreal/agencycontact; Chapter17.4. Caption“trueness”notadopted; nofullnovelreviewclaim. OriginalHardystormcasegroundsembodiedanalysis.
+-1393–1547: McNeemountaineering/physiologyversusmilieu/GilberthandsDavidCopperfield; Chapter17.4. Relatedquestionsnotautomaticdirectinfluenceorallarticlefullreadingclaim.
+-1548–1731: hapticactivewhalebodytouch/sight/recap; Chapter17.4–5/9. Precisedefinedusagewithoutclaimoneuniversallyfixedhistoricaldefinition. ModernsurveyidentifiedHeatherTilley2014Introduction,legitimateBirkbeckPDFretained17pages/selectedmetadata/openingchecked; eachcitedindividualarticleNOTclaimedread.</p>
+<h2 id="lectures49-54-map-l54-l5api_nrrxg">L54 — l5aPI_nrRXg</h2>
+<p>-26–175: recreationactive/social/women/theatercircusfairslecturesclubscharity; Chapter17.6. Passive-vs-activebinaryqualified; spectatorshipalreadyimportant,womenoutdoorsnotonlyafter1880s.
+-176–335: steamprint/rail/massaudience/novel/serialDickens/socialrealism/GreatExpectations; Chapter17.6–8. No priorliteratureonlyelite/poetryeverywheredominantassumption. Serializationdoesnotproveweakplot; massreadersnotonlymiddleclass.
+-336–591: latecenturythemes/realismdetails/mindworld/Romanticdifference/criticisms; Chapter17.7. Realismselection/judgmentnotneutralsnapshot; nosecondhalfonlybirthofrealism/noearliercomplexcharacterfiction.
+-592–738: representation/revelation/idea/Locke/nothingreal/DGR; Chapter17.1–2/7. Distinguishmediationfromdenyingexternalworld; nooneRossettidoctrinalstancewithoutprimary. Terminologyanalyticalnotsolemovementbelief.
+-739–881: Eliotbiography/MillFloss/Dickensmemory/Pip/accuracy; Chapter17.3/7–8. OriginalprimaryGreatExpectationsI/XXXIXselectedread; adultchildperspectivesdistinct. NoEliotallartneverbasedonart/unverifiedcriticismAustenadopted; laterMillFlosschapter.
+-882–1069: suspense/suspendingjudgment/benefactor/naturalismDarwin; Chapter17.7–8. ProvisionalinferenceNOTacceptallnarratorassertions; naturalismnotuniformscientificgoverningforces;noinevitablegenreprogression.
+-1070–1250: popularthicknovels/satiricalpsychsocialrealism/VanityFair/Middlemarch/Dickens/HardTimes/NorthSouth; Chapter17.6–7. Ladislawcousinnotnephew(primaryMiddlemarchretainedearlier), sympathetic/caricature/formscoexist.
+-1251–1365: Kim/Conrad/imperialism/JaneEyre/Gothic/sensation/Collins/Braddon; Chapter17.7. Kim1901boundaryalreadyidentified; Gothicnotliterallyvanishedbetweenepochs; noallwomenopportunitiesbinary.
+-1366–1496: serial/tripledecker/libraries/newspapers/taxes/nonfiction/MartineauNightingale/DickensEliotperiodicals; Chapter17.6–7. Marketmodelsnotautomatic3xprofits; unsourcednewspapercountsnotadopted; MacaulayspellingnotMacauley.
+-1497–1643: children'sliterature/Carroll/Barrie/Hardy/Holmes/Wells/Wilde; Chapter17.7. PeterWendy1911verifiedBristolactualcollectioncatalog; Holmes1887Portsmouthcollection; WildegrossindecencyNationalArchivesprimarydocpacknotvagueconvictionsodomy; childfantasynotallWonderlandoneplace. FullTessJudeplotsnotclaimedcoveredbyshortcatalogue.
+-1643–1912: feminism/womenwriters/pseudonyms/NewWoman/Brontëgoverness/communalserialreading; Chapter17.6–7. Noeverywomanonepoliticalprogram,pseudonymnotabsolutefreedom,notonlygovernessorprostitution; JaneEyreearlierchapterprovidesdepth.</p>
+<h2 id="lectures49-54-map-primary-checking-provenance-and-limits">Primary checking, provenance and limits</h2>
+<p>-Stevenson StandardEbooks fullHTML/TXT200retainedwithhash. FullChaptersIXandXread; selectedI/IV/VIIIinspected. ApparentchapterIXletterdateinconsistencynotusedforstorychronology. Exactinvestigation/finalstatementdistinguishedfrommedicalproof.
+-WildeEarnest fullHTML/TXT200retained; selectedActsI–IIIread: callingcard/doubleidentity,Gwendolennameconfidence,Cecilydiary/memoryfiction,baptismplans,finalArmyLists/pun. Nofullplaylineeditingclaim.
+-GreatExpectations fullHTML/TXT200retained; selectedIopeningandXXXIXbenefactorrevelation/roughwork/gentility/inheritedcapitalread. Nofullnovellineeditingclaim.
+-JamesSensation1890ChapterXVII200retained,openingdefinitionsandselecteddiscussionread; historicalpsychology,nottoday'sconsensus. TilleyIntroduction2014PDF200retained,selectedmetadata/openingchecked; modernscholarlysourceattributed.
+-FenningWellcomePDFb21051732successfulbutcatalogactualitemq93xw68s[1829?]. Renamed fenning-circumstantial-evidence-1829-question.pdf; extractedTXTclearlycatalog-only. Titleandlettersrenderedimagesretained; blank/coverderivativesremoved,sourcePDFretained. No1815firsteditionclaim,nocompletecourtproceedingsreview,noguiltorinnocenceproof.
+-Owninghistoricalchecks:1882statute,1886repealstatute,Parliamentsexualregulation/property,NationalArchivestransportation/LGBTQdocumentpack,LondonMuseumpublicexecutionhistory,PortsmouthHolmescollection,BristolPeterPancatalog,GardnerBerensoncopy,LOC1923Freudmanuscript.
+-No task-downloaded video/audio. Captions and metadata remain. Self-review only; no independent expert/full audiovisual review.</p><p><a href="https://github.com/az9713/nptel-victorian-literature-notes/blob/main/sources/lectures49-54-map.md">Markdown source</a> · <a href="#ledgers">Ledger index</a></p></article><article id="map-lectures55-64-map"><h1 id="lectures55-64-map-lectures-5564-sequential-source-and-coverage-ledger">Lectures 55–64: sequential source and coverage ledger</h1>
+<p>All ten preferred caption tracks were read fully in recording order. Output windows that truncated were re-read over the missing spans. The raw tracks, metadata, and normalized segments remain retained. Seconds below refer to actual caption segments. Caption timestamps are navigational evidence, not an audiovisual review; caption defects are not assigned to the lecturer without listening evidence. Interpretations and exercises in the chapters are original teaching constructions except for expressly attributed scholarly frameworks.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Order</th>
+<th>Recording</th>
+<th>Notes route</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>55</td>
+<td><a href="https://www.youtube.com/watch?v=B355o9QEqCY">Popular periodical press</a></td>
+<td>Chapter 18</td>
+</tr>
+<tr>
+<td>56</td>
+<td><a href="https://www.youtube.com/watch?v=B4m63uuKrqw">Dorian Gray: author and context</a></td>
+<td>Chapter 19</td>
+</tr>
+<tr>
+<td>57</td>
+<td><a href="https://www.youtube.com/watch?v=lComHXsEGU4">Dorian Gray: the yellow book</a></td>
+<td>Chapter 19</td>
+</tr>
+<tr>
+<td>58</td>
+<td><a href="https://www.youtube.com/watch?v=aNJE2nbwxTo">Dorian Gray: evolution of the novel</a></td>
+<td>Chapter 19</td>
+</tr>
+<tr>
+<td>59</td>
+<td><a href="https://www.youtube.com/watch?v=jUsiaHetT2E">Dracula: author and context</a></td>
+<td>26–472 seconds: Dorian conclusion in Chapter 19; 472–1986: Dracula in Chapter 20. Inventory assigns lecture 59 once, to Chapter 20.</td>
+</tr>
+<tr>
+<td>60</td>
+<td><a href="https://www.youtube.com/watch?v=WtDKP1nwpu8">Dracula: England and its European Others</a></td>
+<td>Chapter 20</td>
+</tr>
+<tr>
+<td>61</td>
+<td><a href="https://www.youtube.com/watch?v=fsQSYm1Cc7A">Dracula: reverse colonization</a></td>
+<td>Chapter 20</td>
+</tr>
+<tr>
+<td>62</td>
+<td><a href="https://www.youtube.com/watch?v=yfw76JbE0GQ">The Mill on the Floss: author and context</a></td>
+<td>Chapter 21</td>
+</tr>
+<tr>
+<td>63</td>
+<td><a href="https://www.youtube.com/watch?v=_8C0lXu8wcQ">The Mill on the Floss: religion, science, extraction</a></td>
+<td>Chapter 21</td>
+</tr>
+<tr>
+<td>64</td>
+<td><a href="https://www.youtube.com/watch?v=xTDG6feGEFo">The Mill on the Floss: nature, extraction, economy</a></td>
+<td>Chapter 21</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="lectures55-64-map-l55-b355o9qeqcy">L55 — B355o9QEqCY</h2>
+<ul>
+<li>26–181: late-century recap, Arnold/Stead, telegraphy, press as agora, editor as uncrowned ruler; 18.1. Primary Stead 1886 opening read; programmatic democratic self-description distinguished from demonstrated representation.</li>
+<li>185–421: Maiden Tribute 1885, trafficking, reform and unintended surveillance, Wilde conviction and consequences; 18.2. Parliamentary legal history checked; separate age-of-consent and gross-indecency provisions. No single campaign made sole cause of later prosecution, death, or an exact two-generation cultural interruption. No identity itself equated with statutory wording.</li>
+<li>431–695: T. P. O'Connor, H. W. Massingham, Alfred Harmsworth/Daily Mail, education, Harrison, Gosse/Tennyson funeral crowds; 18.3. Harmsworth not caption's Hemsworth. No unverified half-million circulation statistic; 1870 provision vs 1880 compulsion; critic's disdain not proof of public ignorance.</li>
+<li>696–983: genteel/popular separation, little magazines, James/celebrity, Society of Authors; 18.4–5. Neil Paraday, not caption's Paradise. Primary 1915 definitive reading text opening I–III and ending IX–X inspected; 1894 first publication distinguished. Lost project manuscript, death, narrator's editorial promise and complicity retained. Society's owning history verifies 1884/Besant/Tennyson.</li>
+<li>983–1178: New Woman fiction, Grand/Caird/Dixon/Schreiner/Brooke/Dix, Hannigan's hostile Tyranny of the Modern Novel (Westminster Review; caption 1097–1102); 18.6. Correct names; no universal decline of women's fiction or disappearance of feminism until Woolf. Critical hostility read as historical intervention.</li>
+<li>1179–1289: Besant, public speaking, secular/socialist activity versus the novel; 18.6. No claim of universal respect or absence of scandal; precise trial history not gratuitously imported without document review.</li>
+<li>1290–1535: gas/dock labor, Hyndman/SDF, Hardie, theater, Grein/Ghosts, Shaw/Pinero/Jones; 18.6. No unsourced union totals; Hardie not first working-class MP ever; correct Grein, Arthur Wing Pinero and Hyndman. No universal whole-century theatrical sleep.</li>
+<li>1535–1819: Hardy, Lausanne, truth at an angle, public/private and V.R.; 18.7. Primary Lausanne full short poem read, 27 June 1897, explicitly 110th anniversary, not 100th. V.R. dated 27 January 1901 after Victoria's death, not a Diamond Jubilee poem from 1897. Both brief primary phrases only in authored notes, no complete poem reproduced.</li>
+</ul>
+<h2 id="lectures55-64-map-l56-b4m63uukrqw">L56 — B4m63uuKrqw</h2>
+<ul>
+<li>25–395: print context, Lippincott, Stoddart, Doyle/Kipling commissions, Wilde's 1880s career, American tour/journalism/Woman's World, Happy Prince/Decay of Lying/Mr WH; 19.1. Dorian July 1890 issue, expanded book1891, Mr WH first1889 not1899. Issue date distinct from availability. Not all named writers English by nationality; precise fee/word count not independently verified.</li>
+<li>396–758: reviews, expansion/preface, relations with Jekyll/Hyde, portrait as external record; 19.1/8–9. Aesthetic ideas predate the hostile reviews; manuscript editing, magazine text, book revision separate. No wholly complete edition collation claimed.</li>
+<li>763–1085: Hallward/Wotton/Dorian, beauty, self in painting, fascination, warning against spoiling; 19.2–3. Primary1891I–II selected read. Representation vs expression; homoerotic reading not evidence of a specific authorial illegal act.</li>
+<li>1086–1363: youth, wish, projection, Henry's experiments/privilege; 19.2–3. Mortal life does not uniquely entail sensation maximization. Influence does not erase Dorian's agency; supernatural contract not given a complete law.</li>
+<li>1364–1592: spatial class contrast, theater, Sibyl Vane, dismissal/death/first portrait change; 19.4. Sibyl not Sybil, Shakespeare theater not inherently uncivilized/racy. PrimaryVII cruelty before news of death verified.</li>
+<li>1602–1770: opium/culture/music/French yellow novel; 19.5. Schumann Waldszenen, Wagner Lohengrin, Rubinstein; no moral equivalence among music, drugs, sexuality, murder. Huysmans À rebours not garbled caption title; unnamed fictional book not identical in every detail to one source.</li>
+</ul>
+<h2 id="lectures55-64-map-l57-lcomhxsegu4">L57 — lComHXsEGU4</h2>
+<ul>
+<li>26–215: yellow wrappers, decadence, taste; 19.5. Not Yellow Book journal1894 imposed onto1890novel.</li>
+<li>215–498: des Esseintes, decorated tortoise, artificiality, ancient rulers, fiction as self-image; 19.5. Huysmans original French animal episode independently located; no full translation quoted. Elagabalus cannot belong to Suetonius's Twelve Caesars since he lived later. DorianXI fantastic historical catalogue inspected; no claim every passage literally borrowed from Huysmans.</li>
+<li>499–796: Blue Gate Fields/opium, beauty/evil, Plato/Pater; 19.5–6. London districts not indiscriminately renamed Ratcliffe Highway. Ancient ethics heterogeneous; no uniform Greek beauty/good identity nor unsourced proof Pater directly taught every claim to Wilde.</li>
+<li>796–1178: Basil's plea/murder, satyr/devil/soul, Henry's detachment, poisoned book and final stabbing; 19.6–8. PrimaryXIII/XX selected read; refusal to confess and destruction of evidence not sincere altruistic suicide. Corpse loathsome, not caption's lonesome; rings identification retained.</li>
+<li>1179–1386: three hostile papers, medicolegal review vocabulary; 19.9. Three salient hostile reviews not all reception; author-fiction-conduct distinction maintained. No long modern critical quotation.</li>
+<li>1388–1550: Cleveland Street scandal, telegraph boys, suspicion; 19.9. No assertion Wilde attended; exact premises number, money, date not used without owning records.</li>
+</ul>
+<h2 id="lectures55-64-map-l58-anje2nbwxto">L58 — aNJE2nbwxTo</h2>
+<ul>
+<li>26–342: review insinuation and absence of evidence Wilde attended Cleveland Street; 19.9. Negative evidentiary finding preserved, not turned into a positive accusation.</li>
+<li>342–769: Gazette, Chronicle and Scots Observer defenses, art/morality, dramatic pattern vs aim, unspecified sins; 19.9. Actual primary June/July letters inspected. Claim unspecified sins applies to atmosphere/conduct, not denial of explicit Basil murder. Public letters polemical, not automatically final or perfectly consistent doctrine.</li>
+<li>769–997: withdrawal/distribution, revision, preface March1891/book; 19.1/9. Exact arm-in-arm deletion not asserted as independently collated. Direct requests to Wikisource1890chapters1/7 returned403; earlier web primary excerpts inspected but not retained as full local texts. Full1891 retained. Do not claim comprehensive manuscript-to-book collation.</li>
+<li>998–1430: Pater/Renaissance conclusion, hedonism/Hellenism/sexual readings; 19.6. 1873/1877/1888 chronology checked through Pater Society; conclusion restored1888. Primary complete Pater text retrieval503, not retained. No whole-Christianity/whole-Greek-culture uniformity, no endorsement of exploitative age/status relations. Pleasure central differs from limitless indulgence.</li>
+<li>1440–1704: Pater review, true Epicureanism vs Henry/Dorian, irony/cynicism; 19.6. Review explicitly lecture-mediated; not claimed full primary review read. Test loss of friendship/pleasure/safety against novel itself.</li>
+</ul>
+<h2 id="lectures55-64-map-l59-jusiahett2e-two-distinct-source-spans">L59 — jUsiaHetT2E: two distinct source spans</h2>
+<ul>
+<li>26–244: Dorian, Pater, art, and public/private meaning; 19.6/9. The preface is Wilde's, not Pater's. Its claims do not erase explicit crimes in the plot.</li>
+<li>244–472: trials and Carson's use of Dorian; 19.9. The contemporary Galignani report of 5 April 1895, preserved at SFU, identifies Carson as Queensberry's defense counsel in Wilde's libel prosecution. Do not conflate this with the subsequent criminal trials or call Carson their Crown prosecutor.</li>
+<li>472–881: Dracula's publication, adaptation history, earlier vampires, and literary fame; 20.1. No independently unverified printing/sales/adaptation totals or universal claim that every 1912 obituary omitted Dracula. Polidori, Varney, and Carmilla precede Stoker; no unsupported direct derivation from Vikram-Vetala.</li>
+<li>881–1221: reviews, technology, draft devices, images, food, and reflection; 20.1–2/9. Primary Dracula II retains mirror absence; XVIII retains no shadow. Their alleged total removal cannot support a censorship argument. Primary Dorian contains eating and drinking; no food-absence claim adopted. Reception was not verified as universally hostile.</li>
+<li>1222–1489: assurances of harmlessness, letter, dream, and composition; 20.1/9. An assurance does not logically prove its opposite. The exact Gladstone letter and a complete dream-note collation were not checked and are not quoted. Surviving dated notes establish a project in 1890.</li>
+<li>1489–1627: Whitby, Wilkinson's 1820 book, and the name; 20.1. Estate and archive guides identify the reading encounter; a historical source's gloss is not presented as a conclusive modern etymology.</li>
+<li>1628–1824: Dublin, Trinity, civil service, Lyceum, Irving, the Beefsteak Room, and Wilde's absent name; 20.1/6/9. Networks are context, not a one-to-one character key. Absence from a memoir does not establish a concealed sexual motive.</li>
+<li>1825–1986: Whitman correspondence and the turn to Sedgwick/Schaffer; 20.6–7. Primary sequence: 1872 draft enclosed with 14 February 1876 letter; Whitman's reply on 6 March 1876. The draft was delayed, not forever unsent. Talia Schaffer is the scholar's correct name; biographical sexual identity is not established by these letters alone.</li>
+</ul>
+<h2 id="lectures55-64-map-l60-wtdkp1nwpu8">L60 — WtDKP1nwpu8</h2>
+<ul>
+<li>26–366: Sedgwick (1990), closet, Foucault, Said, knowledge, and codes; 20.6. Epistemology concerns knowledge. The productive consequences of coercion do not justify coercion or mean that epistemology simply means productivity.</li>
+<li>367–670: criminalization, Whitman as a cultural reference, and personal letters; 20.6–7. Acts and statutory language differ from modern identity categories. Several quoted phrases occur in one 1872 letter. Stoker explicitly identifies prejudice as what he is prepared to surrender; the surrounding language is retained in interpretation. Whitman is not simply described as publicly out in today's sense.</li>
+<li>671–878: later censorship and Schaffer's 1994 ELH thesis; 20.6/9. “A Wilde Desire Took Me” is acknowledged as a major underlying scholarly source identified by the lecture; its full argument was not independently reviewed. Stoker's identity and emotional causes remain interpretations. The surviving Censorship of Fiction is dated 1908, not 1912.</li>
+<li>878–1176: Arata's 1996 Fictions of Loss, aesthetic, national, and biological anxieties; 20.4. Correct title: Fictions of Loss in the Victorian Fin de Siècle. Anxiety is distinct from demonstrated decline; no actual biologically decaying Anglo-Saxon race is asserted.</li>
+<li>1177–1354: Morel, Lombroso, Nordau, and degeneration theories; 20.4. Cesare Lombroso is the correct name. These are historical theories, not present scientific categories or a single homogeneous British consensus.</li>
+<li>1354–1533: expert readers, patterns, Freud, Harker, and the Count; 20.2–3. Pattern construction does not guarantee truth. Later Freudian diagrams are not retroactively made sources for earlier novels.</li>
+<li>1533–1747: genre, Jameson, ideology, popular fiction, James, and Conrad; 20.4/10 and 19.1. Fictional resolution can be studied as an imagined response to social contradiction. Genre can reproduce or unsettle a norm; mediation does not make reproduction impossible. No unverified sales ranking or sole artistic intention is adopted.</li>
+<li>1747–1943: outward and inward movement, St. John, Pip, commerce, and empire; 20.4. Pip is not an Australian mine owner. St. John's missionary role is not proof of an independently verified campaign against sati. Departure is not uniformly beneficial. “Foreign bodies” depends on viewpoint; the early/late pattern is heuristic.</li>
+<li>1944–2052: Haggard's She, Ayesha, and reverse colonization; 20.4. A fictional fear does not establish that England was historically destined for takeover.</li>
+</ul>
+<h2 id="lectures55-64-map-l61-fsqsym1cc7a">L61 — fsQSYm1Cc7A</h2>
+<ul>
+<li>26–377: Wells, imperial reversal, Tasmania, racial language, and the Oriental College; 20.4. Primary War of the Worlds I.1, the college destruction, and the artilleryman's speech were checked. Martians are not Morlocks, who belong to The Time Machine. The narrator's extinction claim is contradicted by living Palawa/Pakana communities and the Aboriginal Land Council of Tasmania's account. A symbolic reading of the college does not establish Martian intention.</li>
+<li>378–513: artilleryman, virility, dynamite novels, and invasion scares; 20.4. The character's program is not automatically authorial endorsement or valid biological diagnosis. A story's fear of foreigners or lower-class actors is not proof of their actual danger.</li>
+<li>514–916: Gothic homecoming, blood and infection, Harker's travel narrative, boundary disruption and control; 20.1–4/8/10. Not every earlier Gothic has the same setting. Fictional infection is not present medical advice. Harker's confident observations are not uniformly scientific knowledge.</li>
+<li>917–1161: Boner (1865), ethnic variety, Styria, Eastern Question, and Van Helsing's list; 20.5. Charles Boner, not Bonner. Styria is a region, not all Austria. Boner's complete text was not independently read. Primary XVIII describes vampire-belief diffusion across peoples, not a demonstrated genetic mixture inside Dracula's body.</li>
+<li>1161–1316: biography, horror, and Wilde's conviction as a supposed start; 20.1/6/9. March 1890 notes contradict the claim that the project began only after May 1895. No caption defect is assigned to the lecturer without audiovisual evidence. Later influence is a separate question requiring further evidence.</li>
+<li>1316–1744: exposure, managed secrecy, prisoner-to-hunter development, male bonds, women, and blood; 20.6–8/10. Schaffer's interpretive route remains qualified. Mina's intellectual labor is retained. Similar bodily substances do not erase consent, intention, or coercion.</li>
+<li>1744–1963: censorship essays, state and self-restraint, Wilde, Stoker, Florence, and desire; 20.7/9. The 1908 scan's first and last pages were visually read. The entire essay and the 1909 stage-play essay were not independently read. General calls for restraint are not all demonstrably coded references to Wilde; private emotions remain hypotheses.</li>
+<li>1963–2275: Count as press monster, Harker as victim or empowered self, smell, purity, service, coffins, and hunter violence; 20.8–10. Allegory is an interpretation, not an exhaustive key. Absence of servants cannot diagnose sexuality. Primary final confrontation and Note checked: two weapons, Quincey's death, Mina's account, son, marriages, and authentication limits.</li>
+<li>2276–2300: geopolitical and sexual recap; 20.10 and exercises.</li>
+</ul>
+<h2 id="lectures55-64-map-l62-yfw76jbe0gq">L62 — yfw76JbE0GQ</h2>
+<ul>
+<li>26–252: publication, historical novel, Griffiths, Lukács, Anderson, and the recent past; 21.1. The Mill is Eliot's second novel after Scenes and Adam Bede, an early work rather than the chronological midpoint of her career. Devin Griffiths, not Dave. Publication near a century's midpoint does not prove representativeness.</li>
+<li>252–558: family recognition, Bodichon, verisimilitude, and developing art; 21.1. Barbara Bodichon is the correct name. Exact letters were not collated and are not extensively quoted. A biographical model is not a complete formal explanation.</li>
+<li>559–815: Victoria, relationship, reputation, sage, and Middlemarch; 21.2. Same birth year, not birthday. Middlemarch appeared in 1871–72. Lewes was born in 1817, about two years before Eliot. Conventional morality remained contested; no universal social acceptance is asserted.</li>
+<li>824–1053: Priory gatherings, partnership, and solitude; 21.2. John Chapman, not Lewes, held the Westminster role under whom Evans worked. The partnership is not declared a historically conflict-free utopia. The exact French phrase is not quoted from an unverified letter.</li>
+<li>1054–1211: Mary Ann Evans, Robert Evans, Arbury, rural origins, and ardent women; 21.1–2/4. Character/place spelling corrected; no unverified one-to-one property model or literal Maggie-as-author identification.</li>
+<li>1213–1492: church refusal, theodicy, evolution, and scriptural narrative; 21.3. 1842 predates Darwin's 1859 book. Biological change is not the same inquiry as life's first origin or the universe's origin. Narrative organization does not guarantee objectivity.</li>
+<li>1492–1697: Hennell, Strauss, Renan, Nietzsche, skepticism and morality; 21.3. Cambridge chronologies place the Hennell encounter in 1841; the caption's 1839 date is not adopted. Strauss and Renan are not reduced to denying a historical Jesus. Renan (1863) cannot cause the 1842 church refusal. Sincerity is not a sufficient philosophical answer to Nietzsche.</li>
+<li>1698–1783: Strauss, Feuerbach, and Spinoza translations; 21.3–4. Publication/completion dates 1846, 1854, and 1856 distinguished. Spinoza is a seventeenth-century Dutch thinker. Primary Maggie/à Kempis scene tests the positive ethical argument.</li>
+</ul>
+<h2 id="lectures55-64-map-l63-_8c0lxu8wcq">L63 — _8C0lXu8wcQ</h2>
+<ul>
+<li>26–270: spiritual work, realism, and narrative; 21.3–4. No undifferentiated claim that all scriptural critics belittled all fiction. Primary IV.3 supplies the independent close-reading case.</li>
+<li>271–453: industrial legacies, mines, AWG, and Anthropocene; 21.5–6. Miller's source is explicitly credited. The formal proposal was rejected in March 2024; official ICS/SQS status checked 30 November 2026. Informal concept distinct. No claim that human activity exceeds every planetary force in every respect.</li>
+<li>454–568: 1830s–1930s frame and nuclear transition; 21.6. A heuristic period is not a strict succession of fuels. The formal Manhattan Project belongs to 1942, not the 1930s; coal did not disappear with nuclear research.</li>
+<li>569–667: ecology, extraction, and Haeckel (1866); 21.5 and earlier Chapter 14. Relation and removal are analytical categories, not literal opposing forces. Natural interdependence did not begin when the term ecology was coined.</li>
+<li>667–795: pumps, coal, Wrigley, and the enabling loop; 21.6. National Museums Scotland verifies Newcomen in 1712. Neither mining nor coal-powered pumping first began in the Victorian 1830s.</li>
+<li>795–1009: extractivism, mining journals, Devas, and exhaustion; 21.5/7. Quarterly Mining Review and Mining Journal connect print, engineering, and investment. Full periodical files and the complete Devas document were not checked; examples remain attributed, without invented quotations or precise totals.</li>
+<li>1009–1138: Jevons, farm and mine, modern coal; 21.6–7. Cultivation's renewal is conditional; coal is finite, and resources differ from reserves. Climate and depletion constraints can coexist. No claim that all Victorian thinkers ignored future living conditions.</li>
+<li>1139–1248: Goldmann, Witwatersrand, permanence and six-month forecast; 21.7. Charles Sydney Goldmann is the correct name. Selected Miller introduction pp.9–10 checked, not the full Goldmann original. A short forecast horizon is not a six-month physical life of the deposit.</li>
+<li>1248–1336: generations, Armstrong (1902), Sheafer (1881); 21.7. Full primary addresses not read, no exact tonnage or extended quotation reproduced; 1902 extends beyond the reign.</li>
+<li>1336–1418: Middlemarch's mine of truth; 21.7. Metaphorical recurrence is not proof of an inexhaustible physical stock or ideas' universal replenishment law.</li>
+<li>1418–1599: Simonin, Williams, a finite future, and plot renewal; 21.7/12. Forecast history does not itself establish an actual global depletion date. Williams's 1789 example predates the reign.</li>
+</ul>
+<h2 id="lectures55-64-map-l64-xtdg6fegefo">L64 — xTDG6feGEFo</h2>
+<ul>
+<li>26–259: 1903 report, Simonin, Holland, Jevons and gold-rush tempo; 21.7. Original-document access limits disclosed; no fabricated exact quotation. 1903 is post-Victorian. Brass is an alloy, not an independently mined raw metal.</li>
+<li>259–514: provincial realism, cities and source regions, Nostromo, interrupted renewal; 21.1/5/8/12. Province is not defined by low intelligence; London is not the sole birthplace of the Industrial Revolution. Nostromo (1904) is a later comparison.</li>
+<li>514–625: Bakhtin, chronotope, idyll, pastoral; 21.12. Space-time organization does not mean every provincial novel is an unchanging agricultural idyll.</li>
+<li>625–817: watermill, Red Deeps, romance, industrial transition, Malm; 21.6/8/10. Andreas Malm is the correct name; whole Fossil Capital not independently read. The explicit primary description says exhausted stone quarry, not a chemically verified iron-ore deposit.</li>
+<li>817–986: Deane, steam, pace, trade, Newcastle; 21.8. Primary VI.5 read with narrator's irony. Tom's business mission is not a stated course in thermodynamics or evidence that he returns as a trained engineer.</li>
+<li>986–1204: opening water/tide, ships, timber, seed, coal, and industrial labor supporting good society; 21.4/8. Full I.1 includes dreaming narrator; IV.3 social-cost paragraph read. The opening is already a mixed economy.</li>
+<li>1204–1328: litigation, flow, control, pitchfork; 21.9. Primary Pivart irrigation/Wakem lawyer distinction retained. Water-use rights exist; no universal legal impossibility of privatization is asserted. This is literary analysis, not current legal advice.</li>
+<li>1328–1494: flood, older memory, equinox, and scale; 21.11. Primary VII.5 includes rain, long memory, assumptions about poor people's losses, rescue, and wharf wreckage. An equinox is not a lunar alignment guaranteeing a storm. AMS identifies a historical belief; narrative vindication is not physical proof. No victim blaming.</li>
+<li>1494–1706: quarry, red soil, discovery, family hostility and blocked futurity; 21.10. Primary V passages include Tom's disability prejudice and surveillance. Wakem is not a competing upstream mill owner. Family constraint differs from a mineral cause.</li>
+<li>1706–1848: drowning, embrace, scale, exhaustion and renewal; 21.11–12. Primary VII.5/6 checked: machinery collision, reunited siblings, rebuilt mill, different trees, solitary Philip and another mourner's changed life. Renewal is uneven, not universally absent.</li>
+<li>1848–2061: course synthesis, Dutt, Seacole, Stoker, Hardy, Brontë, close reading, further study; 21.12/exercise 7 and the course reader. Survey closure does not imply exhaustive study of every work, complete audiovisual review, or independent expertise.</li>
+</ul>
+<h2 id="lectures55-64-map-primary-inspection-and-retention-boundary">Primary inspection and retention boundary</h2>
+<p>Successful complete HTML texts are retained for Dorian (1891), Dracula, The Mill on the Floss, and The War of the Worlds. Complete download is not complete line-by-line review. Failed 403/503 responses were not retained as books. The <a href="https://github.com/az9713/nptel-victorian-literature-notes/blob/main/sources/primary/retained-manifest.json">retained manifest</a> records successful primary files and hashes.</p>
+<p>Inspection included Stead's 1886 opening; James's opening I–III and ending IX–X; Hardy's complete short Lausanne and V.R. poems; actual Wilde letters before their modern website summaries; selected Dorian I–II, VII, X–XI, XIII and XX; Dracula I–III, XVIII, XXI, final confrontation and final Note; the Whitman letter sequence; Mill I.1, the à Kempis and narrator portions of IV.3, the water dispute, quarry/red-soil passages, Deane's VI.5 speech, VII.5 rescue, and complete VII.6; Wells's opening, college and artilleryman passages. Modern copyrighted material has brief quotations or original paraphrase only in the notes.</p>
+<p>Miller's publisher introduction was inspected selectively at pp.2–3, 9–10 and its chapter overview; the complete Eliot chapter at p.44 is absent from that preview. Schaffer (1994), Arata (1996), Wrigley, Malm, Pater's review, Bodichon's letters, Boner, and several historical energy documents remain lecture-mediated unless explicitly stated above. The 1908 censorship scan is image-only; first and final pages were visually read and retained as PNGs. No full essay transcription is claimed. No independent expert review or complete audiovisual verification has been performed.</p><p><a href="https://github.com/az9713/nptel-victorian-literature-notes/blob/main/sources/lectures55-64-map.md">Markdown source</a> · <a href="#ledgers">Ledger index</a></p></article></main></body></html>

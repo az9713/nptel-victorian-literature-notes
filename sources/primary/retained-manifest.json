@@ -1,0 +1,518 @@
+{
+  "date": "2026-11-30",
+  "retained": [
+    {
+      "file": "hard-times-standardebooks.html",
+      "url": "https://standardebooks.org/ebooks/charles-dickens/hard-times/text/single-page",
+      "bytes": 747274,
+      "sha256": "1307b5b01f98e1600787f8b86cabc25b2f3fb30a7bb86d2485865e18544b84ea",
+      "http_status_on_retrieval": 200,
+      "inspection": "selected primary passages and metadata; not full-book line editing"
+    },
+    {
+      "file": "jane-eyre.html",
+      "url": "https://standardebooks.org/ebooks/charlotte-bronte/jane-eyre/text/single-page",
+      "bytes": 1226948,
+      "sha256": "0426a6a3d2abf8e0185d26d765f8c504806816e60972939f9580e8c3c224acbc",
+      "http_status_on_retrieval": 200,
+      "inspection": "selected primary passages and metadata; not full-book line editing"
+    },
+    {
+      "file": "macaulay-minute.pdf",
+      "url": "https://english.washington.edu/sites/english/files/documents/ewp/teaching_resources/minute_on_indian_education_1835_by_thomas_babington_macaulay.pdf",
+      "bytes": 130424,
+      "sha256": "2b2297064e0e2b32327efb36d0b82601ff8d939202fe71284a29e0e51f436647",
+      "http_status_on_retrieval": 200,
+      "inspection": "selected primary passages and metadata; not full-book line editing"
+    },
+    {
+      "file": "wordsworth-sonnet.html",
+      "url": "https://www.poetryfoundation.org/poems/45547/scorn-not-the-sonnet",
+      "bytes": 554192,
+      "sha256": "ae3f71bafcbb41504a2fd85feb35cd129af9bdac98e1db8893058f9b7a0ef28a",
+      "http_status_on_retrieval": 200,
+      "inspection": "selected primary passages and metadata; not full-book line editing"
+    },
+    {
+      "file": "browning-home-thoughts.html",
+      "url": "https://www.poetryfoundation.org/poems/43758/home-thoughts-from-abroad",
+      "bytes": 531684,
+      "sha256": "0179bd892d9271a08c62409465b95aff9a7211554625fa3abffd9a226f9f6491",
+      "http_status_on_retrieval": 200,
+      "inspection": "selected primary passages and metadata; not full-book line editing"
+    },
+    {
+      "file": "dutt-baugmaree.html",
+      "url": "https://rpo.library.utoronto.ca/content/sea-foliage-girds-our-garden-round",
+      "bytes": 27223,
+      "sha256": "c8995ca39e0961d7e766a7b0a6c8aeadf710d992e5155c8a9f141d5fbd16972e",
+      "http_status_on_retrieval": 200,
+      "inspection": "selected primary passages and metadata; not full-book line editing"
+    },
+    {
+      "file": "dutt-ballads.pdf",
+      "url": "https://www.conncoll.edu/media/new-media/academics/Toru-Dutt-poems.pdf",
+      "bytes": 2412273,
+      "sha256": "ea68817a323ca82eec299177c8c9e6247a2802c7e4e99324a4738dbcaa3d5409",
+      "http_status_on_retrieval": 200,
+      "inspection": "retained scan of selections including Gosse; OCR yields headings only; full memoir read via Wikisource"
+    },
+    {
+      "file": "seacole-adventures.html",
+      "url": "https://standardebooks.org/ebooks/mary-seacole/wonderful-adventures-of-mrs-seacole-in-many-lands/text/single-page",
+      "bytes": 447644,
+      "sha256": "827ef8e13623b6326642c52a4cbf35334677332275eb12f8f1940f5fab3cc3ef",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected primary chapters I,IV,VIII,IX,XV,XIX and priority-claim passage; full AV not reviewed"
+    },
+    {
+      "file": "middlemarch.html",
+      "url": "https://standardebooks.org/ebooks/george-eliot/middlemarch/text/single-page",
+      "bytes": 2119823,
+      "sha256": "86ef165409de68c735bcccf4b85aa34a7ffb0bf57aa6bff92434d910286bb260",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected primary passages in chapters XV,XXVI,XLII; no complete novel line-edit"
+    },
+    {
+      "file": "nightingale-notes.html",
+      "url": "https://classicslaunch.org/works/nightingale-notes-on-nursing/read/",
+      "bytes": 335696,
+      "sha256": "31d6dc1e6ac12423676ec1147e76d86aa4d364c4009fcd4ab17d552d1a9eda4e",
+      "http_status_on_retrieval": 200,
+      "inspection": "Primary reproduction, environmental/competence passages checked; wrapper says1860 but embedded title page1898, not asserted first-edition facsimile"
+    },
+    {
+      "file": "aurora-leigh.pdf",
+      "url": "https://resources.saylor.org/wwwresources/archived/site/wp-content/uploads/2011/02/Aurora-Leigh.pdf",
+      "bytes": 1513045,
+      "sha256": "33feb8b175f2c0c94286981449cb88b1960af28147901dffa04e27e1325b5cf9",
+      "http_status_on_retrieval": 200,
+      "inspection": "Full primary retained; selected Book I passages checked; 1864 edition/1979 reprint metadata, not first edition"
+    },
+    {
+      "file": "browning-correspondence-1.html",
+      "url": "https://classic-literature.net/robert-browning-1812-1889/the-letters-of-robert-browning-and-elizabeth-barrett-barrett-vol-1-of-2-1845-1846/",
+      "bytes": 1152914,
+      "sha256": "ac565a4b2dd97138269b214e0cecb164f458032bf7927da45dbaef075b08d62e",
+      "http_status_on_retrieval": 200,
+      "inspection": "Full primary correspondence reproduction retained; March20,1845 heading/inwardness passage inspected"
+    },
+    {
+      "file": "ebb-grandmothers-extract.html",
+      "url": "https://www.bookrags.com/ebooks/13018/296.html?mode=print",
+      "bytes": 1032103,
+      "sha256": "17f69e8db4431161b7073bf42bf4857d8009deac489d59867aa4ec8d051b8eed",
+      "http_status_on_retrieval": 200,
+      "inspection": "Primary Kenyon letter collection reproduction; ChorleyJan7,1845 heading/grandmothers context checked, modern site wrapper distinct"
+    },
+    {
+      "file": "rossetti-goblin.pdf",
+      "url": "https://web.english.upenn.edu/~cavitch/pdf-library/Rossetti_Goblin.pdf",
+      "bytes": 2035392,
+      "sha256": "1bab70c7f90ac67ab35a0160888896cc558102941862944dcea3b0aae1eb1c04",
+      "http_status_on_retrieval": 200,
+      "inspection": "Image-only13page scan retained; automatic text extraction failed; not claimed fullOCRread"
+    },
+    {
+      "file": "rossetti-goblin-readable.txt",
+      "url": "https://adagraves.com/trove/rossetti-goblin-market/rossetti-goblin-market.en.txt",
+      "bytes": 88378,
+      "sha256": "518781eeac872adff7c77f0d434f2920c09a581455c2c8ec457d4b09902bca4b",
+      "http_status_on_retrieval": 200,
+      "inspection": "Full GoblinMarket read sequentially through finalcoda; collection includes otherpoems"
+    },
+    {
+      "file": "rossetti-goblin-rpo.html",
+      "url": "https://rpo.library.utoronto.ca/content/goblin-market",
+      "bytes": 104786,
+      "sha256": "7b5f6caa7a8554b5062dbd1139e1f558db623866659a8c57496ec9777c700d7d",
+      "http_status_on_retrieval": 200,
+      "inspection": "Independent numbered primary poem and editionmetadata checked"
+    },
+    {
+      "file": "bunyan-pilgrims-progress.html",
+      "url": "https://standardebooks.org/ebooks/john-bunyan/the-pilgrims-progress/text/single-page",
+      "bytes": 1306103,
+      "sha256": "a4616e9a0aecab951a0f483dfaf2e26bb1b7a0cc9535456f627176124278a27d",
+      "http_status_on_retrieval": 200,
+      "inspection": "Matthew/Skill and Gaiusapples episodes directly checked"
+    },
+    {
+      "file": "bell-rossetti-biography.pdf",
+      "url": "https://static1.squarespace.com/static/5b11858da2772cf01402ee6e/t/5c1054ee758d4679a28a0702/1544574200206/Bell-ChristinaRossetti-1908.pdf",
+      "bytes": 7954163,
+      "sha256": "9b669feadb8559d97eb8a4e109bb9c1bbe656a203bae381febf93e37054db30f",
+      "http_status_on_retrieval": 200,
+      "inspection": "Earlybiography reproducing two suffrageletter extracts; filename not treated as verifiedpublicationdate"
+    },
+    {
+      "file": "rossetti-family-letters.txt",
+      "url": "https://archive.org/download/familylettersofc00ross2/familylettersofc00ross2_djvu.txt",
+      "bytes": 603674,
+      "sha256": "300ba2f137e4edad625380ada12f02c39045a6cfcfba97260bfdf7df74145a97",
+      "http_status_on_retrieval": 200,
+      "inspection": "1908primarylettercollectionOCR; searched selection,quotedIndianCrownletter absent; not claimed fullbookread"
+    },
+    {
+      "file": "hardy-madding.html",
+      "url": "https://standardebooks.org/ebooks/thomas-hardy/far-from-the-madding-crowd/text/single-page",
+      "bytes": 941098,
+      "sha256": "4fadd2088d727e6261e81659ebb97a517f876372fe156415a332781ceff85a9f",
+      "http_status_on_retrieval": 200,
+      "inspection": "selected passages and metadata; see lectures42-48 source map"
+    },
+    {
+      "file": "kipling-recessional.html",
+      "url": "https://rpo.library.utoronto.ca/content/recessional",
+      "bytes": 30486,
+      "sha256": "57bb8e2034cea6ea4821da87c096aca99e8680f21d7ded073bf28701125c8a75",
+      "http_status_on_retrieval": 200,
+      "inspection": "selected passages and metadata; see lectures42-48 source map"
+    },
+    {
+      "file": "parkins-adkins-ecology.pdf",
+      "url": "https://kar.kent.ac.uk/76270/1/818-3996-1-PB.pdf",
+      "bytes": 763420,
+      "sha256": "245ddd8aca1fe868f7c0d133ab60ce2c363380c3c2dca0bf63863fcea96855a2",
+      "http_status_on_retrieval": 200,
+      "inspection": "selected passages and metadata; see lectures42-48 source map"
+    },
+    {
+      "file": "darwin-origin-1859.html",
+      "url": "https://darwin-online.org.uk/content/contentblock?basepage=1&itemID=F373&hitpage=1&viewtype=text",
+      "bytes": 1189694,
+      "sha256": "741eeb0538cd3468d661793a5a2e6517eb983bcea5a50661de7fc5f0393db2e0",
+      "http_status_on_retrieval": 200,
+      "inspection": "selected passages; see lectures42-48-map"
+    },
+    {
+      "file": "stevenson-jekyll.html",
+      "url": "https://standardebooks.org/ebooks/robert-louis-stevenson/the-strange-case-of-dr-jekyll-and-mr-hyde/text/single-page",
+      "bytes": 240315,
+      "sha256": "b2b8c70ffadbca8a4184d0ea0a101b38aef5735862253a0a5a33cc01d0222f0b",
+      "http_status_on_retrieval": 200,
+      "inspection": "selected primary chapters, see lectures49 onward map"
+    },
+    {
+      "file": "fenning-circumstantial-evidence-1829-question.pdf",
+      "url": "https://iiif.wellcomecollection.org/pdf/b21051732",
+      "bytes": 4786940,
+      "sha256": "ad7a42eb94eeb559b21ac8576c1ba93220a0cd279a38a69cddbe16137151de5b",
+      "http_status_on_retrieval": 200,
+      "inspection": "Image-only historical pamphlet catalog dated [1829?], not1815edition; PDFpage8title and15printedp8letters visually read; wholetrialnotreviewed"
+    },
+    {
+      "file": "james-sensation.html",
+      "url": "https://psychclassics.yorku.ca/James/Principles/prin17.htm",
+      "bytes": 114535,
+      "sha256": "58f2289e73dc41ef5e85e90e100f101b9022fd6f0cfb35d408eb59ce86d4bdff",
+      "http_status_on_retrieval": 200,
+      "inspection": "selected primary passages; see lectures49 onward source map"
+    },
+    {
+      "file": "dickens-great-expectations.html",
+      "url": "https://standardebooks.org/ebooks/charles-dickens/great-expectations/text/single-page",
+      "bytes": 1186708,
+      "sha256": "1b213ebd4d69bfda1c447d122899c296b650cd51de727a51e050335002ae847c",
+      "http_status_on_retrieval": 200,
+      "inspection": "selected primary passages; see lectures49 onward source map"
+    },
+    {
+      "file": "wilde-earnest.html",
+      "url": "https://standardebooks.org/ebooks/oscar-wilde/the-importance-of-being-earnest/text/single-page",
+      "bytes": 295046,
+      "sha256": "8068aeff38a74f6ef78c27c44794d7717d44e6a4e80ae1a899dae8422933255a",
+      "http_status_on_retrieval": 200,
+      "inspection": "selected primary passages; see lectures49 onward source map"
+    },
+    {
+      "file": "tilley-tactile-introduction.pdf",
+      "url": "https://eprints.bbk.ac.uk/id/eprint/18234/7/18234.pdf",
+      "bytes": 413858,
+      "sha256": "43f887f182f131a650d79807f462f01d246d84ed52be582d173458e435653fc8",
+      "http_status_on_retrieval": 200,
+      "inspection": "metadata and selected passages; notallcitedarticles"
+    },
+    {
+      "file": "wilde-dorian-1891.html",
+      "url": "https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray/text/single-page",
+      "bytes": 543666,
+      "sha256": "38b02b5aea15db961c17c28061f26637abd2f93a5b263065e5855a03fde2282a",
+      "http_status_on_retrieval": 200,
+      "inspection": "selected primary passages, see source map; notfullbookreview"
+    },
+    {
+      "file": "stoker-dracula.html",
+      "url": "https://standardebooks.org/ebooks/bram-stoker/dracula/text/single-page",
+      "bytes": 1010082,
+      "sha256": "6bb47f8b11d96fb7d251c83dc94903176b6ad730ad664ea13cdeba9aab9ea4db",
+      "http_status_on_retrieval": 200,
+      "inspection": "selected primary passages, see source map; notfullbookreview"
+    },
+    {
+      "file": "stoker-whitman-letters.html",
+      "url": "https://www.bramstokerestate.com/resources/source-materials/bram-stoker-walt-whitman-letters",
+      "bytes": 78009,
+      "sha256": "ba8c93f8636cca9f86687126a5be63ca0014000062063177a6db8ac0a2262a80",
+      "http_status_on_retrieval": 200,
+      "inspection": "selected primary passages, see source map; notfullbookreview"
+    },
+    {
+      "file": "hardy-vr-1901.html",
+      "url": "https://biblioteca.scriptorium.ro/hardy/poems_of_the_past_and_the_present/v_r_1819_1901_a_reverie?view=text",
+      "bytes": 8891,
+      "sha256": "b9d48235172622d0f0bc304a271b2b66ea870a5aabf55b6481170a5c936ae68b",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected passages only; see lectures55–64 map."
+    },
+    {
+      "file": "hardy-pilgrimage.html",
+      "url": "https://biblioteca.scriptorium.ro/hardy/poems_of_the_past_and_the_present/poems_of_pilgrimage?view=text",
+      "bytes": 10021,
+      "sha256": "0d449c81a60f3e74fb9cbae67d94c08105995085a449481e1cbe5418ce2db015",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected passages only; see lectures55–64 map."
+    },
+    {
+      "file": "miller-extraction-introduction.pdf",
+      "url": "https://pup-assets.imgix.net/onix/images/9780691205267/9780691205533.pdf?fm=pdf",
+      "bytes": 699814,
+      "sha256": "83e78fe9b1848c225b700bded004bb5beea96c488994fa0625da496054a580da",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected passages only; see lectures55–64 map."
+    },
+    {
+      "file": "eliot-mill-floss.html",
+      "url": "https://standardebooks.org/ebooks/george-eliot/the-mill-on-the-floss/text/single-page",
+      "bytes": 1380500,
+      "sha256": "9d971538969bebb2ee7fde744e76e627e95751ccdefc13dce6d3cdf421bbf9fc",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected passages only; see lectures55–64 map."
+    },
+    {
+      "file": "wells-war-worlds.html",
+      "url": "https://standardebooks.org/ebooks/h-g-wells/the-war-of-the-worlds/text/single-page",
+      "bytes": 439238,
+      "sha256": "53621db0529c55aa753a7c7651f7ada49ab7f72a242a8815d2943e5b6879408a",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected passages only; see lectures55–64 map."
+    },
+    {
+      "file": "james-death-lion-1915.html",
+      "url": "https://classic-literature.net/henry-james-1843-1916/the-death-of-the-lion/",
+      "bytes": 103545,
+      "sha256": "f9390847794b948a07c948e35a8154120b731d7e5693295377363fbc9b26967e",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected passages only; see lectures55–64 map."
+    },
+    {
+      "file": "stead-government-journalism.html",
+      "url": "https://www.attackingthedevil.co.uk/works-and-memoirs-of-w-t-stead/government-by-journalism/",
+      "bytes": 188280,
+      "sha256": "273915fea77fc9c02d327b2de699f04bf96c23137b0f75389f2506d9e39bce15",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected passages only; see lectures55–64 map."
+    },
+    {
+      "file": "hardy-past-present.html",
+      "url": "https://biblioteca.scriptorium.ro/hardy/poems_of_the_past_and_the_present",
+      "bytes": 9952,
+      "sha256": "72f9117bf435154316bd3b63fcab2c990ce4a59b31f6e1bd39f097a259b229d7",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected passages only; see lectures55–64 map."
+    },
+    {
+      "file": "wilde-letters-st-james.html",
+      "url": "https://oscarwilde.ie/works/letters-on-dorian-gray/to-the-st-jamess-gazette/",
+      "bytes": 34245,
+      "sha256": "df745c0007259bae9c19b104958e8704efc11aad744aa13d5e962adcd46733e2",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected passages; see lectures55–64 map."
+    },
+    {
+      "file": "wilde-letters-scots.html",
+      "url": "https://oscarwilde.ie/works/letters-on-dorian-gray/to-the-scots-observer/",
+      "bytes": 40305,
+      "sha256": "8015d60cab93861b48113570d111e58dfdc00e503293408359e6042159e80cdf",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected passages; see lectures55–64 map."
+    },
+    {
+      "file": "stoker-censorship-1908-scan.pdf",
+      "url": "https://www.bramstokerestate.com/documents/press/stoker-censorship-of-fiction-1908.pdf",
+      "bytes": 5793921,
+      "sha256": "7904c34c9a052e678b65cc87df791314594cef6cb3f9624a66b49443bc2f6bb9",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected passages; see lectures55–64 map."
+    },
+    {
+      "file": "wilde-letters-dorian.html",
+      "url": "https://oscarwilde.ie/works/letters-on-dorian-gray/",
+      "bytes": 48629,
+      "sha256": "6e1a53fd019c7f3f1cba8c96b72e800a89465d7daca2bd392be65af3abe4099b",
+      "http_status_on_retrieval": 200,
+      "inspection": "Portal/links; selected primary letters or scan separately retained."
+    },
+    {
+      "file": "stoker-censorship-1908.html",
+      "url": "https://www.bramstokerestate.com/resources/press-archive/article/942dd9f28481e776",
+      "bytes": 53764,
+      "sha256": "9d38399c9ca99d1edb314cb9547093b49b3a0009ad51237bd1b1b278a69d5bc8",
+      "http_status_on_retrieval": 200,
+      "inspection": "Portal/links; selected primary letters or scan separately retained."
+    },
+    {
+      "file": "wilde-letter-mr-wildes-bad-case.html",
+      "url": "https://oscarwilde.ie/works/letters-on-dorian-gray/mr-wildes-bad-case/",
+      "bytes": 32061,
+      "sha256": "e729e61a1c9525cd78e4809b16ca3676922bd92311dab6ddc1f7d8bafd9f6338",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected primary text read; lectures55–64 map."
+    },
+    {
+      "file": "wilde-letter-summary.html",
+      "url": "https://oscarwilde.ie/works/letters-on-dorian-gray/summary/",
+      "bytes": 40547,
+      "sha256": "3f4b00f6fef09d9395d31431c142909bbc0f7a856e5f24c8aab2af870cd1ae2d",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected primary text read; lectures55–64 map."
+    },
+    {
+      "file": "wilde-letter-themes.html",
+      "url": "https://oscarwilde.ie/works/letters-on-dorian-gray/themes/",
+      "bytes": 33232,
+      "sha256": "2ec03d28db6799696283396a73d57854fa89edf20f0fddc4ab45e41a68db3a7c",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected primary text read; lectures55–64 map."
+    },
+    {
+      "file": "wilde-letter-quotes.html",
+      "url": "https://oscarwilde.ie/works/letters-on-dorian-gray/quotes/",
+      "bytes": 30865,
+      "sha256": "7b69e6c600d95491d9b67e2c5679552c4428496b0114ba5ddfdbc6b118de8be8",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected primary text read; lectures55–64 map."
+    },
+    {
+      "file": "wilde-letter-#theme-0.html",
+      "url": "https://oscarwilde.ie/works/letters-on-dorian-gray/themes/#theme-0",
+      "bytes": 33232,
+      "sha256": "2ec03d28db6799696283396a73d57854fa89edf20f0fddc4ab45e41a68db3a7c",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected primary text read; lectures55–64 map."
+    },
+    {
+      "file": "wilde-letter-#theme-1.html",
+      "url": "https://oscarwilde.ie/works/letters-on-dorian-gray/themes/#theme-1",
+      "bytes": 33232,
+      "sha256": "2ec03d28db6799696283396a73d57854fa89edf20f0fddc4ab45e41a68db3a7c",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected primary text read; lectures55–64 map."
+    },
+    {
+      "file": "wilde-letter-#theme-2.html",
+      "url": "https://oscarwilde.ie/works/letters-on-dorian-gray/themes/#theme-2",
+      "bytes": 33232,
+      "sha256": "2ec03d28db6799696283396a73d57854fa89edf20f0fddc4ab45e41a68db3a7c",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected primary text read; lectures55–64 map."
+    },
+    {
+      "file": "wilde-letter-#theme-3.html",
+      "url": "https://oscarwilde.ie/works/letters-on-dorian-gray/themes/#theme-3",
+      "bytes": 33232,
+      "sha256": "2ec03d28db6799696283396a73d57854fa89edf20f0fddc4ab45e41a68db3a7c",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected primary text read; lectures55–64 map."
+    },
+    {
+      "file": "wilde-letter-#theme-4.html",
+      "url": "https://oscarwilde.ie/works/letters-on-dorian-gray/themes/#theme-4",
+      "bytes": 33232,
+      "sha256": "2ec03d28db6799696283396a73d57854fa89edf20f0fddc4ab45e41a68db3a7c",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected primary text read; lectures55–64 map."
+    },
+    {
+      "file": "wilde-letter-mr-oscar-wilde-again.html",
+      "url": "https://oscarwilde.ie/works/letters-on-dorian-gray/mr-oscar-wilde-again/",
+      "bytes": 36032,
+      "sha256": "0910bd5d2091de924ec6e158648edbaf8bbbb21f5c6a0cb528450101b4acf605",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected primary text read; lectures55–64 map."
+    },
+    {
+      "file": "wilde-letter-mr-oscar-wildes-defence.html",
+      "url": "https://oscarwilde.ie/works/letters-on-dorian-gray/mr-oscar-wildes-defence/",
+      "bytes": 35108,
+      "sha256": "56ab82b5c580ff8d32cabfe99e4b59d39f91767c937d8b07f4bb8fcc62cf7e41",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected primary text read; lectures55–64 map."
+    },
+    {
+      "file": "wilde-letter-to-the-st-jamess-gazette.html",
+      "url": "https://oscarwilde.ie/works/letters-on-dorian-gray/to-the-st-jamess-gazette/",
+      "bytes": 34245,
+      "sha256": "df745c0007259bae9c19b104958e8704efc11aad744aa13d5e962adcd46733e2",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected primary text read; lectures55–64 map."
+    },
+    {
+      "file": "wilde-letter-dorian-gray.html",
+      "url": "https://oscarwilde.ie/works/letters-on-dorian-gray/dorian-gray/",
+      "bytes": 33744,
+      "sha256": "5465dbe61c64de941363f0018112a46438cf547f94381a9b96797d348c714d77",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected primary text read; lectures55–64 map."
+    },
+    {
+      "file": "wilde-letter-mr-wildes-rejoinder.html",
+      "url": "https://oscarwilde.ie/works/letters-on-dorian-gray/mr-wildes-rejoinder/",
+      "bytes": 33916,
+      "sha256": "d53b7525d2be9707ea557c99588f5b27a681f8a9e861586dea56e55775a0b5be",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected primary text read; lectures55–64 map."
+    },
+    {
+      "file": "wilde-letter-art-and-morality.html",
+      "url": "https://oscarwilde.ie/works/letters-on-dorian-gray/art-and-morality/",
+      "bytes": 32414,
+      "sha256": "615f6e0cf0629e7dd231976e2a2baf68ea21534025c5a5d713ca26a047a394e6",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected primary text read; lectures55–64 map."
+    },
+    {
+      "file": "wilde-letter-to-the-scots-observer.html",
+      "url": "https://oscarwilde.ie/works/letters-on-dorian-gray/to-the-scots-observer/",
+      "bytes": 40305,
+      "sha256": "8015d60cab93861b48113570d111e58dfdc00e503293408359e6042159e80cdf",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected primary text read; lectures55–64 map."
+    },
+    {
+      "file": "wilde-letter-#chapters.html",
+      "url": "https://oscarwilde.ie/works/letters-on-dorian-gray/summary/#chapters",
+      "bytes": 40547,
+      "sha256": "3f4b00f6fef09d9395d31431c142909bbc0f7a856e5f24c8aab2af870cd1ae2d",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected primary text read; lectures55–64 map."
+    },
+    {
+      "file": "hardy-lausanne.html",
+      "url": "https://biblioteca.scriptorium.ro/hardy/poems_of_the_past_and_the_present/poems_of_pilgrimage/lausanne?view=text",
+      "bytes": 9984,
+      "sha256": "8721006e0bf2b1554c784f66c589e64d01cc790169884242a96c7ba6f1dca459",
+      "http_status_on_retrieval": 200,
+      "inspection": "Selected primary text read; lectures55–64 map."
+    }
+  ],
+  "gosse_web_read": "https://en.wikisource.org/wiki/Ancient_Ballads_and_Legends_of_Hindustan/Introductory_Memoir",
+  "gosse_direct_local_request": 403,
+  "failed_responses": "fetch-log.json",
+  "known_invalid_bodies_removed": "failed-body-cleanup.json",
+  "bounded_access_limit": {
+    "source": "https://rotunda.upress.virginia.edu/crossetti/display.xqy?letter=L854",
+    "toc_verified": "Letter854toAmeliaBarnardHeimann29July1880",
+    "full_letter": "login required; wording not independently verified"
+  }
+}

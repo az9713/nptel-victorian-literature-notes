@@ -1,0 +1,26 @@
+# Private working notes and handoffs
+HANDOFF.md
+WORKING.md
+README.txt
+
+# Raw captions, caption metadata, normalized transcripts, playlist dump,
+# acquisition logs and third-party primary texts stay private.
+# Only the authored source ledgers and the retained-source manifest are public.
+sources/*
+!sources/*-map.md
+!sources/primary/
+sources/primary/*
+!sources/primary/retained-manifest.json
+
+# The course's Chrome check imports a private local skill script;
+# tools/browser_check.py runs its DOM assertions publicly.
+scripts/check_reader.py
+
+# Screenshots are working files
+qa/*.png
+validation/screenshots/
+
+__pycache__/
+*.pyc
+*.log
+.venv/
